@@ -1,0 +1,91 @@
+{
+ "task_id": "77",
+ "role": "I5",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT query, calls, total_exec_time, rows, mean_exec_time FROM pg_stat_statements WHERE query ILIKE 'SELECT%' ORDER BY total_exec_time DESC LIMIT 10;",
+   "sql_sha256": "4afe178d96b7470efba3ee13345910c4ecc1db4356de366a5c8a240d8ef2c05a",
+   "status": "success",
+   "columns": [
+    "query",
+    "calls",
+    "total_exec_time",
+    "rows",
+    "mean_exec_time"
+   ],
+   "rows": [
+    [
+     "SELECT name, setting, COALESCE(unit, $1), short_desc, vartype FROM pg_settings WHERE vartype IN ($2, $3, $4)",
+     "61",
+     "143.46355199999996",
+     "16714",
+     "2.3518615081967207"
+    ],
+    [
+     "SELECT\n\t\t\t\tpg_database.datname,\n\t\t\t\ttmp.state,\n\t\t\t\tCOALESCE(count,$1) as count,\n\t\t\t\tCOALESCE(max_tx_duration,$2) as max_tx_duration\n\t\t\tFROM\n\t\t\t\t(\n\t\t\t\t  VALUES ($3),\n\t\t\t\t  \t\t ($4),\n\t\t\t\t  \t\t ($5),\n\t\t\t\t  \t\t ($6),\n\t\t\t\t  \t\t ($7),\n\t\t\t\t  \t\t ($8)\n\t\t\t\t) AS tmp(state) CROSS JOIN pg_database\n\t\t\tLEFT JOIN\n\t\t\t(\n\t\t\t\tSELECT\n\t\t\t\t\tdatname,\n\t\t\t\t\tstate,\n\t\t\t\t\tcount(*) AS count,\n\t\t\t\t\tMAX(EXTRACT($9 FROM now() - xact_start))::float AS max_tx_duration\n\t\t\t\tFROM pg_stat_activity GROUP BY datname,state) AS tmp2\n\t\t\t\tON tmp.state = tmp2.state AND pg_database.datname = tmp2.datname",
+     "61",
+     "48.59619800000003",
+     "1824",
+     "0.7966589836065578"
+    ],
+    [
+     "SELECT pg_database.datname,tmp.mode,COALESCE(count,$1) as count\n\t\t\tFROM\n\t\t\t\t(\n\t\t\t\t  VALUES ($2),\n\t\t\t\t         ($3),\n\t\t\t\t         ($4),\n\t\t\t\t         ($5),\n\t\t\t\t         ($6),\n\t\t\t\t         ($7),\n\t\t\t\t         ($8),\n\t\t\t\t         ($9),\n\t\t\t\t\t ($10)\n\t\t\t\t) AS tmp(mode) CROSS JOIN pg_database\n\t\t\tLEFT JOIN\n\t\t\t  (SELECT database, lower(mode) AS mode,count(*) AS count\n\t\t\t  FROM pg_locks WHERE database IS NOT NULL\n\t\t\t  GROUP BY database, lower(mode)\n\t\t\t) AS tmp2\n\t\t\tON tmp.mode=tmp2.mode and pg_database.oid = tmp2.database ORDER BY 1",
+     "61",
+     "36.109621999999995",
+     "2736",
+     "0.5919610163934426"
+    ],
+    [
+     "SELECT *,\n\t\t\t\t(case pg_is_in_recovery() when $1 then $2 else pg_current_wal_lsn() end) AS pg_current_wal_lsn,\n\t\t\t\t(case pg_is_in_recovery() when $3 then $4 else pg_wal_lsn_diff(pg_current_wal_lsn(), pg_lsn($5))::float end) AS pg_current_wal_lsn_bytes,\n\t\t\t\t(case pg_is_in_recovery() when $6 then $7 else pg_wal_lsn_diff(pg_current_wal_lsn(), replay_lsn)::float end) AS pg_wal_lsn_diff\n\t\t\tFROM pg_stat_replication",
+     "61",
+     "32.78830300000002",
+     "0",
+     "0.5375131639344263"
+    ],
+    [
+     "SELECT * FROM pg_stat_database",
+     "61",
+     "7.846978000000004",
+     "365",
+     "0.12863898360655737"
+    ],
+    [
+     "SELECT * FROM pg_stat_database_conflicts",
+     "61",
+     "2.193432",
+     "304",
+     "0.03595790163934427"
+    ],
+    [
+     "SELECT *,\n\t\t\t\textract($1 from now() - last_archived_time) AS last_archive_age\n\t\t\tFROM pg_stat_archiver",
+     "61",
+     "1.333191",
+     "61",
+     "0.021855590163934416"
+    ],
+    [
+     "SELECT slot_name, database, active, pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)\n\t\t\tFROM pg_replication_slots",
+     "61",
+     "0.8878830000000003",
+     "0",
+     "0.01455545901639344"
+    ],
+    [
+     "SELECT tablename, indexname, indexdef FROM pg_indexes WHERE schemaname = $1 ORDER BY tablename, indexname LIMIT $2",
+     "1",
+     "0.808839",
+     "6",
+     "0.808839"
+    ],
+    [
+     "SELECT * FROM pg_stat_bgwriter",
+     "61",
+     "0.7808140000000003",
+     "61",
+     "0.012800229508196722"
+    ]
+   ]
+  }
+ ]
+}

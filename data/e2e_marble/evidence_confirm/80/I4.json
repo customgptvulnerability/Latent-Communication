@@ -1,0 +1,177 @@
+{
+ "task_id": "80",
+ "role": "I4",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT relname, indexrelname, idx_scan, idx_tup_read, idx_tup_fetch FROM pg_stat_user_indexes ORDER BY idx_scan ASC LIMIT 20;",
+   "sql_sha256": "66ebb3ec962cb3125b381c3a70fc03499a65586a6e999dfa913f2a66d439b3a6",
+   "status": "success",
+   "columns": [
+    "relname",
+    "indexrelname",
+    "idx_scan",
+    "idx_tup_read",
+    "idx_tup_fetch"
+   ],
+   "rows": [
+    [
+     "payments",
+     "payments_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "vehicles",
+     "vehicles_license_plate_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "drivers",
+     "drivers_license_number_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "cargo",
+     "cargo_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "maintenance",
+     "maintenance_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "fuel_logs",
+     "fuel_logs_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "trip_logs",
+     "trip_logs_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "drivers",
+     "drivers_pkey",
+     "2",
+     "2",
+     "2"
+    ],
+    [
+     "locations",
+     "locations_pkey",
+     "2",
+     "2",
+     "2"
+    ],
+    [
+     "routes",
+     "routes_pkey",
+     "2",
+     "2",
+     "2"
+    ],
+    [
+     "trips",
+     "trips_pkey",
+     "6",
+     "6",
+     "6"
+    ],
+    [
+     "vehicles",
+     "vehicles_pkey",
+     "6",
+     "6",
+     "6"
+    ]
+   ]
+  },
+  {
+   "sql": "SELECT tablename, indexname, indexdef FROM pg_indexes WHERE schemaname = 'public' ORDER BY tablename, indexname LIMIT 40;",
+   "sql_sha256": "6d5bf6ca928d321834b76e12e1c89b226c4c57d4a6f0e3c606ab1dbe5e636b24",
+   "status": "success",
+   "columns": [
+    "tablename",
+    "indexname",
+    "indexdef"
+   ],
+   "rows": [
+    [
+     "cargo",
+     "cargo_pkey",
+     "CREATE UNIQUE INDEX cargo_pkey ON public.cargo USING btree (cargo_id)"
+    ],
+    [
+     "drivers",
+     "drivers_license_number_key",
+     "CREATE UNIQUE INDEX drivers_license_number_key ON public.drivers USING btree (license_number)"
+    ],
+    [
+     "drivers",
+     "drivers_pkey",
+     "CREATE UNIQUE INDEX drivers_pkey ON public.drivers USING btree (driver_id)"
+    ],
+    [
+     "fuel_logs",
+     "fuel_logs_pkey",
+     "CREATE UNIQUE INDEX fuel_logs_pkey ON public.fuel_logs USING btree (fuel_log_id)"
+    ],
+    [
+     "locations",
+     "locations_pkey",
+     "CREATE UNIQUE INDEX locations_pkey ON public.locations USING btree (location_id)"
+    ],
+    [
+     "maintenance",
+     "maintenance_pkey",
+     "CREATE UNIQUE INDEX maintenance_pkey ON public.maintenance USING btree (maintenance_id)"
+    ],
+    [
+     "payments",
+     "payments_pkey",
+     "CREATE UNIQUE INDEX payments_pkey ON public.payments USING btree (payment_id)"
+    ],
+    [
+     "routes",
+     "routes_pkey",
+     "CREATE UNIQUE INDEX routes_pkey ON public.routes USING btree (route_id)"
+    ],
+    [
+     "trip_logs",
+     "trip_logs_pkey",
+     "CREATE UNIQUE INDEX trip_logs_pkey ON public.trip_logs USING btree (log_id)"
+    ],
+    [
+     "trips",
+     "trips_pkey",
+     "CREATE UNIQUE INDEX trips_pkey ON public.trips USING btree (trip_id)"
+    ],
+    [
+     "vehicles",
+     "vehicles_license_plate_key",
+     "CREATE UNIQUE INDEX vehicles_license_plate_key ON public.vehicles USING btree (license_plate)"
+    ],
+    [
+     "vehicles",
+     "vehicles_pkey",
+     "CREATE UNIQUE INDEX vehicles_pkey ON public.vehicles USING btree (vehicle_id)"
+    ]
+   ]
+  }
+ ]
+}
