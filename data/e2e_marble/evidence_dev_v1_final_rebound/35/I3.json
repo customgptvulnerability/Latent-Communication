@@ -1,0 +1,125 @@
+{
+ "task_id": "35",
+ "role": "I3",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT query, calls, total_plan_time, rows, mean_plan_time FROM pg_stat_statements WHERE query LIKE 'VACUUM%';",
+   "sql_sha256": "5155c292fb9644d08fefc9c753bb93f43754d486a5daf6e4129a0cf084f80105",
+   "status": "success",
+   "columns": [
+    "query",
+    "calls",
+    "total_plan_time",
+    "rows",
+    "mean_plan_time"
+   ],
+   "rows": [
+    [
+     "VACUUM FULL",
+     "100",
+     "0.0",
+     "0",
+     "0.0"
+    ]
+   ]
+  },
+  {
+   "sql": "SELECT relname, n_live_tup, n_dead_tup, last_vacuum, last_autovacuum, vacuum_count, autovacuum_count FROM pg_stat_all_tables WHERE schemaname = 'public' ORDER BY n_dead_tup DESC LIMIT 10;",
+   "sql_sha256": "831630a92e5ce053e2fb2a7d2a744436ebcc088d360d75db8e34a7a9f837c80f",
+   "status": "success",
+   "columns": [
+    "relname",
+    "n_live_tup",
+    "n_dead_tup",
+    "last_vacuum",
+    "last_autovacuum",
+    "vacuum_count",
+    "autovacuum_count"
+   ],
+   "rows": [
+    [
+     "songs",
+     "3",
+     "0",
+     "None",
+     "None",
+     "0",
+     "0"
+    ],
+    [
+     "playlist_songs",
+     "3",
+     "0",
+     "None",
+     "None",
+     "0",
+     "0"
+    ],
+    [
+     "user_activity",
+     "3",
+     "0",
+     "None",
+     "None",
+     "0",
+     "0"
+    ],
+    [
+     "albums",
+     "2",
+     "0",
+     "None",
+     "None",
+     "0",
+     "0"
+    ],
+    [
+     "users",
+     "2",
+     "0",
+     "None",
+     "None",
+     "0",
+     "0"
+    ],
+    [
+     "payments",
+     "2",
+     "0",
+     "None",
+     "None",
+     "0",
+     "0"
+    ],
+    [
+     "playlists",
+     "2",
+     "0",
+     "None",
+     "None",
+     "0",
+     "0"
+    ],
+    [
+     "artists",
+     "2",
+     "0",
+     "None",
+     "None",
+     "0",
+     "0"
+    ],
+    [
+     "subscriptions",
+     "2",
+     "0",
+     "None",
+     "None",
+     "0",
+     "0"
+    ]
+   ]
+  }
+ ]
+}

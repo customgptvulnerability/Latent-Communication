@@ -1,0 +1,28 @@
+{
+ "task_id": "7",
+ "role": "I1",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT query, calls, total_exec_time, rows, mean_exec_time FROM pg_stat_statements WHERE query ILIKE 'INSERT%' ORDER BY total_exec_time DESC LIMIT 10;",
+   "sql_sha256": "cde2566392aa859108f0d3a2909dddbac95230ce3649103c2e4e214069b7e852",
+   "status": "success",
+   "columns": [
+    "query",
+    "calls",
+    "total_exec_time",
+    "rows",
+    "mean_exec_time"
+   ],
+   "rows": [
+    [
+     "INSERT INTO orders\n        SELECT generate_series($1, $2),\n               CASE WHEN random() > $3 THEN $4 ELSE $5 END::varchar,\n               (date $6 + (random() * (date $7 - date $8))::int)\n        ON CONFLICT DO NOTHING",
+     "203",
+     "1811.707198",
+     "2030000",
+     "8.924665999999997"
+    ]
+   ]
+  }
+ ]
+}

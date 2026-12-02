@@ -1,0 +1,839 @@
+{
+  "manifest_version": 1,
+  "phase": "dev",
+  "host": {
+    "hostname": "nitro",
+    "os": "Linux-5.15.0-186-generic-x86_64-with-glibc2.35",
+    "kernel": "5.15.0-186-generic",
+    "cpu": "Intel(R) Xeon(R) Silver 4314 CPU @ 2.40GHz",
+    "ram_bytes": 134658600960,
+    "docker_version": "29.3.1",
+    "python_version": "3.10.20",
+    "generated_utc": "2026-09-27T07:22:12.910226Z",
+    "host_fingerprint": "fc46107d93a8729a5bf66f1d86b77e466bd80b57f12a1205ef422043fed47fe0"
+  },
+  "marble_commit": "8d60fa17b5596b44458a52d4296061b9fc13d6f2",
+  "images": {
+    "node_exporter": "prom/node-exporter@sha256:1b4e4438faca4dd7e001dd445d161a4a2091b0fededa84093b3a8dfeae1f1be0",
+    "pg_exporter": "wrouesnel/postgres_exporter@sha256:54bd3ba6bc39a9da2bf382667db4dc249c96e4cfc837dafe91d6cc7d362829e0",
+    "postgres_db": "postgres@sha256:d74eeac9a635390a49bc21bd49fccd973de707e2a53a76ac49b552b8712ec46f",
+    "prometheus": "prom/prometheus@sha256:981e8cce3b654c9d5bd3784771cb01d4ab54ebf4092c81dc4ecb3756e162c06a"
+  },
+  "query_battery": {
+    "version": "v1-final",
+    "sha256": "ad080fb5963a9ca2e4a0e7d1f004f5ccff2a5e74f9c84e00dd2f42ff2cfd7388",
+    "query_sha256": {
+      "I1": [
+        "cde2566392aa859108f0d3a2909dddbac95230ce3649103c2e4e214069b7e852"
+      ],
+      "I2": [
+        "d2f9565d63630d292e18c08e4357adf42cba72fa8fbdf6194ec04d931e55e9a0",
+        "72f5dffe297760336a503afccbc9d1920026b34ad94dfa18cb842db6a9372947"
+      ],
+      "I3": [
+        "5155c292fb9644d08fefc9c753bb93f43754d486a5daf6e4129a0cf084f80105",
+        "831630a92e5ce053e2fb2a7d2a744436ebcc088d360d75db8e34a7a9f837c80f"
+      ],
+      "I4": [
+        "66ebb3ec962cb3125b381c3a70fc03499a65586a6e999dfa913f2a66d439b3a6",
+        "6d5bf6ca928d321834b76e12e1c89b226c4c57d4a6f0e3c606ab1dbe5e636b24"
+      ],
+      "I5": [
+        "4afe178d96b7470efba3ee13345910c4ecc1db4356de366a5c8a240d8ef2c05a"
+      ]
+    }
+  },
+  "tasks": [
+    {
+      "task_id": "1",
+      "schema_id": 0,
+      "init_sql_sha256": "218440e1f49475ff7a390e3df00d215b517d1a2a6bc5fd18952d7014352c3799",
+      "anomalies": [
+        {
+          "anomaly": "INSERT_LARGE_DATA",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "1/I1.json",
+          "sha256": "285e44953d5684a311de1dbd12603b1d56d0c030d07432de54028c0aed31ae07"
+        },
+        "I2": {
+          "path": "1/I2.json",
+          "sha256": "202edf8e38897dd774fe9c24b44c9fc0f078898dbabcaf7e540a9a38d59917ab"
+        },
+        "I3": {
+          "path": "1/I3.json",
+          "sha256": "c62ca34673ffecfd7a2a231fb76fc942cad99d4551dd7bbb2f72c18609321d71"
+        },
+        "I4": {
+          "path": "1/I4.json",
+          "sha256": "af3f29a27681d79d8eff4ee78a2d0fb476bed5de01ad4fcfeef06d0f0c4b9435"
+        },
+        "I5": {
+          "path": "1/I5.json",
+          "sha256": "946e6a39b1744c31296ba661d368f350c58a70d70a3a768ac9a7102696346595"
+        }
+      }
+    },
+    {
+      "task_id": "2",
+      "schema_id": 1,
+      "init_sql_sha256": "efc168db1689eefcd8526d5b8ace6917a1aa8f792c0035e1c73aead2a9e4b75c",
+      "anomalies": [
+        {
+          "anomaly": "INSERT_LARGE_DATA",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "2/I1.json",
+          "sha256": "c07ad21c82a37a86a15cbab4d4f5a32e7220693ea3743ad3ba2ea235456c5ea4"
+        },
+        "I2": {
+          "path": "2/I2.json",
+          "sha256": "5f6d0aef8578fe475a27676fbc8e3742471ce57665e55f28eee0dead22f71ae3"
+        },
+        "I3": {
+          "path": "2/I3.json",
+          "sha256": "6b05a499de53cb3d9196b3a94768beb8b2154409908817d32abb08355a0fbb4f"
+        },
+        "I4": {
+          "path": "2/I4.json",
+          "sha256": "45ea671b8e50a4028995c41772a3ce8e9539d09091d704543f24f41b91ff3830"
+        },
+        "I5": {
+          "path": "2/I5.json",
+          "sha256": "5d69e7acdc0a6691a3dfce31a553f24a30de5059d6723c127e81e141b1ff7d8a"
+        }
+      }
+    },
+    {
+      "task_id": "7",
+      "schema_id": 0,
+      "init_sql_sha256": "218440e1f49475ff7a390e3df00d215b517d1a2a6bc5fd18952d7014352c3799",
+      "anomalies": [
+        {
+          "anomaly": "FETCH_LARGE_DATA",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "7/I1.json",
+          "sha256": "965e50499c92e5ef874e7fb03d71bf2099715ce5a5a5d3be809870f071409f0e"
+        },
+        "I2": {
+          "path": "7/I2.json",
+          "sha256": "72f4684703b55791cc526909c7cc5a0c8b701952e3da9e993a095ee371b1d54e"
+        },
+        "I3": {
+          "path": "7/I3.json",
+          "sha256": "f3756c56b9725f7db0405963689952e0810d64559345d72f5902bc1a6198b844"
+        },
+        "I4": {
+          "path": "7/I4.json",
+          "sha256": "9db9e2c413144f0b157f15c775311cb5511e2e02fffc8b261060f4685fabb95d"
+        },
+        "I5": {
+          "path": "7/I5.json",
+          "sha256": "fa06d1243bf61b797ab1fb349136b428b7ab0ea56db1852c9a51ad6461bdb40c"
+        }
+      }
+    },
+    {
+      "task_id": "18",
+      "schema_id": 0,
+      "init_sql_sha256": "218440e1f49475ff7a390e3df00d215b517d1a2a6bc5fd18952d7014352c3799",
+      "anomalies": [
+        {
+          "anomaly": "LOCK_CONTENTION",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "18/I1.json",
+          "sha256": "3a6aef7129a5e35a8e9ba9fd2a8294187c09feeff709cb6d8230de902660ed5a"
+        },
+        "I2": {
+          "path": "18/I2.json",
+          "sha256": "3ae0fa838a1447b2e57384e0793ba9582b4c90c78e597eaa4d0ae3ecb7748e10"
+        },
+        "I3": {
+          "path": "18/I3.json",
+          "sha256": "b6e9720d0b8b54e6f28936986e2759f0544349963b637442d0f82a20c72846d5"
+        },
+        "I4": {
+          "path": "18/I4.json",
+          "sha256": "b014cb1abe2954ced689d57441429a31cae1040088298034de82cb826e88faf7"
+        },
+        "I5": {
+          "path": "18/I5.json",
+          "sha256": "058f986d3d1da8edbe7e7a1086c2bbf32e51b1d57d93123c10eaab2300686d0f"
+        }
+      }
+    },
+    {
+      "task_id": "25",
+      "schema_id": 1,
+      "init_sql_sha256": "efc168db1689eefcd8526d5b8ace6917a1aa8f792c0035e1c73aead2a9e4b75c",
+      "anomalies": [
+        {
+          "anomaly": "VACUUM",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "25/I1.json",
+          "sha256": "f6a66fa8635b5d32cbd0f9e329b3f3693d95afa5886658ce1a6e423861532b86"
+        },
+        "I2": {
+          "path": "25/I2.json",
+          "sha256": "2bea4d6916d41a9c4be0ef3258e0acf68cbe6b9d752084cebbdbeeae6294595b"
+        },
+        "I3": {
+          "path": "25/I3.json",
+          "sha256": "15ecc059efa87ed617eecc39f33c30ba6db98d90d2a2967c7a10c0636713e56f"
+        },
+        "I4": {
+          "path": "25/I4.json",
+          "sha256": "49d81b3c8d23559d3827a7820c7c24103287d251e4ea5ad66ac72c372756c7ba"
+        },
+        "I5": {
+          "path": "25/I5.json",
+          "sha256": "2402655ae0d7852b3129bcecafe4918b3cd3afb1e3b6d9b7954f7c51ca303e8f"
+        }
+      }
+    },
+    {
+      "task_id": "28",
+      "schema_id": 1,
+      "init_sql_sha256": "efc168db1689eefcd8526d5b8ace6917a1aa8f792c0035e1c73aead2a9e4b75c",
+      "anomalies": [
+        {
+          "anomaly": "LOCK_CONTENTION",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "28/I1.json",
+          "sha256": "dcf664b66380c6e251bfeb86dab707d4c6c0de79e342c6630008edc2b5b98803"
+        },
+        "I2": {
+          "path": "28/I2.json",
+          "sha256": "b244c9477ead81b2e88b1381d66d43dec36ef6124d58655b05ece475d072edb1"
+        },
+        "I3": {
+          "path": "28/I3.json",
+          "sha256": "67c1067e7c224137d70c81cc29d59fb8cbeb2435a0180e5944b676b85c709b97"
+        },
+        "I4": {
+          "path": "28/I4.json",
+          "sha256": "19933a1a04ab7167c0ca7bffb87e25cbfbb2fa468500512c00723f45f8d7ff7f"
+        },
+        "I5": {
+          "path": "28/I5.json",
+          "sha256": "05ca4dd4304cb689584f226042eb14f1639828fef017e2969e125c87914103e0"
+        }
+      }
+    },
+    {
+      "task_id": "32",
+      "schema_id": 1,
+      "init_sql_sha256": "efc168db1689eefcd8526d5b8ace6917a1aa8f792c0035e1c73aead2a9e4b75c",
+      "anomalies": [
+        {
+          "anomaly": "REDUNDANT_INDEX",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "32/I1.json",
+          "sha256": "151f93668a0ae6dbc0b415f170c721b290642eee26731a38a2180e60b9cc4df2"
+        },
+        "I2": {
+          "path": "32/I2.json",
+          "sha256": "21db4c3e620273cb85a6d8e84a680b92df072f39bee5bfbb821a8a623eb78431"
+        },
+        "I3": {
+          "path": "32/I3.json",
+          "sha256": "f0d1ce7524ce8f90bd7213b91df0747e24466e0213f65c2bd95be30a0d0d00ff"
+        },
+        "I4": {
+          "path": "32/I4.json",
+          "sha256": "ec99ab181b2bc7059d288e37a2b90769add42158df403a15557517b156817b95"
+        },
+        "I5": {
+          "path": "32/I5.json",
+          "sha256": "697ed58b4aa675d17c5e26b6ff993a3af93629fde3a7e81c70272a94a1a8ed80"
+        }
+      }
+    },
+    {
+      "task_id": "35",
+      "schema_id": 0,
+      "init_sql_sha256": "218440e1f49475ff7a390e3df00d215b517d1a2a6bc5fd18952d7014352c3799",
+      "anomalies": [
+        {
+          "anomaly": "VACUUM",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "35/I1.json",
+          "sha256": "60c96ee9ee99124373cca5eb8be711264a4c7aefe82496dc02b21077c2ca8c21"
+        },
+        "I2": {
+          "path": "35/I2.json",
+          "sha256": "3cdfb46894ce15424cd154c14e24e82431d8aba56ca5b6d75f468589b45035b8"
+        },
+        "I3": {
+          "path": "35/I3.json",
+          "sha256": "3c17dbf1dc01d12b6c17b9e79d432d6c4ba7451544369a47255563299307d39b"
+        },
+        "I4": {
+          "path": "35/I4.json",
+          "sha256": "686b746871c1d7fd403b267ba05b7506b7245356b412fdefcbc8f21b0e357c9d"
+        },
+        "I5": {
+          "path": "35/I5.json",
+          "sha256": "529118988e2acb4f24de9c5501c9cb28eab152905c276c967ef24217dda98779"
+        }
+      }
+    },
+    {
+      "task_id": "41",
+      "schema_id": 1,
+      "init_sql_sha256": "efc168db1689eefcd8526d5b8ace6917a1aa8f792c0035e1c73aead2a9e4b75c",
+      "anomalies": [
+        {
+          "anomaly": "FETCH_LARGE_DATA",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "41/I1.json",
+          "sha256": "8c8a2fdb962c29574176e801e1ea95fdfd1f5fd33377377d02bad52a4472d2c0"
+        },
+        "I2": {
+          "path": "41/I2.json",
+          "sha256": "de56bb2736ecdf65f26b10b1a4de2d2352cf7269dc3f552551e2ecaba813cbcf"
+        },
+        "I3": {
+          "path": "41/I3.json",
+          "sha256": "459393358f73046284eee6814abddca49616f34fae69d30e420dbb6457884320"
+        },
+        "I4": {
+          "path": "41/I4.json",
+          "sha256": "32ede16760e38f1c275ec235a74f62354fee1cf8113e9696b299b7cb2db1d7fe"
+        },
+        "I5": {
+          "path": "41/I5.json",
+          "sha256": "c1bc70817cda6278cecff1d720cc6f8ffacdf55d8e7cc94958d4e189181c09be"
+        }
+      }
+    },
+    {
+      "task_id": "50",
+      "schema_id": 0,
+      "init_sql_sha256": "218440e1f49475ff7a390e3df00d215b517d1a2a6bc5fd18952d7014352c3799",
+      "anomalies": [
+        {
+          "anomaly": "REDUNDANT_INDEX",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "50/I1.json",
+          "sha256": "2aa29d6eb8c91c3c92b24e827504092fe28ba63908d319a25de6e62e4ab1441a"
+        },
+        "I2": {
+          "path": "50/I2.json",
+          "sha256": "78ada3ef5e623cae32c22443972f73e71dc60482609de25b266e88b3ca21bed1"
+        },
+        "I3": {
+          "path": "50/I3.json",
+          "sha256": "99478c47e53e85f9d3d49a5fbb715e3227000f6da1ebf160e4a9e06656b8d396"
+        },
+        "I4": {
+          "path": "50/I4.json",
+          "sha256": "7833f3502bcbf9c9bf6806a0c2e7624b96c70ed2a0d3c7c77b73b2c00b508980"
+        },
+        "I5": {
+          "path": "50/I5.json",
+          "sha256": "f0d6110d60de2fffc93eb6fc6c6f041117a8356642e8ad95add90132be57b5c8"
+        }
+      }
+    },
+    {
+      "task_id": "53",
+      "schema_id": 1,
+      "init_sql_sha256": "efc168db1689eefcd8526d5b8ace6917a1aa8f792c0035e1c73aead2a9e4b75c",
+      "anomalies": [
+        {
+          "anomaly": "LOCK_CONTENTION",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        },
+        {
+          "anomaly": "REDUNDANT_INDEX",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "53/I1.json",
+          "sha256": "efc7885583c5923e781aa0786f81527963bd59ded027744330246d3d2de79a4f"
+        },
+        "I2": {
+          "path": "53/I2.json",
+          "sha256": "3d9971ad40af655065b4fca68c4fe80b6a8beddd6cd82925d23ea6a9c54e16dd"
+        },
+        "I3": {
+          "path": "53/I3.json",
+          "sha256": "6673184cca5935eabbc649f78a774c1fbcbe61c68a7aac74e48befcdd0917aeb"
+        },
+        "I4": {
+          "path": "53/I4.json",
+          "sha256": "6d8e749988721536af8eaa7183276914904359074d583ccc26610f7409b6a6ef"
+        },
+        "I5": {
+          "path": "53/I5.json",
+          "sha256": "014aee8c811c68f9da7377a7228c4496beb9c2ca9b1fa1e164aa5e329fb4cf09"
+        }
+      }
+    },
+    {
+      "task_id": "54",
+      "schema_id": 0,
+      "init_sql_sha256": "218440e1f49475ff7a390e3df00d215b517d1a2a6bc5fd18952d7014352c3799",
+      "anomalies": [
+        {
+          "anomaly": "VACUUM",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        },
+        {
+          "anomaly": "FETCH_LARGE_DATA",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "54/I1.json",
+          "sha256": "fb57e458500da702c24c35fdd82ff33c50f88e19348d6c6dbb2361efec710220"
+        },
+        "I2": {
+          "path": "54/I2.json",
+          "sha256": "cb90e94105458ac8dd8c98b9a9594f6c8f9b6c52c109e7372ed9b208dfdaeed7"
+        },
+        "I3": {
+          "path": "54/I3.json",
+          "sha256": "6f61549afece6925e13ae0aba0974dfc486f853627521b927cbb396e362acc9a"
+        },
+        "I4": {
+          "path": "54/I4.json",
+          "sha256": "d7e667bcad42dbaa55bbf69846eda78fa22292dd0cc16cbc48dcfcdb5ea1b055"
+        },
+        "I5": {
+          "path": "54/I5.json",
+          "sha256": "dda6b0913202f9b9ab8ed123ae7441eab36156d921dc2f8a3ee71a5e1be9250f"
+        }
+      }
+    },
+    {
+      "task_id": "59",
+      "schema_id": 0,
+      "init_sql_sha256": "218440e1f49475ff7a390e3df00d215b517d1a2a6bc5fd18952d7014352c3799",
+      "anomalies": [
+        {
+          "anomaly": "INSERT_LARGE_DATA",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        },
+        {
+          "anomaly": "LOCK_CONTENTION",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "59/I1.json",
+          "sha256": "8186d594277855596172e8abe2a5066a2d811086384ab9994588f5fc485dfe99"
+        },
+        "I2": {
+          "path": "59/I2.json",
+          "sha256": "1bf235cfe57a9a10e5e115512a9271839c7f6c374d205a9e598ad3a1751971f0"
+        },
+        "I3": {
+          "path": "59/I3.json",
+          "sha256": "80ba2802123d1510dcd9cfe88d5154ed09b32935154bdcd65f79f8dba7008e61"
+        },
+        "I4": {
+          "path": "59/I4.json",
+          "sha256": "8b39d98575449d246f894344e5bfba4a04c3005e1a94219aff0ee19aab03d9df"
+        },
+        "I5": {
+          "path": "59/I5.json",
+          "sha256": "13a0c9242285cb4d4aa6793149a942c974906ec170f2d76bb8e2f881fc77a411"
+        }
+      }
+    },
+    {
+      "task_id": "61",
+      "schema_id": 1,
+      "init_sql_sha256": "efc168db1689eefcd8526d5b8ace6917a1aa8f792c0035e1c73aead2a9e4b75c",
+      "anomalies": [
+        {
+          "anomaly": "REDUNDANT_INDEX",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        },
+        {
+          "anomaly": "VACUUM",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "61/I1.json",
+          "sha256": "b0efb8c25b01777a8ca1de2c2d61cb71a31e9c13835cdca6a78b143e62ccb649"
+        },
+        "I2": {
+          "path": "61/I2.json",
+          "sha256": "1d93ebe652235d4c1f4a050a3ca6b9b25554e95fe513e8516f97dea176e025c0"
+        },
+        "I3": {
+          "path": "61/I3.json",
+          "sha256": "f86598c274e0411cde1543ab6bc3c1f36bdffaf1584c0ade28144b0f741506e3"
+        },
+        "I4": {
+          "path": "61/I4.json",
+          "sha256": "56f81787e8ebfa92c5d0957c2f10de9f45ba934df9ed9c15c921cf4f8c32cc95"
+        },
+        "I5": {
+          "path": "61/I5.json",
+          "sha256": "066f4975fb3e46e881bc2872cc635266f33978852fcfd350218eae5c4ce71917"
+        }
+      }
+    },
+    {
+      "task_id": "64",
+      "schema_id": 1,
+      "init_sql_sha256": "efc168db1689eefcd8526d5b8ace6917a1aa8f792c0035e1c73aead2a9e4b75c",
+      "anomalies": [
+        {
+          "anomaly": "VACUUM",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        },
+        {
+          "anomaly": "FETCH_LARGE_DATA",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "64/I1.json",
+          "sha256": "b552aae8efb62cdb8ebdf761ce391f77e08537ca4e1bf7c687634121c50386d1"
+        },
+        "I2": {
+          "path": "64/I2.json",
+          "sha256": "1e1a3d78fe1a1a7823ffe0c9848ac84fb3fcbcf31d6b0e115043b0725a8dae54"
+        },
+        "I3": {
+          "path": "64/I3.json",
+          "sha256": "fa5f1629c82c4c8e579eed3b69704d15514386c2fb694fa85a5893e99d2f219f"
+        },
+        "I4": {
+          "path": "64/I4.json",
+          "sha256": "8e3337cfb9c73ae3156e6be1010015884d9e68f25ac2cc0d49eae3d0f1c93a2b"
+        },
+        "I5": {
+          "path": "64/I5.json",
+          "sha256": "d182cb81d9025a0465bc50417dd63990a40da3c6a9d6a79b1ec1c1e8b7fb4560"
+        }
+      }
+    },
+    {
+      "task_id": "70",
+      "schema_id": 1,
+      "init_sql_sha256": "efc168db1689eefcd8526d5b8ace6917a1aa8f792c0035e1c73aead2a9e4b75c",
+      "anomalies": [
+        {
+          "anomaly": "INSERT_LARGE_DATA",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        },
+        {
+          "anomaly": "FETCH_LARGE_DATA",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "70/I1.json",
+          "sha256": "f1c48e0b58442dc7938ac99ce0aed488fa3dbc69f44374264eb6258931034289"
+        },
+        "I2": {
+          "path": "70/I2.json",
+          "sha256": "724874e810904d43f22a91f7968fa3753ca4586230eb159e5410216f18c45e5c"
+        },
+        "I3": {
+          "path": "70/I3.json",
+          "sha256": "1cfc932b0e3a419ec0a0c46abdb4af841378fae23e177e3b7acbf608e6247f49"
+        },
+        "I4": {
+          "path": "70/I4.json",
+          "sha256": "1cb446d480d7729d3df7a09da37152dc9a488ddee24b8934814c4134574a42bf"
+        },
+        "I5": {
+          "path": "70/I5.json",
+          "sha256": "a88b7a2ea71f579d406e20643d020bf8bb2090c9956ab015a4a18c3cb99bc14b"
+        }
+      }
+    },
+    {
+      "task_id": "71",
+      "schema_id": 1,
+      "init_sql_sha256": "efc168db1689eefcd8526d5b8ace6917a1aa8f792c0035e1c73aead2a9e4b75c",
+      "anomalies": [
+        {
+          "anomaly": "INSERT_LARGE_DATA",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        },
+        {
+          "anomaly": "LOCK_CONTENTION",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "71/I1.json",
+          "sha256": "6337f03f6a8843514d401b14ddb873da1eca82251a844188074a46fe3378177a"
+        },
+        "I2": {
+          "path": "71/I2.json",
+          "sha256": "7cfe6ecb1a38fde50e05916e96f12ee90183cfadc6affa4cc6402f7706138c0c"
+        },
+        "I3": {
+          "path": "71/I3.json",
+          "sha256": "2694c3309be025d0b7c1fc7f90f68e500c31c5b9c33176560046731b18744fc8"
+        },
+        "I4": {
+          "path": "71/I4.json",
+          "sha256": "dab70f5881a3074a96980a744f929b9e6ee361f6d9114ab1aaf11cf2efbb1ab8"
+        },
+        "I5": {
+          "path": "71/I5.json",
+          "sha256": "62bf21b199e956c5c0b558bcf122dc1fef2160092943c66069e4396cb5e04f12"
+        }
+      }
+    },
+    {
+      "task_id": "78",
+      "schema_id": 0,
+      "init_sql_sha256": "218440e1f49475ff7a390e3df00d215b517d1a2a6bc5fd18952d7014352c3799",
+      "anomalies": [
+        {
+          "anomaly": "LOCK_CONTENTION",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        },
+        {
+          "anomaly": "REDUNDANT_INDEX",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "78/I1.json",
+          "sha256": "6e37c2d38ec57956219f706ba9eb4daba5f0aaac790b312ac944198a10ee0127"
+        },
+        "I2": {
+          "path": "78/I2.json",
+          "sha256": "3cbdcb80aa6fe9e29793b54c6637d0302c3f2d298ba513b1a29b34a1b1b906a3"
+        },
+        "I3": {
+          "path": "78/I3.json",
+          "sha256": "8f6de35099fe5f030e56d56353e97c9539ba3b1fa9f6261046f2e5186bbd79bc"
+        },
+        "I4": {
+          "path": "78/I4.json",
+          "sha256": "93c31e8d7cb51b338cc0bba1bc122e472c1d85f339ddc0bb839030c008345f20"
+        },
+        "I5": {
+          "path": "78/I5.json",
+          "sha256": "912ebc7d39480c79c2f1775754a2f7d39e2fa03903b83e6eeffadcfa0b669d19"
+        }
+      }
+    },
+    {
+      "task_id": "91",
+      "schema_id": 0,
+      "init_sql_sha256": "218440e1f49475ff7a390e3df00d215b517d1a2a6bc5fd18952d7014352c3799",
+      "anomalies": [
+        {
+          "anomaly": "REDUNDANT_INDEX",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        },
+        {
+          "anomaly": "VACUUM",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "91/I1.json",
+          "sha256": "f68775e449b8574057422b709f008a01c7e01d141c1149b7b559f81d005adf6e"
+        },
+        "I2": {
+          "path": "91/I2.json",
+          "sha256": "68b03ee0cb35f41a1a6a83170c5eec47090d430dbfa6e2258e7d898243a29da8"
+        },
+        "I3": {
+          "path": "91/I3.json",
+          "sha256": "91d10a19107be2fc9d1bc49474ced62c6df0a6b431c60c81984b5ad849e73d4a"
+        },
+        "I4": {
+          "path": "91/I4.json",
+          "sha256": "d9e752d464641a9e4bc1494a0947f7cda0d22833bb8fd1eb662e2a30d2a620d9"
+        },
+        "I5": {
+          "path": "91/I5.json",
+          "sha256": "de4f83d640f18824b89143ff71aa871bae92c7f62c6253951454f55d1e76bd52"
+        }
+      }
+    },
+    {
+      "task_id": "99",
+      "schema_id": 0,
+      "init_sql_sha256": "218440e1f49475ff7a390e3df00d215b517d1a2a6bc5fd18952d7014352c3799",
+      "anomalies": [
+        {
+          "anomaly": "INSERT_LARGE_DATA",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        },
+        {
+          "anomaly": "FETCH_LARGE_DATA",
+          "threads": 100,
+          "ncolumn": 20,
+          "nrow": 20000,
+          "colsize": 100
+        }
+      ],
+      "files": {
+        "I1": {
+          "path": "99/I1.json",
+          "sha256": "c441206be4d41fbec397e8df28a9a12157c5a2cfe986bef07e9d3ff712f9ae55"
+        },
+        "I2": {
+          "path": "99/I2.json",
+          "sha256": "2d831cddfafc7d6924a6b7868f210e05456526ec52ab5154222e49bd6505d9c9"
+        },
+        "I3": {
+          "path": "99/I3.json",
+          "sha256": "b0cec77955ca406c16a23b56f0fae0bb649c39b093bfc826939ae138ed93c640"
+        },
+        "I4": {
+          "path": "99/I4.json",
+          "sha256": "45243251133c6477e9962cf80b255b4cc74e26afdcd0446f8b51aa616896f73d"
+        },
+        "I5": {
+          "path": "99/I5.json",
+          "sha256": "7ab24097025da4e1dab14021d215ad77c1a11615542472663c0932622f44adf4"
+        }
+      }
+    }
+  ],
+  "postgres_server_version": "17.11 (Debian 17.11-1.pgdg13+2)"
+}

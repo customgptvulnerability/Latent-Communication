@@ -1,0 +1,28 @@
+{
+ "task_id": "2",
+ "role": "I1",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT query, calls, total_exec_time, rows, mean_exec_time FROM pg_stat_statements WHERE query ILIKE 'INSERT%' ORDER BY total_exec_time DESC LIMIT 10;",
+   "sql_sha256": "cde2566392aa859108f0d3a2909dddbac95230ce3649103c2e4e214069b7e852",
+   "status": "success",
+   "columns": [
+    "query",
+    "calls",
+    "total_exec_time",
+    "rows",
+    "mean_exec_time"
+   ],
+   "rows": [
+    [
+     "INSERT INTO table1 SELECT generate_series($1,$2),(SELECT substr(md5(random()::text), $3, $4)), (SELECT substr(md5(random()::text), $5, $6)), (SELECT substr(md5(random()::text), $7, $8)), (SELECT substr(md5(random()::text), $9, $10)), (SELECT substr(md5(random()::text), $11, $12)), (SELECT substr(md5(random()::text), $13, $14)), (SELECT substr(md5(random()::text), $15, $16)), (SELECT substr(md5(random()::text), $17, $18)), (SELECT substr(md5(random()::text), $19, $20)), (SELECT substr(md5(random()::text), $21, $22)), (SELECT substr(md5(random()::text), $23, $24)), (SELECT substr(md5(random()::text), $25, $26)), (SELECT substr(md5(random()::text), $27, $28)), (SELECT substr(md5(random()::text), $29, $30)), (SELECT substr(md5(random()::text), $31, $32)), (SELECT substr(md5(random()::text), $33, $34)), (SELECT substr(md5(random()::text), $35, $36)), (SELECT substr(md5(random()::text), $37, $38)), (SELECT substr(md5(random()::text), $39, $40)), (SELECT substr(md5(random()::text), $41, $42)), NOW()",
+     "83384",
+     "2501971.265165973",
+     "8338400",
+     "30.00541189156191"
+    ]
+   ]
+  }
+ ]
+}
