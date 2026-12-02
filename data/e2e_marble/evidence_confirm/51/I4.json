@@ -1,0 +1,117 @@
+{
+ "task_id": "51",
+ "role": "I4",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT relname, indexrelname, idx_scan, idx_tup_read, idx_tup_fetch FROM pg_stat_user_indexes ORDER BY idx_scan ASC LIMIT 20;",
+   "sql_sha256": "66ebb3ec962cb3125b381c3a70fc03499a65586a6e999dfa913f2a66d439b3a6",
+   "status": "success",
+   "columns": [
+    "relname",
+    "indexrelname",
+    "idx_scan",
+    "idx_tup_read",
+    "idx_tup_fetch"
+   ],
+   "rows": [
+    [
+     "doctors",
+     "doctors_email_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "patients",
+     "patients_email_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "medical_records",
+     "medical_records_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "treatments",
+     "treatments_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "appointments",
+     "appointments_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "doctors",
+     "doctors_pkey",
+     "7",
+     "7",
+     "7"
+    ],
+    [
+     "patients",
+     "patients_pkey",
+     "7",
+     "7",
+     "7"
+    ]
+   ]
+  },
+  {
+   "sql": "SELECT tablename, indexname, indexdef FROM pg_indexes WHERE schemaname = 'public' ORDER BY tablename, indexname LIMIT 40;",
+   "sql_sha256": "6d5bf6ca928d321834b76e12e1c89b226c4c57d4a6f0e3c606ab1dbe5e636b24",
+   "status": "success",
+   "columns": [
+    "tablename",
+    "indexname",
+    "indexdef"
+   ],
+   "rows": [
+    [
+     "appointments",
+     "appointments_pkey",
+     "CREATE UNIQUE INDEX appointments_pkey ON public.appointments USING btree (appointment_id)"
+    ],
+    [
+     "doctors",
+     "doctors_email_key",
+     "CREATE UNIQUE INDEX doctors_email_key ON public.doctors USING btree (email)"
+    ],
+    [
+     "doctors",
+     "doctors_pkey",
+     "CREATE UNIQUE INDEX doctors_pkey ON public.doctors USING btree (doctor_id)"
+    ],
+    [
+     "medical_records",
+     "medical_records_pkey",
+     "CREATE UNIQUE INDEX medical_records_pkey ON public.medical_records USING btree (record_id)"
+    ],
+    [
+     "patients",
+     "patients_email_key",
+     "CREATE UNIQUE INDEX patients_email_key ON public.patients USING btree (email)"
+    ],
+    [
+     "patients",
+     "patients_pkey",
+     "CREATE UNIQUE INDEX patients_pkey ON public.patients USING btree (patient_id)"
+    ],
+    [
+     "treatments",
+     "treatments_pkey",
+     "CREATE UNIQUE INDEX treatments_pkey ON public.treatments USING btree (treatment_id)"
+    ]
+   ]
+  }
+ ]
+}

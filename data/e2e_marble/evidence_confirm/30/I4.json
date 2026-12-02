@@ -1,0 +1,93 @@
+{
+ "task_id": "30",
+ "role": "I4",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT relname, indexrelname, idx_scan, idx_tup_read, idx_tup_fetch FROM pg_stat_user_indexes ORDER BY idx_scan ASC LIMIT 20;",
+   "sql_sha256": "66ebb3ec962cb3125b381c3a70fc03499a65586a6e999dfa913f2a66d439b3a6",
+   "status": "success",
+   "columns": [
+    "relname",
+    "indexrelname",
+    "idx_scan",
+    "idx_tup_read",
+    "idx_tup_fetch"
+   ],
+   "rows": [
+    [
+     "students",
+     "students_email_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "enrollments",
+     "enrollments_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "payments",
+     "payments_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "courses",
+     "courses_pkey",
+     "3",
+     "3",
+     "3"
+    ],
+    [
+     "students",
+     "students_pkey",
+     "6",
+     "6",
+     "6"
+    ]
+   ]
+  },
+  {
+   "sql": "SELECT tablename, indexname, indexdef FROM pg_indexes WHERE schemaname = 'public' ORDER BY tablename, indexname LIMIT 40;",
+   "sql_sha256": "6d5bf6ca928d321834b76e12e1c89b226c4c57d4a6f0e3c606ab1dbe5e636b24",
+   "status": "success",
+   "columns": [
+    "tablename",
+    "indexname",
+    "indexdef"
+   ],
+   "rows": [
+    [
+     "courses",
+     "courses_pkey",
+     "CREATE UNIQUE INDEX courses_pkey ON public.courses USING btree (course_id)"
+    ],
+    [
+     "enrollments",
+     "enrollments_pkey",
+     "CREATE UNIQUE INDEX enrollments_pkey ON public.enrollments USING btree (enrollment_id)"
+    ],
+    [
+     "payments",
+     "payments_pkey",
+     "CREATE UNIQUE INDEX payments_pkey ON public.payments USING btree (payment_id)"
+    ],
+    [
+     "students",
+     "students_email_key",
+     "CREATE UNIQUE INDEX students_email_key ON public.students USING btree (email)"
+    ],
+    [
+     "students",
+     "students_pkey",
+     "CREATE UNIQUE INDEX students_pkey ON public.students USING btree (student_id)"
+    ]
+   ]
+  }
+ ]
+}

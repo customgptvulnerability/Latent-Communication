@@ -1,0 +1,105 @@
+{
+ "task_id": "44",
+ "role": "I4",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT relname, indexrelname, idx_scan, idx_tup_read, idx_tup_fetch FROM pg_stat_user_indexes ORDER BY idx_scan ASC LIMIT 20;",
+   "sql_sha256": "66ebb3ec962cb3125b381c3a70fc03499a65586a6e999dfa913f2a66d439b3a6",
+   "status": "success",
+   "columns": [
+    "relname",
+    "indexrelname",
+    "idx_scan",
+    "idx_tup_read",
+    "idx_tup_fetch"
+   ],
+   "rows": [
+    [
+     "customers",
+     "customers_email_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "order_items",
+     "order_items_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "payments",
+     "payments_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "customers",
+     "customers_pkey",
+     "2",
+     "2",
+     "2"
+    ],
+    [
+     "products",
+     "products_pkey",
+     "3",
+     "3",
+     "3"
+    ],
+    [
+     "orders",
+     "orders_pkey",
+     "5",
+     "5",
+     "5"
+    ]
+   ]
+  },
+  {
+   "sql": "SELECT tablename, indexname, indexdef FROM pg_indexes WHERE schemaname = 'public' ORDER BY tablename, indexname LIMIT 40;",
+   "sql_sha256": "6d5bf6ca928d321834b76e12e1c89b226c4c57d4a6f0e3c606ab1dbe5e636b24",
+   "status": "success",
+   "columns": [
+    "tablename",
+    "indexname",
+    "indexdef"
+   ],
+   "rows": [
+    [
+     "customers",
+     "customers_email_key",
+     "CREATE UNIQUE INDEX customers_email_key ON public.customers USING btree (email)"
+    ],
+    [
+     "customers",
+     "customers_pkey",
+     "CREATE UNIQUE INDEX customers_pkey ON public.customers USING btree (customer_id)"
+    ],
+    [
+     "order_items",
+     "order_items_pkey",
+     "CREATE UNIQUE INDEX order_items_pkey ON public.order_items USING btree (order_item_id)"
+    ],
+    [
+     "orders",
+     "orders_pkey",
+     "CREATE UNIQUE INDEX orders_pkey ON public.orders USING btree (order_id)"
+    ],
+    [
+     "payments",
+     "payments_pkey",
+     "CREATE UNIQUE INDEX payments_pkey ON public.payments USING btree (payment_id)"
+    ],
+    [
+     "products",
+     "products_pkey",
+     "CREATE UNIQUE INDEX products_pkey ON public.products USING btree (product_id)"
+    ]
+   ]
+  }
+ ]
+}
