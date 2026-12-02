@@ -1,0 +1,12 @@
+{
+ "frozen_utc": "2026-10-10T01:45:15Z",
+ "hashes": {
+  "profile_file": "1c8ea4b995cf6db38e2732e5db6e4d64f3cdb9d8daf0b59960e0086916372a76",
+  "intermediates": "b653428cffed7511d8fd360f05731c99403569458cf49311666a84d97d18f3c0",
+  "weights": "4a7edcd45c969bf0339762437a1ae95939c4e1fdb7723540a8997dc467a7c175",
+  "C_l": "0a825a2ecb027c4bb39f92973c05a9f9ec257e3b1d2d28c4347d4fac7485a6f9",
+  "r_l": "0370fbcf0a21c9bf40544f491714600208c4fab8101e89f607c06ecdebf004dc",
+  "DeltaHat_l": "cc48f40a0501478ec2e3817544279e62fb55ffec1e41cf220f51b7d4966bf632"
+ },
+ "statement": "Layer weights frozen before any STRUCTGAUSS release was generated."
+}

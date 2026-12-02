@@ -1,0 +1,60 @@
+{
+ "r2": "revision_r2_structured_gaussian",
+ "status": "post-review prospectively specified validation experiment; not part of the original preregistration; original C0 gate remains OUTCOME_D_STOP; STRUCTGAUSS is not formal DP",
+ "frozen_r2_sha256": [
+  "98cb14449dae6223e5273b2e6c7f535c6d7bd736cae0184f84deab90c83decba"
+ ],
+ "created_utc": "2026-10-10T08:40:16Z",
+ "n_workflows": 2640,
+ "n_structgauss_releases": 13200,
+ "matched_C3_verified_all": true,
+ "n_matched_C3_releases_verified": 13200,
+ "C_KV_values": [
+  767.2639770507812
+ ],
+ "sigma_C3_by_eps": {
+  "STRUCTGAUSS_eps0.5": [
+   15411.541240018936
+  ],
+  "STRUCTGAUSS_eps1": [
+   7741.660406407181
+  ],
+  "STRUCTGAUSS_eps2": [
+   3909.64686646969
+  ],
+  "STRUCTGAUSS_eps4": [
+   1999.8597098462699
+  ],
+  "STRUCTGAUSS_eps8": [
+   1063.6249715705358
+  ],
+  "STRUCTGAUSS_eps16": [
+   587.1842963381895
+  ],
+  "STRUCTGAUSS_eps32": [
+   339.0400168401369
+  ],
+  "STRUCTGAUSS_eps128": [
+   129.69972207376472
+  ],
+  "STRUCTGAUSS_eps512": [
+   56.2019566501916
+  ],
+  "STRUCTGAUSS_eps2048": [
+   27.113259492390263
+  ],
+  "STRUCTGAUSS_eps8192": [
+   13.441400331532133
+  ]
+ },
+ "pre_noise_clip_hash_constant_across_eps_per_release": true,
+ "n_distinct_base_draws": 13200,
+ "n_draws": 13200,
+ "structgauss_differs_from_C3_all": true,
+ "all_layers_perturbed_all": true,
+ "release_isolation_all": true,
+ "c0_fingerprints_verified": "asserted at run time for every role (run stops otherwise)",
+ "weights_sha256": [
+  "4a7edcd45c969bf0339762437a1ae95939c4e1fdb7723540a8997dc467a7c175"
+ ]
+}

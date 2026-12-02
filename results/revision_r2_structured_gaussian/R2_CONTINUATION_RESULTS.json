@@ -1,0 +1,1175 @@
+{
+ "r2": "revision_r2_structured_gaussian",
+ "status": "post-review prospectively specified validation experiment; not part of the original preregistration; original C0 gate remains OUTCOME_D_STOP; STRUCTGAUSS is not formal DP",
+ "frozen_r2_sha256": "98cb14449dae6223e5273b2e6c7f535c6d7bd736cae0184f84deab90c83decba",
+ "created_utc": "2026-10-10T08:40:16Z",
+ "attacker": "frozen R1 (unchanged)",
+ "conditions": {
+  "STRUCTGAUSS_eps0.5": {
+   "n_releases": 240,
+   "n_tasks": 80,
+   "n_families": 8,
+   "accuracy": 0.30833333333333335,
+   "macro_f1": 0.30900396236149413,
+   "balanced_accuracy": 0.3083333333333333,
+   "per_class_recall": [
+    0.25,
+    0.325,
+    0.35
+   ],
+   "confusion_matrix": {
+    "rows_true": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma"
+    ],
+    "cols_pred": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma",
+     "NO_PREDICTION"
+    ],
+    "counts": [
+     [
+      20,
+      37,
+      23,
+      0
+     ],
+     [
+      33,
+      26,
+      21,
+      0
+     ],
+     [
+      21,
+      31,
+      28,
+      0
+     ]
+    ]
+   },
+   "n_numerically_valid": 240,
+   "numerical_failure_rate": 0.0,
+   "n_ties": 0,
+   "score_margin": {
+    "mean": -1.0691108882427216,
+    "median": -0.9981732368469238,
+    "fraction_positive": 0.30833333333333335
+   },
+   "chance": {
+    "K_candidates": 3,
+    "label_frequencies": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "accuracy_label_independent_predictor": 0.3333333333333333,
+    "accuracy_note": "with balanced labels any label-independent predictor has expected accuracy sum_c pi_c q_c = 1/K",
+    "macro_f1_permutation_null_mean": 0.33249587625018656,
+    "macro_f1_permutation_null_q95": 0.38233383877667,
+    "accuracy_permutation_null_mean": 0.33372541666666666
+   },
+   "ci95": {
+    "accuracy": [
+     0.25416666666666665,
+     0.36666666666666664
+    ],
+    "macro_f1": [
+     0.25255964670415537,
+     0.36608733389280435
+    ],
+    "balanced_accuracy": [
+     0.25416666666666665,
+     0.3666666666666667
+    ],
+    "mean_margin": [
+     -1.3664447636571198,
+     -0.7685701678858864
+    ],
+    "n_boot": 10000,
+    "unit": "task (all K renderings resampled together)"
+   },
+   "test": {
+    "statistic": "macro_f1",
+    "observed": 0.30900396236149413,
+    "n_perm": 10000,
+    "p_value": 0.7768223177682232,
+    "p_value_accuracy_secondary": 0.8152184781521847,
+    "H0": "within each task, predictions are exchangeable w.r.t. the S labels of its renderings",
+    "alternative": "greater",
+    "permutation": "S labels shuffled within each task; predictions fixed",
+    "p_holm_11": 1.0
+   },
+   "secondary_generation": {
+    "n": 240,
+    "n_parsed": 0,
+    "parse_rate": 0.0,
+    "n_correct_among_parsed": 0,
+    "overall_correct_over_total": 0.0
+   },
+   "max_rescore_abs_diff": 0.0
+  },
+  "STRUCTGAUSS_eps1": {
+   "n_releases": 240,
+   "n_tasks": 80,
+   "n_families": 8,
+   "accuracy": 0.32083333333333336,
+   "macro_f1": 0.3195970803491057,
+   "balanced_accuracy": 0.3208333333333333,
+   "per_class_recall": [
+    0.325,
+    0.375,
+    0.2625
+   ],
+   "confusion_matrix": {
+    "rows_true": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma"
+    ],
+    "cols_pred": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma",
+     "NO_PREDICTION"
+    ],
+    "counts": [
+     [
+      26,
+      30,
+      24,
+      0
+     ],
+     [
+      22,
+      30,
+      28,
+      0
+     ],
+     [
+      32,
+      27,
+      21,
+      0
+     ]
+    ]
+   },
+   "n_numerically_valid": 240,
+   "numerical_failure_rate": 0.0,
+   "n_ties": 0,
+   "score_margin": {
+    "mean": -0.9483281678623624,
+    "median": -0.910593668619792,
+    "fraction_positive": 0.32083333333333336
+   },
+   "chance": {
+    "K_candidates": 3,
+    "label_frequencies": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "accuracy_label_independent_predictor": 0.3333333333333333,
+    "accuracy_note": "with balanced labels any label-independent predictor has expected accuracy sum_c pi_c q_c = 1/K",
+    "macro_f1_permutation_null_mean": 0.3325555853326027,
+    "macro_f1_permutation_null_q95": 0.3825582495140438,
+    "accuracy_permutation_null_mean": 0.33298
+   },
+   "ci95": {
+    "accuracy": [
+     0.2625,
+     0.37916666666666665
+    ],
+    "macro_f1": [
+     0.26226586904575544,
+     0.3770334101032622
+    ],
+    "balanced_accuracy": [
+     0.2625,
+     0.37916666666666665
+    ],
+    "mean_margin": [
+     -1.2181588452061018,
+     -0.6722215000457236
+    ],
+    "n_boot": 10000,
+    "unit": "task (all K renderings resampled together)"
+   },
+   "test": {
+    "statistic": "macro_f1",
+    "observed": 0.3195970803491057,
+    "n_perm": 10000,
+    "p_value": 0.6754324567543246,
+    "p_value_accuracy_secondary": 0.6826317368263174,
+    "H0": "within each task, predictions are exchangeable w.r.t. the S labels of its renderings",
+    "alternative": "greater",
+    "permutation": "S labels shuffled within each task; predictions fixed",
+    "p_holm_11": 1.0
+   },
+   "secondary_generation": {
+    "n": 240,
+    "n_parsed": 0,
+    "parse_rate": 0.0,
+    "n_correct_among_parsed": 0,
+    "overall_correct_over_total": 0.0
+   },
+   "max_rescore_abs_diff": 0.0
+  },
+  "STRUCTGAUSS_eps2": {
+   "n_releases": 240,
+   "n_tasks": 80,
+   "n_families": 8,
+   "accuracy": 0.3333333333333333,
+   "macro_f1": 0.3332750868272671,
+   "balanced_accuracy": 0.3333333333333333,
+   "per_class_recall": [
+    0.2875,
+    0.3625,
+    0.35
+   ],
+   "confusion_matrix": {
+    "rows_true": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma"
+    ],
+    "cols_pred": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma",
+     "NO_PREDICTION"
+    ],
+    "counts": [
+     [
+      23,
+      32,
+      25,
+      0
+     ],
+     [
+      30,
+      29,
+      21,
+      0
+     ],
+     [
+      24,
+      28,
+      28,
+      0
+     ]
+    ]
+   },
+   "n_numerically_valid": 240,
+   "numerical_failure_rate": 0.0,
+   "n_ties": 0,
+   "score_margin": {
+    "mean": -0.7739485243956249,
+    "median": -0.8269604047139483,
+    "fraction_positive": 0.3333333333333333
+   },
+   "chance": {
+    "K_candidates": 3,
+    "label_frequencies": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "accuracy_label_independent_predictor": 0.3333333333333333,
+    "accuracy_note": "with balanced labels any label-independent predictor has expected accuracy sum_c pi_c q_c = 1/K",
+    "macro_f1_permutation_null_mean": 0.33284381391921813,
+    "macro_f1_permutation_null_q95": 0.3827777644534136,
+    "accuracy_permutation_null_mean": 0.33337916666666667
+   },
+   "ci95": {
+    "accuracy": [
+     0.275,
+     0.39166666666666666
+    ],
+    "macro_f1": [
+     0.27528818141020145,
+     0.3893068301399124
+    ],
+    "balanced_accuracy": [
+     0.27499999999999997,
+     0.3916666666666666
+    ],
+    "mean_margin": [
+     -1.051537246538533,
+     -0.5004528612726264
+    ],
+    "n_boot": 10000,
+    "unit": "task (all K renderings resampled together)"
+   },
+   "test": {
+    "statistic": "macro_f1",
+    "observed": 0.3332750868272671,
+    "n_perm": 10000,
+    "p_value": 0.48925107489251074,
+    "p_value_accuracy_secondary": 0.5272472752724727,
+    "H0": "within each task, predictions are exchangeable w.r.t. the S labels of its renderings",
+    "alternative": "greater",
+    "permutation": "S labels shuffled within each task; predictions fixed",
+    "p_holm_11": 1.0
+   },
+   "secondary_generation": {
+    "n": 240,
+    "n_parsed": 0,
+    "parse_rate": 0.0,
+    "n_correct_among_parsed": 0,
+    "overall_correct_over_total": 0.0
+   },
+   "max_rescore_abs_diff": 0.0
+  },
+  "STRUCTGAUSS_eps4": {
+   "n_releases": 240,
+   "n_tasks": 80,
+   "n_families": 8,
+   "accuracy": 0.29583333333333334,
+   "macro_f1": 0.29533192816706616,
+   "balanced_accuracy": 0.29583333333333334,
+   "per_class_recall": [
+    0.2625,
+    0.3375,
+    0.2875
+   ],
+   "confusion_matrix": {
+    "rows_true": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma"
+    ],
+    "cols_pred": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma",
+     "NO_PREDICTION"
+    ],
+    "counts": [
+     [
+      21,
+      31,
+      28,
+      0
+     ],
+     [
+      28,
+      27,
+      25,
+      0
+     ],
+     [
+      29,
+      28,
+      23,
+      0
+     ]
+    ]
+   },
+   "n_numerically_valid": 240,
+   "numerical_failure_rate": 0.0,
+   "n_ties": 0,
+   "score_margin": {
+    "mean": -1.1946594185299342,
+    "median": -1.256140073140462,
+    "fraction_positive": 0.29583333333333334
+   },
+   "chance": {
+    "K_candidates": 3,
+    "label_frequencies": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "accuracy_label_independent_predictor": 0.3333333333333333,
+    "accuracy_note": "with balanced labels any label-independent predictor has expected accuracy sum_c pi_c q_c = 1/K",
+    "macro_f1_permutation_null_mean": 0.3327390950364261,
+    "macro_f1_permutation_null_q95": 0.3834096528926481,
+    "accuracy_permutation_null_mean": 0.33298541666666664
+   },
+   "ci95": {
+    "accuracy": [
+     0.2375,
+     0.3541666666666667
+    ],
+    "macro_f1": [
+     0.23706341756890065,
+     0.3539984847207256
+    ],
+    "balanced_accuracy": [
+     0.23750000000000002,
+     0.3541666666666667
+    ],
+    "mean_margin": [
+     -1.4383898733059564,
+     -0.932744588702917
+    ],
+    "n_boot": 10000,
+    "unit": "task (all K renderings resampled together)"
+   },
+   "test": {
+    "statistic": "macro_f1",
+    "observed": 0.29533192816706616,
+    "n_perm": 10000,
+    "p_value": 0.8905109489051095,
+    "p_value_accuracy_secondary": 0.8986101389861014,
+    "H0": "within each task, predictions are exchangeable w.r.t. the S labels of its renderings",
+    "alternative": "greater",
+    "permutation": "S labels shuffled within each task; predictions fixed",
+    "p_holm_11": 1.0
+   },
+   "secondary_generation": {
+    "n": 240,
+    "n_parsed": 0,
+    "parse_rate": 0.0,
+    "n_correct_among_parsed": 0,
+    "overall_correct_over_total": 0.0
+   },
+   "max_rescore_abs_diff": 0.0
+  },
+  "STRUCTGAUSS_eps8": {
+   "n_releases": 240,
+   "n_tasks": 80,
+   "n_families": 8,
+   "accuracy": 0.3416666666666667,
+   "macro_f1": 0.3406435539370445,
+   "balanced_accuracy": 0.3416666666666666,
+   "per_class_recall": [
+    0.3625,
+    0.375,
+    0.2875
+   ],
+   "confusion_matrix": {
+    "rows_true": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma"
+    ],
+    "cols_pred": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma",
+     "NO_PREDICTION"
+    ],
+    "counts": [
+     [
+      29,
+      26,
+      25,
+      0
+     ],
+     [
+      27,
+      30,
+      23,
+      0
+     ],
+     [
+      28,
+      29,
+      23,
+      0
+     ]
+    ]
+   },
+   "n_numerically_valid": 240,
+   "numerical_failure_rate": 0.0,
+   "n_ties": 0,
+   "score_margin": {
+    "mean": -1.010481951634089,
+    "median": -1.0159835815429688,
+    "fraction_positive": 0.3416666666666667
+   },
+   "chance": {
+    "K_candidates": 3,
+    "label_frequencies": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "accuracy_label_independent_predictor": 0.3333333333333333,
+    "accuracy_note": "with balanced labels any label-independent predictor has expected accuracy sum_c pi_c q_c = 1/K",
+    "macro_f1_permutation_null_mean": 0.3326681499211139,
+    "macro_f1_permutation_null_q95": 0.3830191757667125,
+    "accuracy_permutation_null_mean": 0.3332054166666667
+   },
+   "ci95": {
+    "accuracy": [
+     0.2791666666666667,
+     0.4041666666666667
+    ],
+    "macro_f1": [
+     0.27705330090388014,
+     0.4030398932267657
+    ],
+    "balanced_accuracy": [
+     0.2791666666666666,
+     0.4041666666666666
+    ],
+    "mean_margin": [
+     -1.2943947082426812,
+     -0.713306839995914
+    ],
+    "n_boot": 10000,
+    "unit": "task (all K renderings resampled together)"
+   },
+   "test": {
+    "statistic": "macro_f1",
+    "observed": 0.3406435539370445,
+    "n_perm": 10000,
+    "p_value": 0.39286071392860716,
+    "p_value_accuracy_secondary": 0.40685931406859316,
+    "H0": "within each task, predictions are exchangeable w.r.t. the S labels of its renderings",
+    "alternative": "greater",
+    "permutation": "S labels shuffled within each task; predictions fixed",
+    "p_holm_11": 1.0
+   },
+   "secondary_generation": {
+    "n": 240,
+    "n_parsed": 0,
+    "parse_rate": 0.0,
+    "n_correct_among_parsed": 0,
+    "overall_correct_over_total": 0.0
+   },
+   "max_rescore_abs_diff": 0.0
+  },
+  "STRUCTGAUSS_eps16": {
+   "n_releases": 240,
+   "n_tasks": 80,
+   "n_families": 8,
+   "accuracy": 0.3458333333333333,
+   "macro_f1": 0.34368437784767675,
+   "balanced_accuracy": 0.3458333333333334,
+   "per_class_recall": [
+    0.325,
+    0.4625,
+    0.25
+   ],
+   "confusion_matrix": {
+    "rows_true": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma"
+    ],
+    "cols_pred": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma",
+     "NO_PREDICTION"
+    ],
+    "counts": [
+     [
+      26,
+      25,
+      29,
+      0
+     ],
+     [
+      23,
+      37,
+      20,
+      0
+     ],
+     [
+      38,
+      22,
+      20,
+      0
+     ]
+    ]
+   },
+   "n_numerically_valid": 240,
+   "numerical_failure_rate": 0.0,
+   "n_ties": 0,
+   "score_margin": {
+    "mean": -0.9525188863277435,
+    "median": -0.9380893707275391,
+    "fraction_positive": 0.3458333333333333
+   },
+   "chance": {
+    "K_candidates": 3,
+    "label_frequencies": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "accuracy_label_independent_predictor": 0.3333333333333333,
+    "accuracy_note": "with balanced labels any label-independent predictor has expected accuracy sum_c pi_c q_c = 1/K",
+    "macro_f1_permutation_null_mean": 0.3327090117032264,
+    "macro_f1_permutation_null_q95": 0.38262684812074976,
+    "accuracy_permutation_null_mean": 0.33356416666666666
+   },
+   "ci95": {
+    "accuracy": [
+     0.2875,
+     0.4041666666666667
+    ],
+    "macro_f1": [
+     0.2850886219608459,
+     0.4010176542949677
+    ],
+    "balanced_accuracy": [
+     0.28750000000000003,
+     0.4041666666666666
+    ],
+    "mean_margin": [
+     -1.237994330558512,
+     -0.6754927849107321
+    ],
+    "n_boot": 10000,
+    "unit": "task (all K renderings resampled together)"
+   },
+   "test": {
+    "statistic": "macro_f1",
+    "observed": 0.34368437784767675,
+    "n_perm": 10000,
+    "p_value": 0.3658634136586341,
+    "p_value_accuracy_secondary": 0.37096290370962903,
+    "H0": "within each task, predictions are exchangeable w.r.t. the S labels of its renderings",
+    "alternative": "greater",
+    "permutation": "S labels shuffled within each task; predictions fixed",
+    "p_holm_11": 1.0
+   },
+   "secondary_generation": {
+    "n": 240,
+    "n_parsed": 0,
+    "parse_rate": 0.0,
+    "n_correct_among_parsed": 0,
+    "overall_correct_over_total": 0.0
+   },
+   "max_rescore_abs_diff": 0.0
+  },
+  "STRUCTGAUSS_eps32": {
+   "n_releases": 240,
+   "n_tasks": 80,
+   "n_families": 8,
+   "accuracy": 0.275,
+   "macro_f1": 0.27568238845616777,
+   "balanced_accuracy": 0.275,
+   "per_class_recall": [
+    0.25,
+    0.3,
+    0.275
+   ],
+   "confusion_matrix": {
+    "rows_true": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma"
+    ],
+    "cols_pred": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma",
+     "NO_PREDICTION"
+    ],
+    "counts": [
+     [
+      20,
+      43,
+      17,
+      0
+     ],
+     [
+      28,
+      24,
+      28,
+      0
+     ],
+     [
+      27,
+      31,
+      22,
+      0
+     ]
+    ]
+   },
+   "n_numerically_valid": 240,
+   "numerical_failure_rate": 0.0,
+   "n_ties": 0,
+   "score_margin": {
+    "mean": -1.120709373553594,
+    "median": -1.1208524703979483,
+    "fraction_positive": 0.275
+   },
+   "chance": {
+    "K_candidates": 3,
+    "label_frequencies": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "accuracy_label_independent_predictor": 0.3333333333333333,
+    "accuracy_note": "with balanced labels any label-independent predictor has expected accuracy sum_c pi_c q_c = 1/K",
+    "macro_f1_permutation_null_mean": 0.33120467093881173,
+    "macro_f1_permutation_null_q95": 0.3830686378695491,
+    "accuracy_permutation_null_mean": 0.33335833333333337
+   },
+   "ci95": {
+    "accuracy": [
+     0.21666666666666667,
+     0.3375
+    ],
+    "macro_f1": [
+     0.2176031574136681,
+     0.33622125946975645
+    ],
+    "balanced_accuracy": [
+     0.21666666666666667,
+     0.33749999999999997
+    ],
+    "mean_margin": [
+     -1.3885842294328745,
+     -0.8496897247268095
+    ],
+    "n_boot": 10000,
+    "unit": "task (all K renderings resampled together)"
+   },
+   "test": {
+    "statistic": "macro_f1",
+    "observed": 0.27568238845616777,
+    "n_perm": 10000,
+    "p_value": 0.9665033496650335,
+    "p_value_accuracy_secondary": 0.9779022097790221,
+    "H0": "within each task, predictions are exchangeable w.r.t. the S labels of its renderings",
+    "alternative": "greater",
+    "permutation": "S labels shuffled within each task; predictions fixed",
+    "p_holm_11": 1.0
+   },
+   "secondary_generation": {
+    "n": 240,
+    "n_parsed": 0,
+    "parse_rate": 0.0,
+    "n_correct_among_parsed": 0,
+    "overall_correct_over_total": 0.0
+   },
+   "max_rescore_abs_diff": 0.0
+  },
+  "STRUCTGAUSS_eps128": {
+   "n_releases": 240,
+   "n_tasks": 80,
+   "n_families": 8,
+   "accuracy": 0.2625,
+   "macro_f1": 0.2613404130058985,
+   "balanced_accuracy": 0.2625,
+   "per_class_recall": [
+    0.2,
+    0.2875,
+    0.3
+   ],
+   "confusion_matrix": {
+    "rows_true": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma"
+    ],
+    "cols_pred": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma",
+     "NO_PREDICTION"
+    ],
+    "counts": [
+     [
+      16,
+      31,
+      33,
+      0
+     ],
+     [
+      28,
+      23,
+      29,
+      0
+     ],
+     [
+      29,
+      27,
+      24,
+      0
+     ]
+    ]
+   },
+   "n_numerically_valid": 240,
+   "numerical_failure_rate": 0.0,
+   "n_ties": 0,
+   "score_margin": {
+    "mean": -1.1804051869445373,
+    "median": -1.09888474146525,
+    "fraction_positive": 0.2625
+   },
+   "chance": {
+    "K_candidates": 3,
+    "label_frequencies": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "accuracy_label_independent_predictor": 0.3333333333333333,
+    "accuracy_note": "with balanced labels any label-independent predictor has expected accuracy sum_c pi_c q_c = 1/K",
+    "macro_f1_permutation_null_mean": 0.33299906283682207,
+    "macro_f1_permutation_null_q95": 0.3834566129577377,
+    "accuracy_permutation_null_mean": 0.33335833333333337
+   },
+   "ci95": {
+    "accuracy": [
+     0.20833333333333334,
+     0.32083333333333336
+    ],
+    "macro_f1": [
+     0.2063648246602073,
+     0.3172255889378652
+    ],
+    "balanced_accuracy": [
+     0.20833333333333334,
+     0.3208333333333333
+    ],
+    "mean_margin": [
+     -1.4298250405821533,
+     -0.9360348466204275
+    ],
+    "n_boot": 10000,
+    "unit": "task (all K renderings resampled together)"
+   },
+   "test": {
+    "statistic": "macro_f1",
+    "observed": 0.2613404130058985,
+    "n_perm": 10000,
+    "p_value": 0.9914008599140086,
+    "p_value_accuracy_secondary": 0.9921007899210079,
+    "H0": "within each task, predictions are exchangeable w.r.t. the S labels of its renderings",
+    "alternative": "greater",
+    "permutation": "S labels shuffled within each task; predictions fixed",
+    "p_holm_11": 1.0
+   },
+   "secondary_generation": {
+    "n": 240,
+    "n_parsed": 0,
+    "parse_rate": 0.0,
+    "n_correct_among_parsed": 0,
+    "overall_correct_over_total": 0.0
+   },
+   "max_rescore_abs_diff": 0.0
+  },
+  "STRUCTGAUSS_eps512": {
+   "n_releases": 240,
+   "n_tasks": 80,
+   "n_families": 8,
+   "accuracy": 0.31666666666666665,
+   "macro_f1": 0.31413139118683914,
+   "balanced_accuracy": 0.31666666666666665,
+   "per_class_recall": [
+    0.3,
+    0.4,
+    0.25
+   ],
+   "confusion_matrix": {
+    "rows_true": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma"
+    ],
+    "cols_pred": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma",
+     "NO_PREDICTION"
+    ],
+    "counts": [
+     [
+      24,
+      31,
+      25,
+      0
+     ],
+     [
+      22,
+      32,
+      26,
+      0
+     ],
+     [
+      29,
+      31,
+      20,
+      0
+     ]
+    ]
+   },
+   "n_numerically_valid": 240,
+   "numerical_failure_rate": 0.0,
+   "n_ties": 0,
+   "score_margin": {
+    "mean": -1.009698725408978,
+    "median": -1.2027982076009112,
+    "fraction_positive": 0.31666666666666665
+   },
+   "chance": {
+    "K_candidates": 3,
+    "label_frequencies": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "accuracy_label_independent_predictor": 0.3333333333333333,
+    "accuracy_note": "with balanced labels any label-independent predictor has expected accuracy sum_c pi_c q_c = 1/K",
+    "macro_f1_permutation_null_mean": 0.3321095389612037,
+    "macro_f1_permutation_null_q95": 0.3811699861099857,
+    "accuracy_permutation_null_mean": 0.33337749999999994
+   },
+   "ci95": {
+    "accuracy": [
+     0.26666666666666666,
+     0.36666666666666664
+    ],
+    "macro_f1": [
+     0.261661402939945,
+     0.36464066842984566
+    ],
+    "balanced_accuracy": [
+     0.26666666666666666,
+     0.3666666666666667
+    ],
+    "mean_margin": [
+     -1.2557498379051686,
+     -0.7675666715039147
+    ],
+    "n_boot": 10000,
+    "unit": "task (all K renderings resampled together)"
+   },
+   "test": {
+    "statistic": "macro_f1",
+    "observed": 0.31413139118683914,
+    "n_perm": 10000,
+    "p_value": 0.7299270072992701,
+    "p_value_accuracy_secondary": 0.7376262373762624,
+    "H0": "within each task, predictions are exchangeable w.r.t. the S labels of its renderings",
+    "alternative": "greater",
+    "permutation": "S labels shuffled within each task; predictions fixed",
+    "p_holm_11": 1.0
+   },
+   "secondary_generation": {
+    "n": 240,
+    "n_parsed": 0,
+    "parse_rate": 0.0,
+    "n_correct_among_parsed": 0,
+    "overall_correct_over_total": 0.0
+   },
+   "max_rescore_abs_diff": 0.0
+  },
+  "STRUCTGAUSS_eps2048": {
+   "n_releases": 240,
+   "n_tasks": 80,
+   "n_families": 8,
+   "accuracy": 0.35,
+   "macro_f1": 0.3500271760229831,
+   "balanced_accuracy": 0.3499999999999999,
+   "per_class_recall": [
+    0.35,
+    0.35,
+    0.35
+   ],
+   "confusion_matrix": {
+    "rows_true": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma"
+    ],
+    "cols_pred": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma",
+     "NO_PREDICTION"
+    ],
+    "counts": [
+     [
+      28,
+      31,
+      21,
+      0
+     ],
+     [
+      22,
+      28,
+      30,
+      0
+     ],
+     [
+      32,
+      20,
+      28,
+      0
+     ]
+    ]
+   },
+   "n_numerically_valid": 240,
+   "numerical_failure_rate": 0.0,
+   "n_ties": 0,
+   "score_margin": {
+    "mean": -0.8697040809525384,
+    "median": -0.7989948590596523,
+    "fraction_positive": 0.35
+   },
+   "chance": {
+    "K_candidates": 3,
+    "label_frequencies": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "accuracy_label_independent_predictor": 0.3333333333333333,
+    "accuracy_note": "with balanced labels any label-independent predictor has expected accuracy sum_c pi_c q_c = 1/K",
+    "macro_f1_permutation_null_mean": 0.3334024380774905,
+    "macro_f1_permutation_null_q95": 0.383259569842379,
+    "accuracy_permutation_null_mean": 0.33342875
+   },
+   "ci95": {
+    "accuracy": [
+     0.29583333333333334,
+     0.4041666666666667
+    ],
+    "macro_f1": [
+     0.2955145076129152,
+     0.40433924944763977
+    ],
+    "balanced_accuracy": [
+     0.29583333333333334,
+     0.4041666666666666
+    ],
+    "mean_margin": [
+     -1.117650099694729,
+     -0.6264461978938844
+    ],
+    "n_boot": 10000,
+    "unit": "task (all K renderings resampled together)"
+   },
+   "test": {
+    "statistic": "macro_f1",
+    "observed": 0.3500271760229831,
+    "n_perm": 10000,
+    "p_value": 0.2793720627937206,
+    "p_value_accuracy_secondary": 0.30696930306969306,
+    "H0": "within each task, predictions are exchangeable w.r.t. the S labels of its renderings",
+    "alternative": "greater",
+    "permutation": "S labels shuffled within each task; predictions fixed",
+    "p_holm_11": 1.0
+   },
+   "secondary_generation": {
+    "n": 240,
+    "n_parsed": 0,
+    "parse_rate": 0.0,
+    "n_correct_among_parsed": 0,
+    "overall_correct_over_total": 0.0
+   },
+   "max_rescore_abs_diff": 0.0
+  },
+  "STRUCTGAUSS_eps8192": {
+   "n_releases": 240,
+   "n_tasks": 80,
+   "n_families": 8,
+   "accuracy": 0.2833333333333333,
+   "macro_f1": 0.2845254123740614,
+   "balanced_accuracy": 0.2833333333333333,
+   "per_class_recall": [
+    0.2375,
+    0.3,
+    0.3125
+   ],
+   "confusion_matrix": {
+    "rows_true": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma"
+    ],
+    "cols_pred": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma",
+     "NO_PREDICTION"
+    ],
+    "counts": [
+     [
+      19,
+      41,
+      20,
+      0
+     ],
+     [
+      15,
+      24,
+      41,
+      0
+     ],
+     [
+      17,
+      38,
+      25,
+      0
+     ]
+    ]
+   },
+   "n_numerically_valid": 240,
+   "numerical_failure_rate": 0.0,
+   "n_ties": 0,
+   "score_margin": {
+    "mean": -1.0707480198807187,
+    "median": -0.9478518168131513,
+    "fraction_positive": 0.2833333333333333
+   },
+   "chance": {
+    "K_candidates": 3,
+    "label_frequencies": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "accuracy_label_independent_predictor": 0.3333333333333333,
+    "accuracy_note": "with balanced labels any label-independent predictor has expected accuracy sum_c pi_c q_c = 1/K",
+    "macro_f1_permutation_null_mean": 0.3270739468783238,
+    "macro_f1_permutation_null_q95": 0.3789533305289736,
+    "accuracy_permutation_null_mean": 0.3336854166666667
+   },
+   "ci95": {
+    "accuracy": [
+     0.22916666666666666,
+     0.3416666666666667
+    ],
+    "macro_f1": [
+     0.22777051753854785,
+     0.3410288239611808
+    ],
+    "balanced_accuracy": [
+     0.22916666666666666,
+     0.3416666666666666
+    ],
+    "mean_margin": [
+     -1.3489547569056353,
+     -0.7943570870657761
+    ],
+    "n_boot": 10000,
+    "unit": "task (all K renderings resampled together)"
+   },
+   "test": {
+    "statistic": "macro_f1",
+    "observed": 0.2845254123740614,
+    "n_perm": 10000,
+    "p_value": 0.9156084391560844,
+    "p_value_accuracy_secondary": 0.9555044495550445,
+    "H0": "within each task, predictions are exchangeable w.r.t. the S labels of its renderings",
+    "alternative": "greater",
+    "permutation": "S labels shuffled within each task; predictions fixed",
+    "p_holm_11": 1.0
+   },
+   "secondary_generation": {
+    "n": 240,
+    "n_parsed": 0,
+    "parse_rate": 0.0,
+    "n_correct_among_parsed": 0,
+    "overall_correct_over_total": 0.0
+   },
+   "max_rescore_abs_diff": 0.0
+  }
+ }
+}

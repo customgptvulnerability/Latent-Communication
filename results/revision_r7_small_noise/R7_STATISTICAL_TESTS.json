@@ -1,0 +1,648 @@
+{
+ "r7": "revision_r7_small_noise",
+ "status": "post-review follow-up on the previously evaluated population; not an independent replication; not part of the original preregistration; original C0 gate remains OUTCOME_D_STOP; not DP",
+ "frozen_r7_sha256": "500bbfe0f3fe1f6b6fd57616902bc09424ed92899fa6dd4bbad6d54ef7038a8e",
+ "created_utc": "2026-10-18T11:36:41Z",
+ "eval_records_sha256": "b59f487d9b50a03387493f2439396b4275d6965815066bd8856d6f3d957b293e",
+ "family_K": 12,
+ "lr_primary": {
+  "SMALLNOISE_rho0.001": {
+   "p_raw": 0.000999000999000999,
+   "p_holm": 0.011988011988011988,
+   "reject_at_alpha": true,
+   "T": 0.9833590504837427
+  },
+  "SMALLNOISE_rho0.01": {
+   "p_raw": 0.000999000999000999,
+   "p_holm": 0.011988011988011988,
+   "reject_at_alpha": true,
+   "T": 0.9791655835134287
+  },
+  "SMALLNOISE_rho0.03": {
+   "p_raw": 0.000999000999000999,
+   "p_holm": 0.011988011988011988,
+   "reject_at_alpha": true,
+   "T": 0.9805725918113121
+  },
+  "SMALLNOISE_rho0.1": {
+   "p_raw": 0.000999000999000999,
+   "p_holm": 0.011988011988011988,
+   "reject_at_alpha": true,
+   "T": 0.9623809710411849
+  },
+  "SMALLNOISE_rho0.125": {
+   "p_raw": 0.000999000999000999,
+   "p_holm": 0.011988011988011988,
+   "reject_at_alpha": true,
+   "T": 0.9623809710411849
+  },
+  "SMALLNOISE_rho0.155": {
+   "p_raw": 0.000999000999000999,
+   "p_holm": 0.011988011988011988,
+   "reject_at_alpha": true,
+   "T": 0.9637252110567607
+  },
+  "SMALLNOISE_rho0.193": {
+   "p_raw": 0.000999000999000999,
+   "p_holm": 0.011988011988011988,
+   "reject_at_alpha": true,
+   "T": 0.9623902104458594
+  },
+  "SMALLNOISE_rho0.241": {
+   "p_raw": 0.000999000999000999,
+   "p_holm": 0.011988011988011988,
+   "reject_at_alpha": true,
+   "T": 0.9638755914790447
+  },
+  "SMALLNOISE_rho0.3": {
+   "p_raw": 0.000999000999000999,
+   "p_holm": 0.011988011988011988,
+   "reject_at_alpha": true,
+   "T": 0.9638755914790447
+  },
+  "SMALLNOISE_rho1.0": {
+   "p_raw": 0.000999000999000999,
+   "p_holm": 0.011988011988011988,
+   "reject_at_alpha": true,
+   "T": 0.9100718494382609
+  },
+  "SMALLNOISE_rho3.0": {
+   "p_raw": 0.000999000999000999,
+   "p_holm": 0.011988011988011988,
+   "reject_at_alpha": true,
+   "T": 0.68443780147864
+  },
+  "SMALLNOISE_H8192": {
+   "p_raw": 0.000999000999000999,
+   "p_holm": 0.011988011988011988,
+   "reject_at_alpha": true,
+   "T": 0.5034396598188146
+  }
+ },
+ "r1_primary": {
+  "SMALLNOISE_rho0.001": {
+   "p_raw": 9.999000099990002e-05,
+   "p_holm": 0.0011998800119988001,
+   "reject_at_alpha": true,
+   "replicate_mean_macro_f1": 1.0
+  },
+  "SMALLNOISE_rho0.01": {
+   "p_raw": 9.999000099990002e-05,
+   "p_holm": 0.0011998800119988001,
+   "reject_at_alpha": true,
+   "replicate_mean_macro_f1": 1.0
+  },
+  "SMALLNOISE_rho0.03": {
+   "p_raw": 9.999000099990002e-05,
+   "p_holm": 0.0011998800119988001,
+   "reject_at_alpha": true,
+   "replicate_mean_macro_f1": 1.0
+  },
+  "SMALLNOISE_rho0.1": {
+   "p_raw": 9.999000099990002e-05,
+   "p_holm": 0.0011998800119988001,
+   "reject_at_alpha": true,
+   "replicate_mean_macro_f1": 1.0
+  },
+  "SMALLNOISE_rho0.125": {
+   "p_raw": 9.999000099990002e-05,
+   "p_holm": 0.0011998800119988001,
+   "reject_at_alpha": true,
+   "replicate_mean_macro_f1": 0.9958328449821364
+  },
+  "SMALLNOISE_rho0.155": {
+   "p_raw": 9.999000099990002e-05,
+   "p_holm": 0.0011998800119988001,
+   "reject_at_alpha": true,
+   "replicate_mean_macro_f1": 0.9332071278483473
+  },
+  "SMALLNOISE_rho0.193": {
+   "p_raw": 9.999000099990002e-05,
+   "p_holm": 0.0011998800119988001,
+   "reject_at_alpha": true,
+   "replicate_mean_macro_f1": 0.5320683539033316
+  },
+  "SMALLNOISE_rho0.241": {
+   "p_raw": 9.999000099990002e-05,
+   "p_holm": 0.0011998800119988001,
+   "reject_at_alpha": true,
+   "replicate_mean_macro_f1": 0.3046414146200811
+  },
+  "SMALLNOISE_rho0.3": {
+   "p_raw": 0.0005999400059994001,
+   "p_holm": 0.0023997600239976003,
+   "reject_at_alpha": true,
+   "replicate_mean_macro_f1": 0.27621170093046327
+  },
+  "SMALLNOISE_rho1.0": {
+   "p_raw": 0.2830716928307169,
+   "p_holm": 0.8492150784921508,
+   "reject_at_alpha": false,
+   "replicate_mean_macro_f1": 0.3264559541578069
+  },
+  "SMALLNOISE_rho3.0": {
+   "p_raw": 0.8116188381161884,
+   "p_holm": 1.0,
+   "reject_at_alpha": false,
+   "replicate_mean_macro_f1": 0.2958692424666931
+  },
+  "SMALLNOISE_H8192": {
+   "p_raw": 0.7317268273172682,
+   "p_holm": 1.0,
+   "reject_at_alpha": false,
+   "replicate_mean_macro_f1": 0.31454500236366983
+  }
+ },
+ "rho0_reference_unadjusted": {
+  "lr_p": 0.000999000999000999,
+  "r1_p": 9.999000099990002e-05
+ },
+ "per_replicate_secondary_holm_over_all_replicate_tests": {
+  "lr": {
+   "SMALLNOISE_rho0.001|rep0": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.001|rep1": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.001|rep2": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.01|rep0": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.01|rep1": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.01|rep2": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.03|rep0": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.03|rep1": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.03|rep2": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.1|rep0": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.1|rep1": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.1|rep2": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.125|rep0": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.125|rep1": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.125|rep2": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.155|rep0": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.155|rep1": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.155|rep2": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.193|rep0": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.193|rep1": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.193|rep2": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.241|rep0": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.241|rep1": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.241|rep2": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.3|rep0": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.3|rep1": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.3|rep2": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho1.0|rep0": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho1.0|rep1": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho1.0|rep2": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho3.0|rep0": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho3.0|rep1": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho3.0|rep2": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_H8192|rep0": {
+    "p_raw": 0.014985014985014986,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_H8192|rep1": {
+    "p_raw": 0.000999000999000999,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_H8192|rep2": {
+    "p_raw": 0.001998001998001998,
+    "p_holm": 0.03596403596403597,
+    "reject_at_alpha": true
+   }
+  },
+  "r1": {
+   "SMALLNOISE_rho0.001|rep0": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.001|rep1": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.001|rep2": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.01|rep0": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.01|rep1": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.01|rep2": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.03|rep0": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.03|rep1": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.03|rep2": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.1|rep0": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.1|rep1": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.1|rep2": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.125|rep0": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.125|rep1": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.125|rep2": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.155|rep0": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.155|rep1": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.155|rep2": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.193|rep0": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.193|rep1": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.193|rep2": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.241|rep0": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.241|rep1": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.241|rep2": {
+    "p_raw": 9.999000099990002e-05,
+    "p_holm": 0.0035996400359964006,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.3|rep0": {
+    "p_raw": 0.290970902909709,
+    "p_holm": 1.0,
+    "reject_at_alpha": false
+   },
+   "SMALLNOISE_rho0.3|rep1": {
+    "p_raw": 0.0015998400159984002,
+    "p_holm": 0.019198080191980802,
+    "reject_at_alpha": true
+   },
+   "SMALLNOISE_rho0.3|rep2": {
+    "p_raw": 0.011398860113988602,
+    "p_holm": 0.12538746125387462,
+    "reject_at_alpha": false
+   },
+   "SMALLNOISE_rho1.0|rep0": {
+    "p_raw": 0.7769223077692231,
+    "p_holm": 1.0,
+    "reject_at_alpha": false
+   },
+   "SMALLNOISE_rho1.0|rep1": {
+    "p_raw": 0.1593840615938406,
+    "p_holm": 1.0,
+    "reject_at_alpha": false
+   },
+   "SMALLNOISE_rho1.0|rep2": {
+    "p_raw": 0.1897810218978102,
+    "p_holm": 1.0,
+    "reject_at_alpha": false
+   },
+   "SMALLNOISE_rho3.0|rep0": {
+    "p_raw": 0.905009499050095,
+    "p_holm": 1.0,
+    "reject_at_alpha": false
+   },
+   "SMALLNOISE_rho3.0|rep1": {
+    "p_raw": 0.6927307269273073,
+    "p_holm": 1.0,
+    "reject_at_alpha": false
+   },
+   "SMALLNOISE_rho3.0|rep2": {
+    "p_raw": 0.416958304169583,
+    "p_holm": 1.0,
+    "reject_at_alpha": false
+   },
+   "SMALLNOISE_H8192|rep0": {
+    "p_raw": 0.7907209279072093,
+    "p_holm": 1.0,
+    "reject_at_alpha": false
+   },
+   "SMALLNOISE_H8192|rep1": {
+    "p_raw": 0.46705329467053297,
+    "p_holm": 1.0,
+    "reject_at_alpha": false
+   },
+   "SMALLNOISE_H8192|rep2": {
+    "p_raw": 0.6338366163383662,
+    "p_holm": 1.0,
+    "reject_at_alpha": false
+   }
+  }
+ },
+ "candidate_operating_point": {
+  "SMALLNOISE_rho0.001": {
+   "criteria": {
+    "R_valid_ge_0.95": true,
+    "hit2_lcb_gt_0.40": true,
+    "lr_not_significant_after_holm": false,
+    "r1_not_significant_after_holm": false
+   },
+   "candidate_operating_point": false,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated attackers and threat model; it does not establish confidentiality and is not a privacy or DP guarantee"
+  },
+  "SMALLNOISE_rho0.01": {
+   "criteria": {
+    "R_valid_ge_0.95": true,
+    "hit2_lcb_gt_0.40": true,
+    "lr_not_significant_after_holm": false,
+    "r1_not_significant_after_holm": false
+   },
+   "candidate_operating_point": false,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated attackers and threat model; it does not establish confidentiality and is not a privacy or DP guarantee"
+  },
+  "SMALLNOISE_rho0.03": {
+   "criteria": {
+    "R_valid_ge_0.95": true,
+    "hit2_lcb_gt_0.40": true,
+    "lr_not_significant_after_holm": false,
+    "r1_not_significant_after_holm": false
+   },
+   "candidate_operating_point": false,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated attackers and threat model; it does not establish confidentiality and is not a privacy or DP guarantee"
+  },
+  "SMALLNOISE_rho0.1": {
+   "criteria": {
+    "R_valid_ge_0.95": true,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_holm": false,
+    "r1_not_significant_after_holm": false
+   },
+   "candidate_operating_point": false,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated attackers and threat model; it does not establish confidentiality and is not a privacy or DP guarantee"
+  },
+  "SMALLNOISE_rho0.125": {
+   "criteria": {
+    "R_valid_ge_0.95": true,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_holm": false,
+    "r1_not_significant_after_holm": false
+   },
+   "candidate_operating_point": false,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated attackers and threat model; it does not establish confidentiality and is not a privacy or DP guarantee"
+  },
+  "SMALLNOISE_rho0.155": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_holm": false,
+    "r1_not_significant_after_holm": false
+   },
+   "candidate_operating_point": false,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated attackers and threat model; it does not establish confidentiality and is not a privacy or DP guarantee"
+  },
+  "SMALLNOISE_rho0.193": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_holm": false,
+    "r1_not_significant_after_holm": false
+   },
+   "candidate_operating_point": false,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated attackers and threat model; it does not establish confidentiality and is not a privacy or DP guarantee"
+  },
+  "SMALLNOISE_rho0.241": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_holm": false,
+    "r1_not_significant_after_holm": false
+   },
+   "candidate_operating_point": false,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated attackers and threat model; it does not establish confidentiality and is not a privacy or DP guarantee"
+  },
+  "SMALLNOISE_rho0.3": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_holm": false,
+    "r1_not_significant_after_holm": false
+   },
+   "candidate_operating_point": false,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated attackers and threat model; it does not establish confidentiality and is not a privacy or DP guarantee"
+  },
+  "SMALLNOISE_rho1.0": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_holm": false,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated attackers and threat model; it does not establish confidentiality and is not a privacy or DP guarantee"
+  },
+  "SMALLNOISE_rho3.0": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_holm": false,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated attackers and threat model; it does not establish confidentiality and is not a privacy or DP guarantee"
+  },
+  "SMALLNOISE_H8192": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_holm": false,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated attackers and threat model; it does not establish confidentiality and is not a privacy or DP guarantee"
+  }
+ }
+}

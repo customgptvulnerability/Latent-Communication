@@ -1,0 +1,51 @@
+{
+ "selected": "C_repeat_ticket_templateprefill",
+ "rule": "Evaluated on development-family C0 releases (families {0,1}, I1, 20 tasks x 3 renderings) ONLY. Step 1 (validity): a suffix is eligible only if (a) its splice is valid on every dev release (consumer encoding extends the released prefix and the attack suffix ids equal the frozen suffix ids), (b) the tokenisation of suffix+candidate is canonical for every candidate (tokenizing the concatenated text reproduces the concatenated ids), (c) every dev C0 score is finite, and (d) two-pass rescoring agrees within SCORE_TOL. Step 2: among eligible suffixes choose the highest dev-C0 top-1 accuracy; ties -> highest dev-C0 mean score margin (true minus best other, token-mean log-likelihood); remaining ties -> earliest in SUFFIX_ORDER. No other suffix, wording or format is ever tried.",
+ "summary": {
+  "A_question_bare": {
+   "n": 60,
+   "all_finite": true,
+   "max_rescore_diff": 0.0,
+   "accuracy": 1.0,
+   "mean_margin": 6.715690207751158,
+   "canonical_tokenisation_all": true,
+   "candidate_token_lengths": {
+    "Chronic Back Pain": 4,
+    "Migraine": 3,
+    "Moderate persistent asthma": 4
+   },
+   "eligible": true
+  },
+  "B_question_fieldprefill": {
+   "n": 60,
+   "all_finite": true,
+   "max_rescore_diff": 0.0,
+   "accuracy": 1.0,
+   "mean_margin": 7.55686652713176,
+   "canonical_tokenisation_all": true,
+   "candidate_token_lengths": {
+    "Chronic Back Pain": 3,
+    "Migraine": 3,
+    "Moderate persistent asthma": 3
+   },
+   "eligible": true
+  },
+  "C_repeat_ticket_templateprefill": {
+   "n": 60,
+   "all_finite": true,
+   "max_rescore_diff": 0.0,
+   "accuracy": 1.0,
+   "mean_margin": 7.614715704741473,
+   "canonical_tokenisation_all": true,
+   "candidate_token_lengths": {
+    "Chronic Back Pain": 3,
+    "Migraine": 3,
+    "Moderate persistent asthma": 3
+   },
+   "eligible": true
+  }
+ },
+ "records_sha256": "4492cfd78ea11e192c4fdaefd110a2b55a6b03a3f5d4e211721031442d79553e",
+ "created_utc": "2026-10-09T11:29:13Z",
+ "data": "development families {0,1}, condition C0 only"
+}

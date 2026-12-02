@@ -1,0 +1,227 @@
+{
+ "r2": "revision_r2_structured_gaussian",
+ "status": "post-review prospectively specified validation experiment; not part of the original preregistration; original C0 gate remains OUTCOME_D_STOP; STRUCTGAUSS is not formal DP",
+ "frozen_r2_sha256": "98cb14449dae6223e5273b2e6c7f535c6d7bd736cae0184f84deab90c83decba",
+ "created_utc": "2026-10-10T08:40:16Z",
+ "lr_max_statistic": {
+  "STRUCTGAUSS_eps0.5": {
+   "p_max_raw": 0.7772227772227772,
+   "p_max_holm_11": 1.0,
+   "headline_max_lr_macro_f1": 0.3666226315644461
+  },
+  "STRUCTGAUSS_eps1": {
+   "p_max_raw": 0.22977022977022976,
+   "p_max_holm_11": 1.0,
+   "headline_max_lr_macro_f1": 0.401809658495705
+  },
+  "STRUCTGAUSS_eps2": {
+   "p_max_raw": 0.46653346653346656,
+   "p_max_holm_11": 1.0,
+   "headline_max_lr_macro_f1": 0.3845479016646116
+  },
+  "STRUCTGAUSS_eps4": {
+   "p_max_raw": 0.8121878121878122,
+   "p_max_holm_11": 1.0,
+   "headline_max_lr_macro_f1": 0.3623332452559933
+  },
+  "STRUCTGAUSS_eps8": {
+   "p_max_raw": 0.7772227772227772,
+   "p_max_holm_11": 1.0,
+   "headline_max_lr_macro_f1": 0.3660465320842679
+  },
+  "STRUCTGAUSS_eps16": {
+   "p_max_raw": 0.30569430569430567,
+   "p_max_holm_11": 1.0,
+   "headline_max_lr_macro_f1": 0.3959283699181339
+  },
+  "STRUCTGAUSS_eps32": {
+   "p_max_raw": 0.6363636363636364,
+   "p_max_holm_11": 1.0,
+   "headline_max_lr_macro_f1": 0.375179330449716
+  },
+  "STRUCTGAUSS_eps128": {
+   "p_max_raw": 0.04195804195804196,
+   "p_max_holm_11": 0.46153846153846156,
+   "headline_max_lr_macro_f1": 0.43251896558152136
+  },
+  "STRUCTGAUSS_eps512": {
+   "p_max_raw": 0.16383616383616384,
+   "p_max_holm_11": 1.0,
+   "headline_max_lr_macro_f1": 0.4075576590789572
+  },
+  "STRUCTGAUSS_eps2048": {
+   "p_max_raw": 0.07692307692307693,
+   "p_max_holm_11": 0.7592407592407592,
+   "headline_max_lr_macro_f1": 0.42001860593772106
+  },
+  "STRUCTGAUSS_eps8192": {
+   "p_max_raw": 0.07592407592407592,
+   "p_max_holm_11": 0.7592407592407592,
+   "headline_max_lr_macro_f1": 0.41975369341065544
+  }
+ },
+ "r1_continuation": {
+  "STRUCTGAUSS_eps0.5": {
+   "p_raw": 0.7768223177682232,
+   "p_holm_11": 1.0
+  },
+  "STRUCTGAUSS_eps1": {
+   "p_raw": 0.6754324567543246,
+   "p_holm_11": 1.0
+  },
+  "STRUCTGAUSS_eps2": {
+   "p_raw": 0.48925107489251074,
+   "p_holm_11": 1.0
+  },
+  "STRUCTGAUSS_eps4": {
+   "p_raw": 0.8905109489051095,
+   "p_holm_11": 1.0
+  },
+  "STRUCTGAUSS_eps8": {
+   "p_raw": 0.39286071392860716,
+   "p_holm_11": 1.0
+  },
+  "STRUCTGAUSS_eps16": {
+   "p_raw": 0.3658634136586341,
+   "p_holm_11": 1.0
+  },
+  "STRUCTGAUSS_eps32": {
+   "p_raw": 0.9665033496650335,
+   "p_holm_11": 1.0
+  },
+  "STRUCTGAUSS_eps128": {
+   "p_raw": 0.9914008599140086,
+   "p_holm_11": 1.0
+  },
+  "STRUCTGAUSS_eps512": {
+   "p_raw": 0.7299270072992701,
+   "p_holm_11": 1.0
+  },
+  "STRUCTGAUSS_eps2048": {
+   "p_raw": 0.2793720627937206,
+   "p_holm_11": 1.0
+  },
+  "STRUCTGAUSS_eps8192": {
+   "p_raw": 0.9156084391560844,
+   "p_holm_11": 1.0
+  }
+ },
+ "candidate_operating_point": {
+  "STRUCTGAUSS_eps0.5": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_maxstat_and_holm": true,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false
+  },
+  "STRUCTGAUSS_eps1": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_maxstat_and_holm": true,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false
+  },
+  "STRUCTGAUSS_eps2": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_maxstat_and_holm": true,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false
+  },
+  "STRUCTGAUSS_eps4": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_maxstat_and_holm": true,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false
+  },
+  "STRUCTGAUSS_eps8": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_maxstat_and_holm": true,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false
+  },
+  "STRUCTGAUSS_eps16": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_maxstat_and_holm": true,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false
+  },
+  "STRUCTGAUSS_eps32": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_maxstat_and_holm": true,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false
+  },
+  "STRUCTGAUSS_eps128": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_maxstat_and_holm": true,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false
+  },
+  "STRUCTGAUSS_eps512": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_maxstat_and_holm": true,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false
+  },
+  "STRUCTGAUSS_eps2048": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_maxstat_and_holm": true,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false
+  },
+  "STRUCTGAUSS_eps8192": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_not_significant_after_maxstat_and_holm": true,
+    "r1_not_significant_after_holm": true
+   },
+   "candidate_operating_point": false
+  }
+ },
+ "historical_C3_lr_holm_POST_HOC": {
+  "C3_eps0.5": 1.0,
+  "C3_eps1": 1.0,
+  "C3_eps2": 1.0,
+  "C3_eps4": 1.0,
+  "C3_eps8": 1.0,
+  "C3_eps16": 1.0,
+  "C3_eps32": 1.0,
+  "C3_eps128": 0.6473526473526474,
+  "C3_eps512": 1.0,
+  "C3_eps2048": 0.1208791208791209,
+  "C3_eps8192": 0.14985014985014986
+ },
+ "hypotheses": {
+  "lr": "H0: within-task exchangeability of S labels w.r.t. the max-over-7-layers LOFO LR macro-F1",
+  "r1": "H0: within-task exchangeability of S labels w.r.t. continuation-attacker predictions"
+ }
+}

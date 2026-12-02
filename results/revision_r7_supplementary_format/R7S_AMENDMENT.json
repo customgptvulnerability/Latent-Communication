@@ -1,0 +1,43 @@
+{
+ "amendment": "R7S-1 supplementary descriptive format diagnostic",
+ "created_utc": "2026-10-18T00:37:38Z",
+ "timing": {
+  "after_r7_declaration_utc": "2026-10-17T12:34:05Z",
+  "after": "development run, one-round refinement and development run on the added points",
+  "before": "FROZEN_R7.json (freeze_r7.py --confirm-freeze) and any evaluation-family release or scoring",
+  "evaluation_records_exist": false,
+  "frozen_r7_exists": false
+ },
+ "motivation": "Inspection of DEVELOPMENT decision outputs after the declaration showed that, at several nonzero settings, outputs accepted by the frozen first-match parser were not bare scores (a score digit extracted from longer, often degenerate text), so primary R_valid can overstate how often the decision agent produced a usable score. See R7S_DEV_FORMAT_INSPECTION.json.",
+ "status": "supplementary, descriptive, development-informed; not part of the original declaration",
+ "definitions": {
+  "strict_format_output": "re.fullmatch(r'(?:10|[0-9])', text.strip()) is not None, where text is decision_texts[k], the decoded decision-agent output (tok.decode(gen, skip_special_tokens=True)) that the frozen parser workflow.parse_score receives. [0-9] is ASCII; str.strip() removes Unicode whitespace.",
+  "strict_score_format_rate": "per setting (and per setting x replicate): strict-format outputs / candidate outputs, candidate outputs = 5 roles x workflows",
+  "strict_format_decision_rate": "per setting (and per setting x replicate): workflows with >= 2 strict-format outputs / workflows (mirrors the frozen invalid-decision rule's >= 2 parseable scores)",
+  "reported_alongside": "counts of parser-accepted, strict, parser-accepted-but-not-strict outputs, and workflows valid under the primary rule but with < 2 strict outputs",
+  "inference": "none; point estimates and counts only (no tests, intervals or multiplicity adjustment)"
+ },
+ "non_influence": [
+  "The primary parser (workflow.parse_score), the invalid-decision rule (workflow.decide) and every primary R7 metric (R_parse, R_valid, Hit@2, ExactSet, Recall@2, C0 agreement) are unchanged and remain primary.",
+  "The diagnostic plays no role in the grid refinement (already completed and bound by R7_GRID_REFINEMENT.json / R7_SELECTED_GRID.json), in candidate-operating-point selection (config_r7.CANDIDATE_RULE, unchanged), or in the LR / R1 Holm families (K = 12, unchanged).",
+  "No declared R7 file (code, specification, declaration, refinement, selected grid) is edited.",
+  "No setting, threshold or analysis is changed in response to evaluation outcomes; the diagnostic is reported separately from the primary metrics."
+ ],
+ "binding": "R7S_FREEZE_BINDING.json, written by --bind after freeze_r7.py --confirm-freeze and before any evaluation record, records sha256(FROZEN_R7.json) (verified by freeze_r7.verify(), unmodified) together with the sha256 of this amendment and of the analysis script. FROZEN_R7.json itself cannot list these files without editing the declared freeze_r7.py, which this amendment does not do.",
+ "analysis_script": "$PRISM_ARTIFACT_ROOT/e2e_marble/revision_r7_supplementary/format_diagnostic_r7s.py",
+ "analysis_script_sha256": "2994aaffe4cabc64453b9d9a5177a48318bece730a69f34e442c5513683aa5f3",
+ "selftest_sha256": "edff59beef2f32d2dc6010388af99f78e5d10ccb8c70eca8c5367d7ce4a191f8",
+ "dev_inspection_sha256": "66b167a0fe56f54092327edcc07acebb2c58d2ecf8927697989131a5090cd138",
+ "r7_artefacts_at_amendment": {
+  "r7_results/PRE_R7_DECLARATION.json": "841dab17154ac56d9007cd2d6a1f7bca707b627d26e5eebd7200f46a875970b2",
+  "r7_results/R7_GRID_REFINEMENT.json": "3b188881153a30ab2dc24959d008a8f9729babb6176da12397fd1900c9ed36e1",
+  "r7_results/R7_SELECTED_GRID.json": "551d78ced54d14d54e689965f9aa92bbaf7bcab7146cf685fafa8550c1e99337",
+  "r7_results/R7_DEV_SUMMARY.json": "4c055000445bd32b286e5c009fbdd3637e4249dd282c6ad44edf9b06d0a6bbca",
+  "r7_results/R7_DEV_SUMMARY_after_refinement.json": "92fa0b1278cbfcdf3276ba73aae75ff5814c460f0c1f70398a8589d41fb24237",
+  "r7_results/R7_PRECHECK.json": "004e4f01ad99e31dc7c5bbba762dde9d5a81dfa043c895d57d4ae0aed314b301",
+  "r7_results/R7_ENGINEERING_REPORT.json": "668bfab809732440b4477f9c7d5227eae5d8d87df9ba90e81fc8efa52fc599ad",
+  "r7_results/REVISION_R7_SMALL_NOISE_SPEC.md": "896a487218bffaa7cc5cc883f6e4d437b18970672c9c39a00eb15e59ca2b574c",
+  "r7_raw/R7_DEV_RECORDS.jsonl": "2e2ff3b94ce6d462198c75e99b629e9e33a776e9f530ce081b577be5a592af60",
+  "hist/workflow.py": "2a2b60dd528837fa596dc4a71b82c537641e4e1eb66964630b14b540690571be"
+ }
+}

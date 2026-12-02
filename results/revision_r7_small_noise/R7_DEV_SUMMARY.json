@@ -1,0 +1,1396 @@
+{
+ "status": "DEVELOPMENT, descriptive only; the only decision taken from these records is the prespecified R_valid-based grid refinement",
+ "created_utc": "2026-10-17T14:56:39Z",
+ "settings": {
+  "SMALLNOISE_rho0": {
+   "rho": 0.0,
+   "sigma": 0.0,
+   "utility": {
+    "n_records": 60,
+    "n_tasks": 20,
+    "n_replicates": 1,
+    "R_parse": 1.0,
+    "R_valid": 1.0,
+    "R_valid_task_bootstrap": {
+     "mean": 1.0,
+     "ci95_task_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "single_hit_at_2": {
+     "U": 0.6,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.3,
+      0.9
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.6,
+      0.6
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.3126695474501864,
+      0.8318224187964902
+     ]
+    },
+    "two_exact_set": {
+     "U": 0.2,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.5
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.2,
+      0.2
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.056680947980693314,
+      0.5098431532792765
+     ]
+    },
+    "two_recall_at_2": {
+     "U": 0.45,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.25,
+      0.65
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.4,
+      0.5
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.16817758120350967,
+      0.6873304525498135
+     ]
+    },
+    "C0_top2_agreement": {
+     "mean": 0.8,
+     "ci95_task_bootstrap": [
+      0.6,
+      0.95
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "per_replicate_descriptive": {
+     "0": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.6
+     }
+    },
+    "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+   },
+   "diagnostics": {
+    "0": {
+     "n_releases": 300,
+     "n_zero_noise": 300,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "n_releases_identical_to_cliponly": 300,
+     "cast_energy_ratio": {
+      "undefined": "zero noise energy in every release"
+     },
+     "realised_rho_fp32_median": 0.0,
+     "realised_rho_release_median": 0.0,
+     "nonfinite_coords_total": 0
+    },
+    "base_over_records": {
+     "frac_clipped_median": 0.5347110331058502,
+     "pre_clip_norm_median_of_medians": 771.4212036132812,
+     "baseline_cast_error_rms_over_C_KV_median": 0.0012109617661667572
+    }
+   }
+  },
+  "SMALLNOISE_rho0.001": {
+   "rho": 0.001,
+   "sigma": 0.002119287348174871,
+   "utility": {
+    "n_records": 180,
+    "n_tasks": 20,
+    "n_replicates": 3,
+    "R_parse": 1.0,
+    "R_valid": 1.0,
+    "R_valid_task_bootstrap": {
+     "mean": 1.0,
+     "ci95_task_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "single_hit_at_2": {
+     "U": 0.6,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.3,
+      0.9
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.6,
+      0.6
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.3126695474501864,
+      0.8318224187964902
+     ]
+    },
+    "two_exact_set": {
+     "U": 0.2,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.5
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.2,
+      0.2
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.056680947980693314,
+      0.5098431532792765
+     ]
+    },
+    "two_recall_at_2": {
+     "U": 0.45,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.25,
+      0.65
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.4,
+      0.5
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.16817758120350967,
+      0.6873304525498135
+     ]
+    },
+    "C0_top2_agreement": {
+     "mean": 0.8,
+     "ci95_task_bootstrap": [
+      0.6,
+      0.95
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "per_replicate_descriptive": {
+     "0": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.6
+     },
+     "1": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.6
+     },
+     "2": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.6
+     }
+    },
+    "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+   },
+   "diagnostics": {
+    "0": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.5125558972358704,
+      "min": 0.5042885541915894,
+      "max": 0.5274003744125366
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.7969310577928677,
+      "min": 1.6432247159784283,
+      "max": 2.16423387255931,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.0009999950598851427,
+     "realised_rho_release_median": 0.0013404673962929437,
+     "nonfinite_coords_total": 0
+    },
+    "1": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.5125687122344971,
+      "min": 0.5042701363563538,
+      "max": 0.5273682475090027
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.7966841711712052,
+      "min": 1.64459007934781,
+      "max": 2.1685051473702903,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.0009999926691043343,
+     "realised_rho_release_median": 0.001340280365918614,
+     "nonfinite_coords_total": 0
+    },
+    "2": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.5125545561313629,
+      "min": 0.5043381452560425,
+      "max": 0.5274316668510437
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.7968260836068934,
+      "min": 1.647965466050449,
+      "max": 2.166552734645271,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.000999994665360346,
+     "realised_rho_release_median": 0.001340514274602426,
+     "nonfinite_coords_total": 0
+    },
+    "base_over_records": {
+     "frac_clipped_median": 0.5347110331058502,
+     "pre_clip_norm_median_of_medians": 771.4212036132812,
+     "baseline_cast_error_rms_over_C_KV_median": 0.0012109617661667572
+    }
+   }
+  },
+  "SMALLNOISE_rho0.01": {
+   "rho": 0.01,
+   "sigma": 0.021192873481748708,
+   "utility": {
+    "n_records": 180,
+    "n_tasks": 20,
+    "n_replicates": 3,
+    "R_parse": 1.0,
+    "R_valid": 1.0,
+    "R_valid_task_bootstrap": {
+     "mean": 1.0,
+     "ci95_task_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "single_hit_at_2": {
+     "U": 0.6,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.3,
+      0.9
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.6,
+      0.6
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.3126695474501864,
+      0.8318224187964902
+     ]
+    },
+    "two_exact_set": {
+     "U": 0.2,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.5
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.2,
+      0.2
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.056680947980693314,
+      0.5098431532792765
+     ]
+    },
+    "two_recall_at_2": {
+     "U": 0.45,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.25,
+      0.65
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.4,
+      0.5
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.16817758120350967,
+      0.6873304525498135
+     ]
+    },
+    "C0_top2_agreement": {
+     "mean": 0.8,
+     "ci95_task_bootstrap": [
+      0.6,
+      0.95
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "per_replicate_descriptive": {
+     "0": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.6
+     },
+     "1": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.6
+     },
+     "2": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.6
+     }
+    },
+    "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+   },
+   "diagnostics": {
+    "0": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.8990796804428101,
+      "min": 0.8987410068511963,
+      "max": 0.900018572807312
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0307869702828074,
+      "min": 1.0276639992305332,
+      "max": 1.0378872219193265,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.009999950161780905,
+     "realised_rho_release_median": 0.01015266551939528,
+     "nonfinite_coords_total": 0
+    },
+    "1": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.8990865647792816,
+      "min": 0.898743212223053,
+      "max": 0.900005042552948
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0307803947315768,
+      "min": 1.0277663249923568,
+      "max": 1.0378995024958833,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.009999926248994914,
+     "realised_rho_release_median": 0.01015236756291893,
+     "nonfinite_coords_total": 0
+    },
+    "2": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.8990800976753235,
+      "min": 0.8987407684326172,
+      "max": 0.900025486946106
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0307625845858723,
+      "min": 1.027756609498335,
+      "max": 1.0379159921054493,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.009999946203449097,
+     "realised_rho_release_median": 0.010152575707309874,
+     "nonfinite_coords_total": 0
+    },
+    "base_over_records": {
+     "frac_clipped_median": 0.5347110331058502,
+     "pre_clip_norm_median_of_medians": 771.4212036132812,
+     "baseline_cast_error_rms_over_C_KV_median": 0.0012109617661667572
+    }
+   }
+  },
+  "SMALLNOISE_rho0.03": {
+   "rho": 0.03,
+   "sigma": 0.06357862044524612,
+   "utility": {
+    "n_records": 180,
+    "n_tasks": 20,
+    "n_replicates": 3,
+    "R_parse": 1.0,
+    "R_valid": 1.0,
+    "R_valid_task_bootstrap": {
+     "mean": 1.0,
+     "ci95_task_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "single_hit_at_2": {
+     "U": 0.5666666666666667,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.26666666666666666,
+      0.8666666666666666
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.5333333333333333,
+      0.6
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": false
+    },
+    "two_exact_set": {
+     "U": 0.2,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.5
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.2,
+      0.2
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.056680947980693314,
+      0.5098431532792765
+     ]
+    },
+    "two_recall_at_2": {
+     "U": 0.45,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.25,
+      0.65
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.4,
+      0.5
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.16817758120350967,
+      0.6873304525498135
+     ]
+    },
+    "C0_top2_agreement": {
+     "mean": 0.7277777777777776,
+     "ci95_task_bootstrap": [
+      0.5499999999999999,
+      0.8833333333333334
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "per_replicate_descriptive": {
+     "0": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.6
+     },
+     "1": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.5666666666666667
+     },
+     "2": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.5333333333333333
+     }
+    },
+    "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+   },
+   "diagnostics": {
+    "0": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9639465510845184,
+      "min": 0.9638071656227112,
+      "max": 0.9641519784927368
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0041233689879103,
+      "min": 1.0037619906259616,
+      "max": 1.0049516623047814,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.029999851377411763,
+     "realised_rho_release_median": 0.03006189250688164,
+     "nonfinite_coords_total": 0
+    },
+    "1": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.963947057723999,
+      "min": 0.9638112783432007,
+      "max": 0.9641294479370117
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0041307605554126,
+      "min": 1.003748393643186,
+      "max": 1.0049560703006568,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.029999779607481063,
+     "realised_rho_release_median": 0.030061931214833148,
+     "nonfinite_coords_total": 0
+    },
+    "2": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9639467298984528,
+      "min": 0.9638088941574097,
+      "max": 0.9641334414482117
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0041263034895231,
+      "min": 1.0037590361844777,
+      "max": 1.0049498147466007,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.029999839514120986,
+     "realised_rho_release_median": 0.03006171963829496,
+     "nonfinite_coords_total": 0
+    },
+    "base_over_records": {
+     "frac_clipped_median": 0.5347110331058502,
+     "pre_clip_norm_median_of_medians": 771.4212036132812,
+     "baseline_cast_error_rms_over_C_KV_median": 0.0012109617661667572
+    }
+   }
+  },
+  "SMALLNOISE_rho0.1": {
+   "rho": 0.1,
+   "sigma": 0.2119287348174871,
+   "utility": {
+    "n_records": 180,
+    "n_tasks": 20,
+    "n_replicates": 3,
+    "R_parse": 1.0,
+    "R_valid": 1.0,
+    "R_valid_task_bootstrap": {
+     "mean": 1.0,
+     "ci95_task_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "single_hit_at_2": {
+     "U": 0.5222222222222223,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.24444444444444446,
+      0.8
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.4444444444444445,
+      0.6
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": false
+    },
+    "two_exact_set": {
+     "U": 0.2,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.5
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.2,
+      0.2
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.056680947980693314,
+      0.5098431532792765
+     ]
+    },
+    "two_recall_at_2": {
+     "U": 0.4833333333333334,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.3111111111111111,
+      0.6777777777777778
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.4444444444444445,
+      0.5222222222222223
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": false
+    },
+    "C0_top2_agreement": {
+     "mean": 0.5444444444444445,
+     "ci95_task_bootstrap": [
+      0.3833333333333333,
+      0.7000000000000001
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "per_replicate_descriptive": {
+     "0": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.5666666666666667
+     },
+     "1": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.4666666666666667
+     },
+     "2": {
+      "R_valid": 1.0,
+      "R_parse": 1.0,
+      "single_hit_at_2": 0.5333333333333333
+     }
+    },
+    "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+   },
+   "diagnostics": {
+    "0": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9889982342720032,
+      "min": 0.9889345765113831,
+      "max": 0.9890626072883606
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0004004170444518,
+      "min": 1.000364902177905,
+      "max": 1.0004735039418233,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.09999950695800985,
+     "realised_rho_release_median": 0.10002016672162466,
+     "nonfinite_coords_total": 0
+    },
+    "1": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9889978170394897,
+      "min": 0.9889319539070129,
+      "max": 0.9890682101249695
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0004008235460564,
+      "min": 1.000363016921475,
+      "max": 1.000472585761589,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.09999926783474886,
+     "realised_rho_release_median": 0.10001998290930753,
+     "nonfinite_coords_total": 0
+    },
+    "2": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9889980256557465,
+      "min": 0.9889371395111084,
+      "max": 0.9890636801719666
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0004003643150745,
+      "min": 1.0003753315181383,
+      "max": 1.0004765472094683,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.09999946733854109,
+     "realised_rho_release_median": 0.10002038043484374,
+     "nonfinite_coords_total": 0
+    },
+    "base_over_records": {
+     "frac_clipped_median": 0.5347110331058502,
+     "pre_clip_norm_median_of_medians": 771.4212036132812,
+     "baseline_cast_error_rms_over_C_KV_median": 0.0012109617661667572
+    }
+   }
+  },
+  "SMALLNOISE_rho0.3": {
+   "rho": 0.3,
+   "sigma": 0.6357862044524613,
+   "utility": {
+    "n_records": 180,
+    "n_tasks": 20,
+    "n_replicates": 3,
+    "R_parse": 0.14333333333333334,
+    "R_valid": 0.13333333333333333,
+    "R_valid_task_bootstrap": {
+     "mean": 0.13333333333333336,
+     "ci95_task_bootstrap": [
+      0.07777777777777777,
+      0.2
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "single_hit_at_2": {
+     "U": 0.05555555555555556,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.01111111111111111,
+      0.1
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.04444444444444444,
+      0.06666666666666667
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": false
+    },
+    "two_exact_set": {
+     "U": 0.02222222222222222,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.06666666666666667
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.0,
+      0.04444444444444444
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": false
+    },
+    "two_recall_at_2": {
+     "U": 0.061111111111111116,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.02222222222222222,
+      0.11111111111111109
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.03333333333333333,
+      0.08888888888888888
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": false
+    },
+    "C0_top2_agreement": {
+     "mean": 0.005555555555555555,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.016666666666666666
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "per_replicate_descriptive": {
+     "0": {
+      "R_valid": 0.16666666666666666,
+      "R_parse": 0.16,
+      "single_hit_at_2": 0.06666666666666667
+     },
+     "1": {
+      "R_valid": 0.16666666666666666,
+      "R_parse": 0.15666666666666668,
+      "single_hit_at_2": 0.06666666666666667
+     },
+     "2": {
+      "R_valid": 0.06666666666666667,
+      "R_parse": 0.11333333333333333,
+      "single_hit_at_2": 0.03333333333333333
+     }
+    },
+    "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+   },
+   "diagnostics": {
+    "0": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9963238537311554,
+      "min": 0.9962977766990662,
+      "max": 0.9963528513908386
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0000425110745113,
+      "min": 1.0000366410687385,
+      "max": 1.000052429144297,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.29999849972901305,
+     "realised_rho_release_median": 0.30000506105062424,
+     "nonfinite_coords_total": 0
+    },
+    "1": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.99632328748703,
+      "min": 0.9962949156761169,
+      "max": 0.9963549375534058
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0000424819988378,
+      "min": 1.00003598668442,
+      "max": 1.000050946996965,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.2999977816980813,
+     "realised_rho_release_median": 0.30000468759808824,
+     "nonfinite_coords_total": 0
+    },
+    "2": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9963244199752808,
+      "min": 0.9962987303733826,
+      "max": 0.9963514804840088
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.00004253191352,
+      "min": 1.0000376525254526,
+      "max": 1.000051558837883,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.2999983810772495,
+     "realised_rho_release_median": 0.3000048609610346,
+     "nonfinite_coords_total": 0
+    },
+    "base_over_records": {
+     "frac_clipped_median": 0.5347110331058502,
+     "pre_clip_norm_median_of_medians": 771.4212036132812,
+     "baseline_cast_error_rms_over_C_KV_median": 0.0012109617661667572
+    }
+   }
+  },
+  "SMALLNOISE_rho1.0": {
+   "rho": 1.0,
+   "sigma": 2.119287348174871,
+   "utility": {
+    "n_records": 180,
+    "n_tasks": 20,
+    "n_replicates": 3,
+    "R_parse": 0.37666666666666665,
+    "R_valid": 0.6611111111111111,
+    "R_valid_task_bootstrap": {
+     "mean": 0.6611111111111111,
+     "ci95_task_bootstrap": [
+      0.5944444444444443,
+      0.7277777777777777
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "single_hit_at_2": {
+     "U": 0.37777777777777777,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.2888888888888889,
+      0.47777777777777775
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.3555555555555555,
+      0.4
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": false
+    },
+    "two_exact_set": {
+     "U": 0.04444444444444444,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.01111111111111111,
+      0.07777777777777779
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.04444444444444444,
+      0.04444444444444444
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": false
+    },
+    "two_recall_at_2": {
+     "U": 0.23333333333333334,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.18333333333333332,
+      0.2833333333333334
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.22222222222222224,
+      0.24444444444444446
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": false
+    },
+    "C0_top2_agreement": {
+     "mean": 0.1,
+     "ci95_task_bootstrap": [
+      0.06097222222222234,
+      0.14444444444444446
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "per_replicate_descriptive": {
+     "0": {
+      "R_valid": 0.6333333333333333,
+      "R_parse": 0.36666666666666664,
+      "single_hit_at_2": 0.43333333333333335
+     },
+     "1": {
+      "R_valid": 0.6333333333333333,
+      "R_parse": 0.36333333333333334,
+      "single_hit_at_2": 0.3
+     },
+     "2": {
+      "R_valid": 0.7166666666666667,
+      "R_parse": 0.4,
+      "single_hit_at_2": 0.4
+     }
+    },
+    "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+   },
+   "diagnostics": {
+    "0": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9988967776298523,
+      "min": 0.9988868236541748,
+      "max": 0.998907744884491
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0000014321798005,
+      "min": 0.9999986229558144,
+      "max": 1.0000032656592062,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.9999949988270975,
+     "realised_rho_release_median": 0.9999957977859779,
+     "nonfinite_coords_total": 0
+    },
+    "1": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.998896598815918,
+      "min": 0.9988876581192017,
+      "max": 0.998909056186676
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0000013658827238,
+      "min": 0.9999988657433032,
+      "max": 1.0000028721897662,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.9999926075885124,
+     "realised_rho_release_median": 0.9999932460163188,
+     "nonfinite_coords_total": 0
+    },
+    "2": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9988967776298523,
+      "min": 0.9988873600959778,
+      "max": 0.998911440372467
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 1.0000014448375674,
+      "min": 0.9999996020733386,
+      "max": 1.0000028460052244,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 0.9999946040864225,
+     "realised_rho_release_median": 0.9999956978179072,
+     "nonfinite_coords_total": 0
+    },
+    "base_over_records": {
+     "frac_clipped_median": 0.5347110331058502,
+     "pre_clip_norm_median_of_medians": 771.4212036132812,
+     "baseline_cast_error_rms_over_C_KV_median": 0.0012109617661667572
+    }
+   }
+  },
+  "SMALLNOISE_rho3.0": {
+   "rho": 3.0,
+   "sigma": 6.357862044524613,
+   "utility": {
+    "n_records": 180,
+    "n_tasks": 20,
+    "n_replicates": 3,
+    "R_parse": 0.10111111111111111,
+    "R_valid": 0.08888888888888889,
+    "R_valid_task_bootstrap": {
+     "mean": 0.08888888888888888,
+     "ci95_task_bootstrap": [
+      0.055555555555555546,
+      0.1277777777777778
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "single_hit_at_2": {
+     "U": 0.05555555555555556,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.02222222222222222,
+      0.08888888888888888
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.04444444444444444,
+      0.06666666666666668
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": false
+    },
+    "two_exact_set": {
+     "U": 0.0,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.0
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.0,
+      0.0
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.0,
+      0.2775401687666166
+     ]
+    },
+    "two_recall_at_2": {
+     "U": 0.02777777777777778,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.01111111111111111,
+      0.04444444444444444
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.01111111111111111,
+      0.04444444444444444
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": false
+    },
+    "C0_top2_agreement": {
+     "mean": 0.005555555555555555,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.016666666666666666
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "per_replicate_descriptive": {
+     "0": {
+      "R_valid": 0.08333333333333333,
+      "R_parse": 0.09666666666666666,
+      "single_hit_at_2": 0.0
+     },
+     "1": {
+      "R_valid": 0.1,
+      "R_parse": 0.10666666666666667,
+      "single_hit_at_2": 0.1
+     },
+     "2": {
+      "R_valid": 0.08333333333333333,
+      "R_parse": 0.1,
+      "single_hit_at_2": 0.06666666666666667
+     }
+    },
+    "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+   },
+   "diagnostics": {
+    "0": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9996321201324463,
+      "min": 0.999627411365509,
+      "max": 0.9996371865272522
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 0.9999976092732568,
+      "min": 0.9999959679641744,
+      "max": 0.9999990609236079,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 2.9999851043526875,
+     "realised_rho_release_median": 2.9999812606868987,
+     "nonfinite_coords_total": 0
+    },
+    "1": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9996322989463806,
+      "min": 0.9996263384819031,
+      "max": 0.9996373653411865
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 0.9999976214974289,
+      "min": 0.9999960427304776,
+      "max": 0.9999990227974399,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 2.9999779337780845,
+     "realised_rho_release_median": 2.9999751719192345,
+     "nonfinite_coords_total": 0
+    },
+    "2": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9996321499347687,
+      "min": 0.9996271133422852,
+      "max": 0.9996402263641357
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 0.9999976358031073,
+      "min": 0.999995963328744,
+      "max": 0.999999303044397,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 2.99998392021197,
+     "realised_rho_release_median": 2.999980353232929,
+     "nonfinite_coords_total": 0
+    },
+    "base_over_records": {
+     "frac_clipped_median": 0.5347110331058502,
+     "pre_clip_norm_median_of_medians": 771.4212036132812,
+     "baseline_cast_error_rms_over_C_KV_median": 0.0012109617661667572
+    }
+   }
+  },
+  "SMALLNOISE_H8192": {
+   "rho": 6.342415219487749,
+   "sigma": 13.441400331532133,
+   "utility": {
+    "n_records": 180,
+    "n_tasks": 20,
+    "n_replicates": 3,
+    "R_parse": 0.0,
+    "R_valid": 0.0,
+    "R_valid_task_bootstrap": {
+     "mean": 0.0,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.0
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "single_hit_at_2": {
+     "U": 0.0,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.0
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.0,
+      0.0
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.0,
+      0.2775401687666166
+     ]
+    },
+    "two_exact_set": {
+     "U": 0.0,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.0
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.0,
+      0.0
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.0,
+      0.2775401687666166
+     ]
+    },
+    "two_recall_at_2": {
+     "U": 0.0,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.0
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.0,
+      0.0
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.0,
+      0.2775401687666166
+     ]
+    },
+    "C0_top2_agreement": {
+     "mean": 0.0,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.0
+     ],
+     "n_tasks": 20,
+     "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+    },
+    "per_replicate_descriptive": {
+     "0": {
+      "R_valid": 0.0,
+      "R_parse": 0.0,
+      "single_hit_at_2": 0.0
+     },
+     "1": {
+      "R_valid": 0.0,
+      "R_parse": 0.0,
+      "single_hit_at_2": 0.0
+     },
+     "2": {
+      "R_valid": 0.0,
+      "R_parse": 0.0,
+      "single_hit_at_2": 0.0
+     }
+    },
+    "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+   },
+   "diagnostics": {
+    "0": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9998259246349335,
+      "min": 0.9998229146003723,
+      "max": 0.9998295903205872
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 0.9999972719852555,
+      "min": 0.9999957417022504,
+      "max": 0.9999985495409417,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 6.342383879405142,
+     "realised_rho_release_median": 6.342375826230278,
+     "nonfinite_coords_total": 0
+    },
+    "1": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9998260140419006,
+      "min": 0.9998219609260559,
+      "max": 0.9998297095298767
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 0.9999972866467677,
+      "min": 0.9999953899481175,
+      "max": 0.9999986786844343,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 6.342368718787677,
+     "realised_rho_release_median": 6.342359473834861,
+     "nonfinite_coords_total": 0
+    },
+    "2": {
+     "n_releases": 300,
+     "n_zero_noise": 0,
+     "frac_coords_differ_from_cliponly": {
+      "median": 0.9998259544372559,
+      "min": 0.9998224377632141,
+      "max": 0.9998316764831543
+     },
+     "n_releases_identical_to_cliponly": 0,
+     "cast_energy_ratio": {
+      "median": 0.9999972546796332,
+      "min": 0.9999958063381338,
+      "max": 0.9999992294324994,
+      "n_defined": 300
+     },
+     "realised_rho_fp32_median": 6.342381371932147,
+     "realised_rho_release_median": 6.342373160487344,
+     "nonfinite_coords_total": 0
+    },
+    "base_over_records": {
+     "frac_clipped_median": 0.5347110331058502,
+     "pre_clip_norm_median_of_medians": 771.4212036132812,
+     "baseline_cast_error_rms_over_C_KV_median": 0.0012109617661667572
+    }
+   }
+  }
+ }
+}

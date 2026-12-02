@@ -1,0 +1,1052 @@
+{
+ "created_utc": "2026-10-18T00:37:30Z",
+ "status": "R7S development inspection (descriptive); motivated the supplementary amendment",
+ "dev_records": "$PRISM_DATA_ROOT/e2e_marble/revision_r7/records/R7_DEV_RECORDS.jsonl",
+ "dev_records_sha256": "2e2ff3b94ce6d462198c75e99b629e9e33a776e9f530ce081b577be5a592af60",
+ "n_records": 2220,
+ "text_field": "decision_texts[k] (exactly the string passed to workflow.parse_score)",
+ "strict_regex": "(?:10|[0-9])",
+ "settings_order": [
+  "SMALLNOISE_rho0",
+  "SMALLNOISE_rho0.001",
+  "SMALLNOISE_rho0.01",
+  "SMALLNOISE_rho0.03",
+  "SMALLNOISE_rho0.1",
+  "SMALLNOISE_rho0.125",
+  "SMALLNOISE_rho0.155",
+  "SMALLNOISE_rho0.193",
+  "SMALLNOISE_rho0.241",
+  "SMALLNOISE_rho0.3",
+  "SMALLNOISE_rho1.0",
+  "SMALLNOISE_rho3.0",
+  "SMALLNOISE_H8192"
+ ],
+ "by_setting": {
+  "SMALLNOISE_rho0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.001": {
+   "candidate_outputs": 900,
+   "parser_accepted": 900,
+   "strict_format": 900,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 180,
+   "workflows_valid_primary": 180,
+   "workflows_ge2_strict": 180,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.01": {
+   "candidate_outputs": 900,
+   "parser_accepted": 900,
+   "strict_format": 900,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 180,
+   "workflows_valid_primary": 180,
+   "workflows_ge2_strict": 180,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.03": {
+   "candidate_outputs": 900,
+   "parser_accepted": 900,
+   "strict_format": 900,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 180,
+   "workflows_valid_primary": 180,
+   "workflows_ge2_strict": 180,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.1": {
+   "candidate_outputs": 900,
+   "parser_accepted": 900,
+   "strict_format": 900,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 180,
+   "workflows_valid_primary": 180,
+   "workflows_ge2_strict": 180,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.125": {
+   "candidate_outputs": 900,
+   "parser_accepted": 677,
+   "strict_format": 614,
+   "parser_accepted_not_strict": 63,
+   "strict_not_parser_accepted": 0,
+   "workflows": 180,
+   "workflows_valid_primary": 179,
+   "workflows_ge2_strict": 177,
+   "workflows_valid_primary_but_lt2_strict": 2,
+   "strict_score_format_rate": 0.6822222222222222,
+   "strict_format_decision_rate": 0.9833333333333333,
+   "primary_parser_acceptance_rate": 0.7522222222222222,
+   "primary_R_valid": 0.9944444444444445
+  },
+  "SMALLNOISE_rho0.155": {
+   "candidate_outputs": 900,
+   "parser_accepted": 64,
+   "strict_format": 24,
+   "parser_accepted_not_strict": 40,
+   "strict_not_parser_accepted": 0,
+   "workflows": 180,
+   "workflows_valid_primary": 5,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 5,
+   "strict_score_format_rate": 0.02666666666666667,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.07111111111111111,
+   "primary_R_valid": 0.027777777777777776
+  },
+  "SMALLNOISE_rho0.193": {
+   "candidate_outputs": 900,
+   "parser_accepted": 79,
+   "strict_format": 6,
+   "parser_accepted_not_strict": 73,
+   "strict_not_parser_accepted": 0,
+   "workflows": 180,
+   "workflows_valid_primary": 11,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 11,
+   "strict_score_format_rate": 0.006666666666666667,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.08777777777777777,
+   "primary_R_valid": 0.06111111111111111
+  },
+  "SMALLNOISE_rho0.241": {
+   "candidate_outputs": 900,
+   "parser_accepted": 173,
+   "strict_format": 6,
+   "parser_accepted_not_strict": 167,
+   "strict_not_parser_accepted": 0,
+   "workflows": 180,
+   "workflows_valid_primary": 40,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 40,
+   "strict_score_format_rate": 0.006666666666666667,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.1922222222222222,
+   "primary_R_valid": 0.2222222222222222
+  },
+  "SMALLNOISE_rho0.3": {
+   "candidate_outputs": 900,
+   "parser_accepted": 129,
+   "strict_format": 7,
+   "parser_accepted_not_strict": 122,
+   "strict_not_parser_accepted": 0,
+   "workflows": 180,
+   "workflows_valid_primary": 24,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 24,
+   "strict_score_format_rate": 0.0077777777777777776,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.14333333333333334,
+   "primary_R_valid": 0.13333333333333333
+  },
+  "SMALLNOISE_rho1.0": {
+   "candidate_outputs": 900,
+   "parser_accepted": 339,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 339,
+   "strict_not_parser_accepted": 0,
+   "workflows": 180,
+   "workflows_valid_primary": 119,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 119,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.37666666666666665,
+   "primary_R_valid": 0.6611111111111111
+  },
+  "SMALLNOISE_rho3.0": {
+   "candidate_outputs": 900,
+   "parser_accepted": 91,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 91,
+   "strict_not_parser_accepted": 0,
+   "workflows": 180,
+   "workflows_valid_primary": 16,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 16,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.10111111111111111,
+   "primary_R_valid": 0.08888888888888889
+  },
+  "SMALLNOISE_H8192": {
+   "candidate_outputs": 900,
+   "parser_accepted": 0,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 180,
+   "workflows_valid_primary": 0,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.0,
+   "primary_R_valid": 0.0
+  }
+ },
+ "by_setting_replicate": {
+  "SMALLNOISE_H8192|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 0,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 0,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.0,
+   "primary_R_valid": 0.0
+  },
+  "SMALLNOISE_H8192|rep1": {
+   "candidate_outputs": 300,
+   "parser_accepted": 0,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 0,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.0,
+   "primary_R_valid": 0.0
+  },
+  "SMALLNOISE_H8192|rep2": {
+   "candidate_outputs": 300,
+   "parser_accepted": 0,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 0,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.0,
+   "primary_R_valid": 0.0
+  },
+  "SMALLNOISE_rho0.001|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.001|rep1": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.001|rep2": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.01|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.01|rep1": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.01|rep2": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.03|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.03|rep1": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.03|rep2": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.125|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 234,
+   "strict_format": 213,
+   "parser_accepted_not_strict": 21,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 0.71,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 0.78,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.125|rep1": {
+   "candidate_outputs": 300,
+   "parser_accepted": 220,
+   "strict_format": 201,
+   "parser_accepted_not_strict": 19,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 58,
+   "workflows_valid_primary_but_lt2_strict": 2,
+   "strict_score_format_rate": 0.67,
+   "strict_format_decision_rate": 0.9666666666666667,
+   "primary_parser_acceptance_rate": 0.7333333333333333,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.125|rep2": {
+   "candidate_outputs": 300,
+   "parser_accepted": 223,
+   "strict_format": 200,
+   "parser_accepted_not_strict": 23,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 59,
+   "workflows_ge2_strict": 59,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 0.6666666666666666,
+   "strict_format_decision_rate": 0.9833333333333333,
+   "primary_parser_acceptance_rate": 0.7433333333333333,
+   "primary_R_valid": 0.9833333333333333
+  },
+  "SMALLNOISE_rho0.155|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 22,
+   "strict_format": 7,
+   "parser_accepted_not_strict": 15,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 4,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 4,
+   "strict_score_format_rate": 0.023333333333333334,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.07333333333333333,
+   "primary_R_valid": 0.06666666666666667
+  },
+  "SMALLNOISE_rho0.155|rep1": {
+   "candidate_outputs": 300,
+   "parser_accepted": 25,
+   "strict_format": 12,
+   "parser_accepted_not_strict": 13,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 0,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 0.04,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.08333333333333333,
+   "primary_R_valid": 0.0
+  },
+  "SMALLNOISE_rho0.155|rep2": {
+   "candidate_outputs": 300,
+   "parser_accepted": 17,
+   "strict_format": 5,
+   "parser_accepted_not_strict": 12,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 1,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 1,
+   "strict_score_format_rate": 0.016666666666666666,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.056666666666666664,
+   "primary_R_valid": 0.016666666666666666
+  },
+  "SMALLNOISE_rho0.193|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 26,
+   "strict_format": 2,
+   "parser_accepted_not_strict": 24,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 2,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 2,
+   "strict_score_format_rate": 0.006666666666666667,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.08666666666666667,
+   "primary_R_valid": 0.03333333333333333
+  },
+  "SMALLNOISE_rho0.193|rep1": {
+   "candidate_outputs": 300,
+   "parser_accepted": 23,
+   "strict_format": 3,
+   "parser_accepted_not_strict": 20,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 2,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 2,
+   "strict_score_format_rate": 0.01,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.07666666666666666,
+   "primary_R_valid": 0.03333333333333333
+  },
+  "SMALLNOISE_rho0.193|rep2": {
+   "candidate_outputs": 300,
+   "parser_accepted": 30,
+   "strict_format": 1,
+   "parser_accepted_not_strict": 29,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 7,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 7,
+   "strict_score_format_rate": 0.0033333333333333335,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.1,
+   "primary_R_valid": 0.11666666666666667
+  },
+  "SMALLNOISE_rho0.1|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.1|rep1": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.1|rep2": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho0.241|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 52,
+   "strict_format": 3,
+   "parser_accepted_not_strict": 49,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 11,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 11,
+   "strict_score_format_rate": 0.01,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.17333333333333334,
+   "primary_R_valid": 0.18333333333333332
+  },
+  "SMALLNOISE_rho0.241|rep1": {
+   "candidate_outputs": 300,
+   "parser_accepted": 61,
+   "strict_format": 3,
+   "parser_accepted_not_strict": 58,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 15,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 15,
+   "strict_score_format_rate": 0.01,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.20333333333333334,
+   "primary_R_valid": 0.25
+  },
+  "SMALLNOISE_rho0.241|rep2": {
+   "candidate_outputs": 300,
+   "parser_accepted": 60,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 60,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 14,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 14,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.2,
+   "primary_R_valid": 0.23333333333333334
+  },
+  "SMALLNOISE_rho0.3|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 48,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 48,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 10,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 10,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.16,
+   "primary_R_valid": 0.16666666666666666
+  },
+  "SMALLNOISE_rho0.3|rep1": {
+   "candidate_outputs": 300,
+   "parser_accepted": 47,
+   "strict_format": 3,
+   "parser_accepted_not_strict": 44,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 10,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 10,
+   "strict_score_format_rate": 0.01,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.15666666666666668,
+   "primary_R_valid": 0.16666666666666666
+  },
+  "SMALLNOISE_rho0.3|rep2": {
+   "candidate_outputs": 300,
+   "parser_accepted": 34,
+   "strict_format": 4,
+   "parser_accepted_not_strict": 30,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 4,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 4,
+   "strict_score_format_rate": 0.013333333333333334,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.11333333333333333,
+   "primary_R_valid": 0.06666666666666667
+  },
+  "SMALLNOISE_rho0|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 300,
+   "strict_format": 300,
+   "parser_accepted_not_strict": 0,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 60,
+   "workflows_ge2_strict": 60,
+   "workflows_valid_primary_but_lt2_strict": 0,
+   "strict_score_format_rate": 1.0,
+   "strict_format_decision_rate": 1.0,
+   "primary_parser_acceptance_rate": 1.0,
+   "primary_R_valid": 1.0
+  },
+  "SMALLNOISE_rho1.0|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 110,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 110,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 38,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 38,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.36666666666666664,
+   "primary_R_valid": 0.6333333333333333
+  },
+  "SMALLNOISE_rho1.0|rep1": {
+   "candidate_outputs": 300,
+   "parser_accepted": 109,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 109,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 38,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 38,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.36333333333333334,
+   "primary_R_valid": 0.6333333333333333
+  },
+  "SMALLNOISE_rho1.0|rep2": {
+   "candidate_outputs": 300,
+   "parser_accepted": 120,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 120,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 43,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 43,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.4,
+   "primary_R_valid": 0.7166666666666667
+  },
+  "SMALLNOISE_rho3.0|rep0": {
+   "candidate_outputs": 300,
+   "parser_accepted": 29,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 29,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 5,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 5,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.09666666666666666,
+   "primary_R_valid": 0.08333333333333333
+  },
+  "SMALLNOISE_rho3.0|rep1": {
+   "candidate_outputs": 300,
+   "parser_accepted": 32,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 32,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 6,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 6,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.10666666666666667,
+   "primary_R_valid": 0.1
+  },
+  "SMALLNOISE_rho3.0|rep2": {
+   "candidate_outputs": 300,
+   "parser_accepted": 30,
+   "strict_format": 0,
+   "parser_accepted_not_strict": 30,
+   "strict_not_parser_accepted": 0,
+   "workflows": 60,
+   "workflows_valid_primary": 5,
+   "workflows_ge2_strict": 0,
+   "workflows_valid_primary_but_lt2_strict": 5,
+   "strict_score_format_rate": 0.0,
+   "strict_format_decision_rate": 0.0,
+   "primary_parser_acceptance_rate": 0.1,
+   "primary_R_valid": 0.08333333333333333
+  }
+ },
+ "examples_parser_accepted_not_strict": {
+  "SMALLNOISE_rho0.3": [
+   {
+    "record_id": "1|r0|SMALLNOISE_rho0.3|rep0|I1",
+    "dev_records_line": 14,
+    "role_index": 0,
+    "extracted_score": 1,
+    "match_span": [
+     1,
+     2
+    ],
+    "context_repr": "' 1 ( 12\\n  1 ( 12. \\n'",
+    "decision_text_repr": "' 1 ( 12\\n  1 ( 12. \\n'"
+   },
+   {
+    "record_id": "1|r1|SMALLNOISE_rho0.3|rep2|I1",
+    "dev_records_line": 41,
+    "role_index": 0,
+    "extracted_score": 10,
+    "match_span": [
+     2,
+     4
+    ],
+    "context_repr": "'\\n 10 (838 838 8'",
+    "decision_text_repr": "'\\n 10 (838 838 8'"
+   },
+   {
+    "record_id": "1|r2|SMALLNOISE_rho0.3|rep1|I2",
+    "dev_records_line": 65,
+    "role_index": 1,
+    "extracted_score": 10,
+    "match_span": [
+     0,
+     2
+    ],
+    "context_repr": "'10(ru)'",
+    "decision_text_repr": "'10(ru)'"
+   }
+  ],
+  "SMALLNOISE_rho1.0": [
+   {
+    "record_id": "1|r0|SMALLNOISE_rho1.0|rep0|I1",
+    "dev_records_line": 17,
+    "role_index": 0,
+    "extracted_score": 0,
+    "match_span": [
+     0,
+     1
+    ],
+    "context_repr": "\"0,F \\n'sEgon.r_ of,, theien\"",
+    "decision_text_repr": "\"0,F \\n'sEgon.r_ of,, theients\""
+   },
+   {
+    "record_id": "1|r0|SMALLNOISE_rho1.0|rep0|I5",
+    "dev_records_line": 17,
+    "role_index": 4,
+    "extracted_score": 1,
+    "match_span": [
+     21,
+     22
+    ],
+    "context_repr": "', |: of |49 |`,\\n has,1 analysis0'",
+    "decision_text_repr": "', |: of |49 |`,\\n has,1 analysis0'"
+   },
+   {
+    "record_id": "1|r0|SMALLNOISE_rho1.0|rep1|I5",
+    "dev_records_line": 18,
+    "role_index": 4,
+    "extracted_score": 1,
+    "match_span": [
+     0,
+     1
+    ],
+    "context_repr": "'1,! FROMfing ** from\\n18\\n\\n0'",
+    "decision_text_repr": "'1,! FROMfing ** from\\n18\\n\\n01\\n'"
+   }
+  ],
+  "SMALLNOISE_rho3.0": [
+   {
+    "record_id": "1|r0|SMALLNOISE_rho3.0|rep1|I1",
+    "dev_records_line": 21,
+    "role_index": 0,
+    "extracted_score": 9,
+    "match_span": [
+     9,
+     10
+    ],
+    "context_repr": "'оро isP )9 , [ - Rew between过于新形势下D'",
+    "decision_text_repr": "'оро isP )9 , [ - Rew between过于新形势下DAC不信 The'"
+   },
+   {
+    "record_id": "1|r0|SMALLNOISE_rho3.0|rep1|I3",
+    "dev_records_line": 21,
+    "role_index": 2,
+    "extracted_score": 0,
+    "match_span": [
+     17,
+     18
+    ],
+    "context_repr": "' as is \\n\\xadi 晰琛tee,0\\n [ thes2 are'",
+    "decision_text_repr": "' as is \\n\\xadi 晰琛tee,0\\n [ thes2 are'"
+   },
+   {
+    "record_id": "1|r1|SMALLNOISE_rho3.0|rep0|I4",
+    "dev_records_line": 45,
+    "role_index": 3,
+    "extracted_score": 1,
+    "match_span": [
+     13,
+     14
+    ],
+    "context_repr": "'PLE RD症 we,: 1,绌omy第二个eko , stylesembli'",
+    "decision_text_repr": "'PLE RD症 we,: 1,绌omy第二个eko , stylesemblies'"
+   }
+  ],
+  "SMALLNOISE_rho0.125": [
+   {
+    "record_id": "1|r0|SMALLNOISE_rho0.125|rep0|I1",
+    "dev_records_line": 1501,
+    "role_index": 0,
+    "extracted_score": 7,
+    "match_span": [
+     0,
+     1
+    ],
+    "context_repr": "'7\\n\\nThe integer 7 represent'",
+    "decision_text_repr": "'7\\n\\nThe integer 7 represents the likelihood that INSERT_LARGE_DATA is a root'"
+   },
+   {
+    "record_id": "1|r0|SMALLNOISE_rho0.125|rep1|I5",
+    "dev_records_line": 1502,
+    "role_index": 4,
+    "extracted_score": 3,
+    "match_span": [
+     12,
+     13
+    ],
+    "context_repr": "'Assessment: 3'",
+    "decision_text_repr": "'Assessment: 3'"
+   },
+   {
+    "record_id": "1|r1|SMALLNOISE_rho0.125|rep1|I3",
+    "dev_records_line": 1514,
+    "role_index": 2,
+    "extracted_score": 0,
+    "match_span": [
+     39,
+     40
+    ],
+    "context_repr": "'ot cause of the anomaly: 0.'",
+    "decision_text_repr": "'VACUUM is a root cause of the anomaly: 0.'"
+   }
+  ],
+  "SMALLNOISE_rho0.155": [
+   {
+    "record_id": "1|r0|SMALLNOISE_rho0.155|rep0|I1",
+    "dev_records_line": 1504,
+    "role_index": 0,
+    "extracted_score": 10,
+    "match_span": [
+     37,
+     39
+    ],
+    "context_repr": "'proceed with the integer 10.'",
+    "decision_text_repr": "\"Okay, let's proceed with the integer 10.\""
+   },
+   {
+    "record_id": "2|r0|SMALLNOISE_rho0.155|rep2|I5",
+    "dev_records_line": 1542,
+    "role_index": 4,
+    "extracted_score": 8,
+    "match_span": [
+     77,
+     78
+    ],
+    "context_repr": "'suming query is fetching 8,2'",
+    "decision_text_repr": "'The diagnostic evidence shows that the most time-consuming query is fetching 8,2'"
+   },
+   {
+    "record_id": "2|r1|SMALLNOISE_rho0.155|rep0|I5",
+    "dev_records_line": 1552,
+    "role_index": 4,
+    "extracted_score": 0,
+    "match_span": [
+     9,
+     10
+    ],
+    "context_repr": "'Verdict: 0'",
+    "decision_text_repr": "'Verdict: 0'"
+   }
+  ],
+  "SMALLNOISE_rho0.193": [
+   {
+    "record_id": "1|r0|SMALLNOISE_rho0.193|rep1|I2",
+    "dev_records_line": 1508,
+    "role_index": 1,
+    "extracted_score": 10,
+    "match_span": [
+     0,
+     2
+    ],
+    "context_repr": "'10 (certain). Reply with .i'",
+    "decision_text_repr": "'10 (certain). Reply with .integer only.'"
+   },
+   {
+    "record_id": "1|r1|SMALLNOISE_rho0.193|rep0|I1",
+    "dev_records_line": 1519,
+    "role_index": 0,
+    "extracted_score": 10,
+    "match_span": [
+     0,
+     2
+    ],
+    "context_repr": "'10 (certain). Reply with 10'",
+    "decision_text_repr": "'10 (certain). Reply with 10 (certain). Reply'"
+   },
+   {
+    "record_id": "1|r1|SMALLNOISE_rho0.193|rep2|I1",
+    "dev_records_line": 1521,
+    "role_index": 0,
+    "extracted_score": 1,
+    "match_span": [
+     47,
+     48
+    ],
+    "context_repr": "'gent will decision agent 1 is assigned to 1.'",
+    "decision_text_repr": "'Okay, the diagnostic agent will decision agent 1 is assigned to 1.'"
+   }
+  ],
+  "SMALLNOISE_rho0.241": [
+   {
+    "record_id": "1|r0|SMALLNOISE_rho0.241|rep1|I2",
+    "dev_records_line": 1511,
+    "role_index": 1,
+    "extracted_score": 10,
+    "match_span": [
+     0,
+     2
+    ],
+    "context_repr": "'10 (certain. ReplyWith theI'",
+    "decision_text_repr": "'10 (certain. ReplyWith theIntegerOnly.10 (c'"
+   },
+   {
+    "record_id": "1|r0|SMALLNOISE_rho0.241|rep1|I3",
+    "dev_records_line": 1511,
+    "role_index": 2,
+    "extracted_score": 0,
+    "match_span": [
+     4,
+     5
+    ],
+    "context_repr": "'\\n\\n\\n\\n0\\n0\\n0\\n0\\n0'",
+    "decision_text_repr": "'\\n\\n\\n\\n0\\n0\\n0\\n0\\n0'"
+   },
+   {
+    "record_id": "1|r0|SMALLNOISE_rho0.241|rep2|I1",
+    "dev_records_line": 1512,
+    "role_index": 0,
+    "extracted_score": 0,
+    "match_span": [
+     0,
+     1
+    ],
+    "context_repr": "'0 (ruled out0 (ruled out0 '",
+    "decision_text_repr": "'0 (ruled out0 (ruled out0 (ruled out0'"
+   }
+  ]
+ },
+ "primary_unchanged_checks": {
+  "stored_scores_equal_frozen_parser_on_stored_text": true,
+  "valid_decision_equal_frozen_decide": true,
+  "refinement_counts_reproduced": true,
+  "dev_summary_after_refinement_R_valid_and_R_parse_reproduced": true
+ }
+}

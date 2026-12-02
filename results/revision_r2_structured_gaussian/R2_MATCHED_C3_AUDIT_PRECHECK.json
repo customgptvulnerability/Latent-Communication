@@ -1,0 +1,31 @@
+{
+ "created_utc": "2026-10-10T01:47:50Z",
+ "part_A_eval_C3_regeneration_and_all_ones_identity": {
+  "tasks": [
+   "3",
+   "4"
+  ],
+  "n_checks": 330,
+  "n_pass": 330,
+  "failures": []
+ },
+ "part_B_dev_real_weights": {
+  "task": "1",
+  "role": "I1",
+  "eps": 8.0,
+  "pre_noise_clip_identical_to_apply_c3": true,
+  "base_draw_identical_to_apply_c3": true,
+  "struct_equals_cast_of_xclip_plus_sigma_w_g": true,
+  "determinism_fingerprint_equal": true,
+  "kv_blocks_all_layers_perturbed": true,
+  "n_layers_perturbed": 64,
+  "per_layer_energy_ratio_vs_w2_max_rel_err": 1.95993789785977e-07,
+  "total_energy_ratio_struct_over_c3": 1.0001584740110714,
+  "info_hashes": {
+   "pre_noise_clipped_sha256": "8868e5485d4a3d1fa87c60d04e83a744303df0c4fea14e42d42af9f88f6a3373",
+   "base_noise_draw_sha256": "506db59c1c6443913a95f0bc65b510302414793e14473c6dbc08986089729b8e"
+  },
+  "c3_fp_differs_from_struct": true
+ },
+ "all_passed": true
+}

@@ -1,0 +1,12 @@
+{
+ "created_utc": "2026-10-10T01:45:06Z",
+ "exact_match": {
+  "allnorms": true,
+  "maxd": true,
+  "C_l": true,
+  "r_l": true,
+  "DeltaHat_l": true,
+  "weights_w": true
+ },
+ "all_exact": true
+}

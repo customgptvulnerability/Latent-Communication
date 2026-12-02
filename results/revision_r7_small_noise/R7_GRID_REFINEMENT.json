@@ -1,0 +1,121 @@
+{
+ "created_utc": "2026-10-17T14:56:47Z",
+ "rule": {
+  "statistic": "For each declared setting s: n_valid(s) = number of development records of s with a valid decision (workflow.decide on the stored scores), n(s) = number of development records of s, over 20 tasks x 3 renderings x every replicate of s (n = 60 for rho = 0, 180 otherwise; the run must be complete). R_valid_dev(s) = n_valid(s) / n(s), i.e. the record-level pooled fraction (equal to the mean of per-task fractions because every task contributes the same number of records). Only records of the 9 declared settings enter; engineering records never do.",
+  "operational": "operational(s) iff 100 * n_valid(s) >= 95 * n(s) (exact integer comparison of R_valid_dev >= 0.95)",
+  "order": "the 9 declared settings sorted by rho: 0 (CLIPONLY), 0.001, 0.01, 0.03, 0.1, 0.3, 1, 3, endpoint 6.342415219487749",
+  "a": "the largest rho such that EVERY declared setting with rho' <= rho is operational (prefix rule); undefined if rho = 0 fails",
+  "b": "the smallest declared rho > a",
+  "cases": {
+   "A_no_operational_setting_or_rho0_fails": "rho = 0 not operational (whatever the others): no points added",
+   "B_only_rho0_operational_prefix": "rho = 0 operational and rho = 0.001 not: a = 0, b = 0.001; proposed points 0.001 * 10**(-j), j = 1..4 = [1e-4, 1e-5, 1e-6, 1e-7] (decade steps below the first grid point, because no geometric interpolation from 0 exists)",
+   "C_transition_inside_grid": "0 < a < endpoint: proposed points a * (b / a) ** (j / 5), j = 1..4",
+   "D_all_operational": "every declared setting operational, endpoint included: no points added"
+  },
+  "rounding": "each proposed point is rounded to 3 significant digits: float(f'{x:.3g}')",
+  "duplicates": "after rounding, a proposed point equal to a declared rho or to an earlier proposed point is DROPPED and not replaced; dropped points are listed in the record. Hence 0 <= added <= 4",
+  "non_monotone": "validity is not assumed monotone in rho. a and b are defined by the first failure (prefix rule); declared settings above b that are operational again are listed in the record ('operational_again_above_b') and never add points",
+  "retention": "every declared nonzero setting (the 7 rho values and the endpoint) is retained in the final evaluation grid whatever its development outcome; nothing is ever removed",
+  "cap": "<= 4 added points, so <= 12 nonzero settings including the endpoint; one round only; added points are run on the same 20 development tasks with all 3 replicates before the freeze and never trigger a second round",
+  "never_used": "no attacker output, no LR/R1 statistic, no Hit@2/ExactSet/Recall@2 value, no diagnostic and no evaluation-family record enters the rule"
+ },
+ "inputs": {
+  "dev_records": "$PRISM_DATA_ROOT/e2e_marble/revision_r7/records/R7_DEV_RECORDS.jsonl",
+  "dev_records_sha256": "ca00e77f176431c57ab7e0d58a9e074b782b830706848af8c7f1897d08b8d31c",
+  "statistic": "valid_decision only (integer counts)"
+ },
+ "dev_counts_by_rho": {
+  "0.0": {
+   "n_valid": 60,
+   "n": 60,
+   "R_valid_dev": 1.0,
+   "operational": true
+  },
+  "0.001": {
+   "n_valid": 180,
+   "n": 180,
+   "R_valid_dev": 1.0,
+   "operational": true
+  },
+  "0.01": {
+   "n_valid": 180,
+   "n": 180,
+   "R_valid_dev": 1.0,
+   "operational": true
+  },
+  "0.03": {
+   "n_valid": 180,
+   "n": 180,
+   "R_valid_dev": 1.0,
+   "operational": true
+  },
+  "0.1": {
+   "n_valid": 180,
+   "n": 180,
+   "R_valid_dev": 1.0,
+   "operational": true
+  },
+  "0.3": {
+   "n_valid": 24,
+   "n": 180,
+   "R_valid_dev": 0.13333333333333333,
+   "operational": false
+  },
+  "1.0": {
+   "n_valid": 119,
+   "n": 180,
+   "R_valid_dev": 0.6611111111111111,
+   "operational": false
+  },
+  "3.0": {
+   "n_valid": 16,
+   "n": 180,
+   "R_valid_dev": 0.08888888888888889,
+   "operational": false
+  },
+  "6.342415219487749": {
+   "n_valid": 0,
+   "n": 180,
+   "R_valid_dev": 0.0,
+   "operational": false
+  }
+ },
+ "rule_output": {
+  "case": "C_transition_inside_grid",
+  "a": 0.1,
+  "b": 0.3,
+  "proposed": [
+   0.125,
+   0.155,
+   0.193,
+   0.241
+  ],
+  "dropped_duplicates": [],
+  "added_rho": [
+   0.125,
+   0.155,
+   0.193,
+   0.241
+  ],
+  "operational_again_above_b": []
+ },
+ "added_rho": [
+  0.125,
+  0.155,
+  0.193,
+  0.241
+ ],
+ "final_rho_grid_excluding_endpoint": [
+  0.001,
+  0.01,
+  0.03,
+  0.1,
+  0.125,
+  0.155,
+  0.193,
+  0.241,
+  0.3,
+  1.0,
+  3.0
+ ]
+}

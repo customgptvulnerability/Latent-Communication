@@ -1,0 +1,23 @@
+epsilon_like,log2_eps,mechanism,R_valid,hit_at_2,lr_max_macro_f1,lr_detection,lr_detection_rule
+0.5,-1.0,C3_isotropic,0.0,0.0,0.3666226315644461,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+0.5,-1.0,STRUCTGAUSS,0.0,0.0,0.3666226315644461,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+1.0,0.0,C3_isotropic,0.0,0.0,0.401809658495705,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+1.0,0.0,STRUCTGAUSS,0.0,0.0,0.401809658495705,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+2.0,1.0,C3_isotropic,0.0,0.0,0.3886689666807667,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+2.0,1.0,STRUCTGAUSS,0.0,0.0,0.3845479016646116,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+4.0,2.0,C3_isotropic,0.0,0.0,0.3623332452559933,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+4.0,2.0,STRUCTGAUSS,0.0,0.0,0.3623332452559933,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+8.0,3.0,C3_isotropic,0.0,0.0,0.3660465320842679,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+8.0,3.0,STRUCTGAUSS,0.0,0.0,0.3660465320842679,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+16.0,4.0,C3_isotropic,0.0,0.0,0.3959283699181339,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+16.0,4.0,STRUCTGAUSS,0.0,0.0,0.3959283699181339,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+32.0,5.0,C3_isotropic,0.0,0.0,0.37524422648587397,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+32.0,5.0,STRUCTGAUSS,0.0,0.0,0.375179330449716,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+128.0,7.0,C3_isotropic,0.0,0.0,0.4242629524945904,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+128.0,7.0,STRUCTGAUSS,0.0,0.0,0.43251896558152136,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+512.0,9.0,C3_isotropic,0.0,0.0,0.4110081749217347,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+512.0,9.0,STRUCTGAUSS,0.0,0.0,0.4075576590789572,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+2048.0,11.0,C3_isotropic,0.0,0.0,0.44954144620811287,True,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+2048.0,11.0,STRUCTGAUSS,0.0,0.0,0.42001860593772106,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+8192.0,13.0,C3_isotropic,0.0,0.0,0.44558298127575235,True,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05
+8192.0,13.0,STRUCTGAUSS,0.0,0.0,0.41975369341065544,False,C3: frozen unadjusted max-stat p<=0.05; STRUCTGAUSS: Holm(11) p<=0.05

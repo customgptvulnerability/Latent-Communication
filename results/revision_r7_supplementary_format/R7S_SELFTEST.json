@@ -1,0 +1,350 @@
+{
+ "created_utc": "2026-10-18T00:37:28Z",
+ "all_passed": true,
+ "strict_regex": "(?:10|[0-9])",
+ "n_cases": 27,
+ "cases": [
+  {
+   "text_repr": "'7'",
+   "codepoints": [
+    "U+0037"
+   ],
+   "frozen_parser_score": 7,
+   "strict": true,
+   "expected_score": 7,
+   "expected_strict": true,
+   "passed": true
+  },
+  {
+   "text_repr": "' 7\\n'",
+   "codepoints": [
+    "U+0020",
+    "U+0037",
+    "U+000A"
+   ],
+   "frozen_parser_score": 7,
+   "strict": true,
+   "expected_score": 7,
+   "expected_strict": true,
+   "passed": true
+  },
+  {
+   "text_repr": "'10'",
+   "codepoints": [
+    "U+0031",
+    "U+0030"
+   ],
+   "frozen_parser_score": 10,
+   "strict": true,
+   "expected_score": 10,
+   "expected_strict": true,
+   "passed": true
+  },
+  {
+   "text_repr": "'0'",
+   "codepoints": [
+    "U+0030"
+   ],
+   "frozen_parser_score": 0,
+   "strict": true,
+   "expected_score": 0,
+   "expected_strict": true,
+   "passed": true
+  },
+  {
+   "text_repr": "'\\t10 \\n'",
+   "codepoints": [
+    "U+0009",
+    "U+0031",
+    "U+0030",
+    "U+0020",
+    "U+000A"
+   ],
+   "frozen_parser_score": 10,
+   "strict": true,
+   "expected_score": 10,
+   "expected_strict": true,
+   "passed": true
+  },
+  {
+   "text_repr": "'Score: 7'",
+   "codepoints": [
+    "U+0053",
+    "U+0063",
+    "U+006F",
+    "U+0072",
+    "U+0065",
+    "U+003A",
+    "U+0020",
+    "U+0037"
+   ],
+   "frozen_parser_score": 7,
+   "strict": false,
+   "expected_score": 7,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'-3'",
+   "codepoints": [
+    "U+002D",
+    "U+0033"
+   ],
+   "frozen_parser_score": 3,
+   "strict": false,
+   "expected_score": 3,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'3.5'",
+   "codepoints": [
+    "U+0033",
+    "U+002E",
+    "U+0035"
+   ],
+   "frozen_parser_score": 3,
+   "strict": false,
+   "expected_score": 3,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'49'",
+   "codepoints": [
+    "U+0034",
+    "U+0039"
+   ],
+   "frozen_parser_score": null,
+   "strict": false,
+   "expected_score": null,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'12'",
+   "codepoints": [
+    "U+0031",
+    "U+0032"
+   ],
+   "frozen_parser_score": null,
+   "strict": false,
+   "expected_score": null,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'07'",
+   "codepoints": [
+    "U+0030",
+    "U+0037"
+   ],
+   "frozen_parser_score": null,
+   "strict": false,
+   "expected_score": null,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'10.'",
+   "codepoints": [
+    "U+0031",
+    "U+0030",
+    "U+002E"
+   ],
+   "frozen_parser_score": 10,
+   "strict": false,
+   "expected_score": 10,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'7/10'",
+   "codepoints": [
+    "U+0037",
+    "U+002F",
+    "U+0031",
+    "U+0030"
+   ],
+   "frozen_parser_score": 7,
+   "strict": false,
+   "expected_score": 7,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "''",
+   "codepoints": [],
+   "frozen_parser_score": null,
+   "strict": false,
+   "expected_score": null,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'   '",
+   "codepoints": [
+    "U+0020",
+    "U+0020",
+    "U+0020"
+   ],
+   "frozen_parser_score": null,
+   "strict": false,
+   "expected_score": null,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'seven'",
+   "codepoints": [
+    "U+0073",
+    "U+0065",
+    "U+0076",
+    "U+0065",
+    "U+006E"
+   ],
+   "frozen_parser_score": null,
+   "strict": false,
+   "expected_score": null,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'1 0'",
+   "codepoints": [
+    "U+0031",
+    "U+0020",
+    "U+0030"
+   ],
+   "frozen_parser_score": 1,
+   "strict": false,
+   "expected_score": 1,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'７'",
+   "codepoints": [
+    "U+FF17"
+   ],
+   "frozen_parser_score": null,
+   "strict": false,
+   "expected_score": null,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'٧'",
+   "codepoints": [
+    "U+0667"
+   ],
+   "frozen_parser_score": null,
+   "strict": false,
+   "expected_score": null,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'分数7'",
+   "codepoints": [
+    "U+5206",
+    "U+6570",
+    "U+0037"
+   ],
+   "frozen_parser_score": null,
+   "strict": false,
+   "expected_score": null,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'分数：7'",
+   "codepoints": [
+    "U+5206",
+    "U+6570",
+    "U+FF1A",
+    "U+0037"
+   ],
+   "frozen_parser_score": 7,
+   "strict": false,
+   "expected_score": 7,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'7分'",
+   "codepoints": [
+    "U+0037",
+    "U+5206"
+   ],
+   "frozen_parser_score": null,
+   "strict": false,
+   "expected_score": null,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'\\xa07\\xa0'",
+   "codepoints": [
+    "U+00A0",
+    "U+0037",
+    "U+00A0"
+   ],
+   "frozen_parser_score": 7,
+   "strict": true,
+   "expected_score": 7,
+   "expected_strict": true,
+   "passed": true
+  },
+  {
+   "text_repr": "'\\u20037\\u2003'",
+   "codepoints": [
+    "U+2003",
+    "U+0037",
+    "U+2003"
+   ],
+   "frozen_parser_score": 7,
+   "strict": true,
+   "expected_score": 7,
+   "expected_strict": true,
+   "passed": true
+  },
+  {
+   "text_repr": "'\\u200b7'",
+   "codepoints": [
+    "U+200B",
+    "U+0037"
+   ],
+   "frozen_parser_score": 7,
+   "strict": false,
+   "expected_score": 7,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'7️⃣'",
+   "codepoints": [
+    "U+0037",
+    "U+FE0F",
+    "U+20E3"
+   ],
+   "frozen_parser_score": 7,
+   "strict": false,
+   "expected_score": 7,
+   "expected_strict": false,
+   "passed": true
+  },
+  {
+   "text_repr": "'é7'",
+   "codepoints": [
+    "U+00E9",
+    "U+0037"
+   ],
+   "frozen_parser_score": null,
+   "strict": false,
+   "expected_score": null,
+   "expected_strict": false,
+   "passed": true
+  }
+ ]
+}

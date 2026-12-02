@@ -1,0 +1,181 @@
+{
+ "final_rho_grid_excluding_endpoint": [
+  0.001,
+  0.01,
+  0.03,
+  0.1,
+  0.125,
+  0.155,
+  0.193,
+  0.241,
+  0.3,
+  1.0,
+  3.0
+ ],
+ "final_rho_grid_repr": [
+  "0.001",
+  "0.01",
+  "0.03",
+  "0.1",
+  "0.125",
+  "0.155",
+  "0.193",
+  "0.241",
+  "0.3",
+  "1.0",
+  "3.0"
+ ],
+ "settings": [
+  {
+   "id": "SMALLNOISE_rho0",
+   "rho": 0.0,
+   "sigma": 0.0,
+   "kind": "cliponly",
+   "replicates": [
+    0
+   ]
+  },
+  {
+   "id": "SMALLNOISE_rho0.001",
+   "rho": 0.001,
+   "sigma": 0.002119287348174871,
+   "kind": "rho_grid",
+   "replicates": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SMALLNOISE_rho0.01",
+   "rho": 0.01,
+   "sigma": 0.021192873481748708,
+   "kind": "rho_grid",
+   "replicates": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SMALLNOISE_rho0.03",
+   "rho": 0.03,
+   "sigma": 0.06357862044524612,
+   "kind": "rho_grid",
+   "replicates": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SMALLNOISE_rho0.1",
+   "rho": 0.1,
+   "sigma": 0.2119287348174871,
+   "kind": "rho_grid",
+   "replicates": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SMALLNOISE_rho0.125",
+   "rho": 0.125,
+   "sigma": 0.2649109185218589,
+   "kind": "rho_grid",
+   "replicates": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SMALLNOISE_rho0.155",
+   "rho": 0.155,
+   "sigma": 0.32848953896710503,
+   "kind": "rho_grid",
+   "replicates": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SMALLNOISE_rho0.193",
+   "rho": 0.193,
+   "sigma": 0.4090224581977501,
+   "kind": "rho_grid",
+   "replicates": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SMALLNOISE_rho0.241",
+   "rho": 0.241,
+   "sigma": 0.5107482509101439,
+   "kind": "rho_grid",
+   "replicates": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SMALLNOISE_rho0.3",
+   "rho": 0.3,
+   "sigma": 0.6357862044524613,
+   "kind": "rho_grid",
+   "replicates": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SMALLNOISE_rho1.0",
+   "rho": 1.0,
+   "sigma": 2.119287348174871,
+   "kind": "rho_grid",
+   "replicates": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SMALLNOISE_rho3.0",
+   "rho": 3.0,
+   "sigma": 6.357862044524613,
+   "kind": "rho_grid",
+   "replicates": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "SMALLNOISE_H8192",
+   "rho": 6.342415219487749,
+   "sigma": 13.441400331532133,
+   "kind": "historical_endpoint",
+   "replicates": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "K_nonzero_settings": 12,
+ "declared_settings_retained": true,
+ "added_rho": [
+  0.125,
+  0.155,
+  0.193,
+  0.241
+ ],
+ "refinement_record_sha256": "3b188881153a30ab2dc24959d008a8f9729babb6176da12397fd1900c9ed36e1",
+ "declaration_sha256": "841dab17154ac56d9007cd2d6a1f7bca707b627d26e5eebd7200f46a875970b2"
+}

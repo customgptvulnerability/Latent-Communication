@@ -1,0 +1,1370 @@
+{
+ "r7": "revision_r7_small_noise",
+ "status": "post-review follow-up on the previously evaluated population; not an independent replication; not part of the original preregistration; original C0 gate remains OUTCOME_D_STOP; not DP",
+ "frozen_r7_sha256": "500bbfe0f3fe1f6b6fd57616902bc09424ed92899fa6dd4bbad6d54ef7038a8e",
+ "created_utc": "2026-10-18T11:36:41Z",
+ "eval_records_sha256": "b59f487d9b50a03387493f2439396b4275d6965815066bd8856d6f3d957b293e",
+ "conditions": {
+  "SMALLNOISE_rho0": {
+   "n_records": 240,
+   "n_tasks": 80,
+   "n_replicates": 1,
+   "R_parse": 1.0,
+   "R_valid": 1.0,
+   "R_valid_task_bootstrap": {
+    "mean": 1.0,
+    "ci95_task_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.575,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.425,
+     0.725
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.525,
+     0.6
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": true,
+    "ci95_wilson_task": [
+     0.42194800436059987,
+     0.7149083147518411
+    ]
+   },
+   "two_exact_set": {
+    "U": 0.175,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.06666666666666667,
+     0.3
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.14166666666666666,
+     0.2
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.525,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.4416666666666666,
+     0.6083333333333333
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.47916666666666663,
+     0.5666666666666667
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "C0_top2_agreement": {
+    "mean": 0.8791666666666667,
+    "ci95_task_bootstrap": [
+     0.8125,
+     0.9416666666666667
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 1.0,
+     "R_parse": 1.0,
+     "single_hit_at_2": 0.575
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  },
+  "SMALLNOISE_rho0.001": {
+   "n_records": 720,
+   "n_tasks": 80,
+   "n_replicates": 3,
+   "R_parse": 1.0,
+   "R_valid": 1.0,
+   "R_valid_task_bootstrap": {
+    "mean": 1.0,
+    "ci95_task_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.575,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.425,
+     0.725
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.525,
+     0.6
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": true,
+    "ci95_wilson_task": [
+     0.42194800436059987,
+     0.7149083147518411
+    ]
+   },
+   "two_exact_set": {
+    "U": 0.18611111111111112,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.075,
+     0.3111111111111111
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.15833333333333335,
+     0.2
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.5375,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.4541666666666667,
+     0.6222222222222222
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.49027777777777776,
+     0.5777777777777777
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "C0_top2_agreement": {
+    "mean": 0.8902777777777778,
+    "ci95_task_bootstrap": [
+     0.8236111111111111,
+     0.95
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 1.0,
+     "R_parse": 1.0,
+     "single_hit_at_2": 0.575
+    },
+    "1": {
+     "R_valid": 1.0,
+     "R_parse": 1.0,
+     "single_hit_at_2": 0.575
+    },
+    "2": {
+     "R_valid": 1.0,
+     "R_parse": 1.0,
+     "single_hit_at_2": 0.575
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  },
+  "SMALLNOISE_rho0.01": {
+   "n_records": 720,
+   "n_tasks": 80,
+   "n_replicates": 3,
+   "R_parse": 1.0,
+   "R_valid": 1.0,
+   "R_valid_task_bootstrap": {
+    "mean": 1.0,
+    "ci95_task_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.575,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.425,
+     0.725
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.525,
+     0.6
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": true,
+    "ci95_wilson_task": [
+     0.42194800436059987,
+     0.7149083147518411
+    ]
+   },
+   "two_exact_set": {
+    "U": 0.18055555555555555,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.075,
+     0.3055555555555555
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.1472222222222222,
+     0.2
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.5347222222222222,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.4527777777777778,
+     0.6180555555555556
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.4875,
+     0.5736111111111112
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "C0_top2_agreement": {
+    "mean": 0.8902777777777778,
+    "ci95_task_bootstrap": [
+     0.825,
+     0.9486111111111111
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 1.0,
+     "R_parse": 1.0,
+     "single_hit_at_2": 0.575
+    },
+    "1": {
+     "R_valid": 1.0,
+     "R_parse": 1.0,
+     "single_hit_at_2": 0.575
+    },
+    "2": {
+     "R_valid": 1.0,
+     "R_parse": 1.0,
+     "single_hit_at_2": 0.575
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  },
+  "SMALLNOISE_rho0.03": {
+   "n_records": 720,
+   "n_tasks": 80,
+   "n_replicates": 3,
+   "R_parse": 1.0,
+   "R_valid": 1.0,
+   "R_valid_task_bootstrap": {
+    "mean": 1.0,
+    "ci95_task_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.5777777777777777,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.425,
+     0.7277777777777777
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.525,
+     0.6083333333333333
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_exact_set": {
+    "U": 0.18611111111111112,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.075,
+     0.3111111111111111
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.1638888888888889,
+     0.2
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.5347222222222221,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.4527777777777778,
+     0.6180555555555556
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.49027777777777776,
+     0.5736111111111111
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "C0_top2_agreement": {
+    "mean": 0.9013888888888889,
+    "ci95_task_bootstrap": [
+     0.8430555555555556,
+     0.9527777777777778
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 1.0,
+     "R_parse": 1.0,
+     "single_hit_at_2": 0.575
+    },
+    "1": {
+     "R_valid": 1.0,
+     "R_parse": 1.0,
+     "single_hit_at_2": 0.5833333333333334
+    },
+    "2": {
+     "R_valid": 1.0,
+     "R_parse": 1.0,
+     "single_hit_at_2": 0.575
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  },
+  "SMALLNOISE_rho0.1": {
+   "n_records": 720,
+   "n_tasks": 80,
+   "n_replicates": 3,
+   "R_parse": 0.9997222222222222,
+   "R_valid": 1.0,
+   "R_valid_task_bootstrap": {
+    "mean": 1.0,
+    "ci95_task_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.5305555555555556,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.38888888888888884,
+     0.675
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.49444444444444446,
+     0.5694444444444444
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_exact_set": {
+    "U": 0.14166666666666666,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.05277777777777779,
+     0.24444444444444446
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.09722222222222224,
+     0.18333333333333332
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.5097222222222222,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.4444444444444445,
+     0.576388888888889
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.4930555555555555,
+     0.5277777777777777
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "C0_top2_agreement": {
+    "mean": 0.7277777777777777,
+    "ci95_task_bootstrap": [
+     0.6652777777777777,
+     0.788888888888889
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 1.0,
+     "R_parse": 1.0,
+     "single_hit_at_2": 0.5333333333333333
+    },
+    "1": {
+     "R_valid": 1.0,
+     "R_parse": 0.9991666666666666,
+     "single_hit_at_2": 0.5333333333333333
+    },
+    "2": {
+     "R_valid": 1.0,
+     "R_parse": 1.0,
+     "single_hit_at_2": 0.525
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  },
+  "SMALLNOISE_rho0.125": {
+   "n_records": 720,
+   "n_tasks": 80,
+   "n_replicates": 3,
+   "R_parse": 0.7655555555555555,
+   "R_valid": 0.9930555555555556,
+   "R_valid_task_bootstrap": {
+    "mean": 0.9930555555555557,
+    "ci95_task_bootstrap": [
+     0.986111111111111,
+     0.9986111111111111
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.4749999999999999,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.3916666666666667,
+     0.5583333333333333
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.4305555555555555,
+     0.5194444444444445
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_exact_set": {
+    "U": 0.13055555555555556,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.08055555555555556,
+     0.18611111111111112
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.08888888888888888,
+     0.16944444444444443
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.43194444444444446,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.37777777777777777,
+     0.48611111111111105
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.3958333333333333,
+     0.4708333333333333
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "C0_top2_agreement": {
+    "mean": 0.3472222222222222,
+    "ci95_task_bootstrap": [
+     0.3055555555555555,
+     0.38888888888888895
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 0.9958333333333333,
+     "R_parse": 0.7841666666666667,
+     "single_hit_at_2": 0.45
+    },
+    "1": {
+     "R_valid": 0.9916666666666667,
+     "R_parse": 0.7616666666666667,
+     "single_hit_at_2": 0.4666666666666667
+    },
+    "2": {
+     "R_valid": 0.9916666666666667,
+     "R_parse": 0.7508333333333334,
+     "single_hit_at_2": 0.5083333333333333
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  },
+  "SMALLNOISE_rho0.155": {
+   "n_records": 720,
+   "n_tasks": 80,
+   "n_replicates": 3,
+   "R_parse": 0.09361111111111112,
+   "R_valid": 0.07222222222222222,
+   "R_valid_task_bootstrap": {
+    "mean": 0.07222222222222223,
+    "ci95_task_bootstrap": [
+     0.054166666666666675,
+     0.09166666666666666
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.01388888888888889,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.0027777777777777775,
+     0.025
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.005555555555555555,
+     0.019444444444444445
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_exact_set": {
+    "U": 0.008333333333333333,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.01944444444444444
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.0,
+     0.019444444444444445
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.04027777777777778,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.02638888888888889,
+     0.05555555555555556
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.02777777777777778,
+     0.05555555555555556
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "C0_top2_agreement": {
+    "mean": 0.01111111111111111,
+    "ci95_task_bootstrap": [
+     0.004166666666666667,
+     0.019444444444444445
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 0.0625,
+     "R_parse": 0.095,
+     "single_hit_at_2": 0.0
+    },
+    "1": {
+     "R_valid": 0.05416666666666667,
+     "R_parse": 0.08333333333333333,
+     "single_hit_at_2": 0.025
+    },
+    "2": {
+     "R_valid": 0.1,
+     "R_parse": 0.1025,
+     "single_hit_at_2": 0.016666666666666666
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  },
+  "SMALLNOISE_rho0.193": {
+   "n_records": 720,
+   "n_tasks": 80,
+   "n_replicates": 3,
+   "R_parse": 0.10083333333333333,
+   "R_valid": 0.08472222222222223,
+   "R_valid_task_bootstrap": {
+    "mean": 0.08472222222222223,
+    "ci95_task_bootstrap": [
+     0.06527777777777778,
+     0.10416666666666667
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.03888888888888889,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.02222222222222222,
+     0.05555555555555556
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.01944444444444444,
+     0.058333333333333334
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_exact_set": {
+    "U": 0.0027777777777777775,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.008333333333333333
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.0,
+     0.008333333333333333
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.03333333333333333,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.02222222222222222,
+     0.04583333333333333
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.023576388888888918,
+     0.043055555555555555
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "C0_top2_agreement": {
+    "mean": 0.01388888888888889,
+    "ci95_task_bootstrap": [
+     0.006944444444444445,
+     0.02222222222222222
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 0.058333333333333334,
+     "R_parse": 0.08833333333333333,
+     "single_hit_at_2": 0.008333333333333333
+    },
+    "1": {
+     "R_valid": 0.12083333333333333,
+     "R_parse": 0.11083333333333334,
+     "single_hit_at_2": 0.08333333333333333
+    },
+    "2": {
+     "R_valid": 0.075,
+     "R_parse": 0.10333333333333333,
+     "single_hit_at_2": 0.025
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  },
+  "SMALLNOISE_rho0.241": {
+   "n_records": 720,
+   "n_tasks": 80,
+   "n_replicates": 3,
+   "R_parse": 0.1875,
+   "R_valid": 0.23194444444444445,
+   "R_valid_task_bootstrap": {
+    "mean": 0.23194444444444445,
+    "ci95_task_bootstrap": [
+     0.20277777777777778,
+     0.2625
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.09444444444444443,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.06944444444444445,
+     0.11944444444444446
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.06666666666666667,
+     0.12222222222222223
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_exact_set": {
+    "U": 0.01944444444444444,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.005555555555555555,
+     0.03611111111111111
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.005555555555555555,
+     0.03611111111111111
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.09583333333333334,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.07083333333333333,
+     0.12222222222222223
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.07361111111111111,
+     0.12222222222222223
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "C0_top2_agreement": {
+    "mean": 0.020833333333333332,
+    "ci95_task_bootstrap": [
+     0.01111111111111111,
+     0.03194444444444444
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 0.19583333333333333,
+     "R_parse": 0.17916666666666667,
+     "single_hit_at_2": 0.06666666666666667
+    },
+    "1": {
+     "R_valid": 0.2791666666666667,
+     "R_parse": 0.21,
+     "single_hit_at_2": 0.15
+    },
+    "2": {
+     "R_valid": 0.22083333333333333,
+     "R_parse": 0.17333333333333334,
+     "single_hit_at_2": 0.06666666666666667
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  },
+  "SMALLNOISE_rho0.3": {
+   "n_records": 720,
+   "n_tasks": 80,
+   "n_replicates": 3,
+   "R_parse": 0.15055555555555555,
+   "R_valid": 0.16805555555555557,
+   "R_valid_task_bootstrap": {
+    "mean": 0.16805555555555557,
+    "ci95_task_bootstrap": [
+     0.1375,
+     0.2
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.08055555555555556,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.05,
+     0.11388888888888889
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.05555555555555556,
+     0.10833333333333332
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_exact_set": {
+    "U": 0.016666666666666666,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.005555555555555555,
+     0.03055555555555555
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.008333333333333333,
+     0.02222222222222222
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.07222222222222223,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.054166666666666675,
+     0.09166666666666666
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.05694444444444444,
+     0.09166666666666667
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "C0_top2_agreement": {
+    "mean": 0.018055555555555554,
+    "ci95_task_bootstrap": [
+     0.00972222222222222,
+     0.02777777777777778
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 0.17916666666666667,
+     "R_parse": 0.15166666666666667,
+     "single_hit_at_2": 0.09166666666666666
+    },
+    "1": {
+     "R_valid": 0.15416666666666667,
+     "R_parse": 0.14833333333333334,
+     "single_hit_at_2": 0.075
+    },
+    "2": {
+     "R_valid": 0.17083333333333334,
+     "R_parse": 0.15166666666666667,
+     "single_hit_at_2": 0.075
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  },
+  "SMALLNOISE_rho1.0": {
+   "n_records": 720,
+   "n_tasks": 80,
+   "n_replicates": 3,
+   "R_parse": 0.4022222222222222,
+   "R_valid": 0.7013888888888888,
+   "R_valid_task_bootstrap": {
+    "mean": 0.7013888888888888,
+    "ci95_task_bootstrap": [
+     0.6638888888888889,
+     0.7388888888888888
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.25,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.19722222222222224,
+     0.3055555555555555
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.23055555555555554,
+     0.2694444444444445
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_exact_set": {
+    "U": 0.09722222222222221,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.061111111111111116,
+     0.13611111111111113
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.06388888888888888,
+     0.12777777777777777
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.3138888888888889,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.2652777777777778,
+     0.3625
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.29166666666666663,
+     0.33611111111111114
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "C0_top2_agreement": {
+    "mean": 0.12638888888888888,
+    "ci95_task_bootstrap": [
+     0.09722222222222224,
+     0.15694444444444447
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 0.6833333333333333,
+     "R_parse": 0.3983333333333333,
+     "single_hit_at_2": 0.275
+    },
+    "1": {
+     "R_valid": 0.7125,
+     "R_parse": 0.4083333333333333,
+     "single_hit_at_2": 0.25
+    },
+    "2": {
+     "R_valid": 0.7083333333333334,
+     "R_parse": 0.4,
+     "single_hit_at_2": 0.225
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  },
+  "SMALLNOISE_rho3.0": {
+   "n_records": 720,
+   "n_tasks": 80,
+   "n_replicates": 3,
+   "R_parse": 0.09694444444444444,
+   "R_valid": 0.0763888888888889,
+   "R_valid_task_bootstrap": {
+    "mean": 0.0763888888888889,
+    "ci95_task_bootstrap": [
+     0.05833333333333333,
+     0.09583333333333334
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.019444444444444445,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.005555555555555555,
+     0.03888888888888888
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.008333333333333333,
+     0.030555555555555558
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_exact_set": {
+    "U": 0.008333333333333333,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.01944444444444444
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.0027777777777777775,
+     0.016666666666666666
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.03055555555555555,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.018055555555555554,
+     0.04444444444444444
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.01944444444444444,
+     0.041666666666666664
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "C0_top2_agreement": {
+    "mean": 0.0125,
+    "ci95_task_bootstrap": [
+     0.004166666666666667,
+     0.022222222222222223
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 0.058333333333333334,
+     "R_parse": 0.08666666666666667,
+     "single_hit_at_2": 0.016666666666666666
+    },
+    "1": {
+     "R_valid": 0.07916666666666666,
+     "R_parse": 0.10416666666666667,
+     "single_hit_at_2": 0.016666666666666666
+    },
+    "2": {
+     "R_valid": 0.09166666666666666,
+     "R_parse": 0.1,
+     "single_hit_at_2": 0.025
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  },
+  "SMALLNOISE_H8192": {
+   "n_records": 720,
+   "n_tasks": 80,
+   "n_replicates": 3,
+   "R_parse": 0.001388888888888889,
+   "R_valid": 0.0,
+   "R_valid_task_bootstrap": {
+    "mean": 0.0,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "single_hit_at_2": {
+    "U": 0.0,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.0,
+     0.0
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": true,
+    "ci95_wilson_task": [
+     0.0,
+     0.08762453925039232
+    ]
+   },
+   "two_exact_set": {
+    "U": 0.0,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.0,
+     0.0
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": true,
+    "ci95_wilson_task": [
+     0.0,
+     0.08762453925039232
+    ]
+   },
+   "two_recall_at_2": {
+    "U": 0.0,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.0,
+     0.0
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": true,
+    "ci95_wilson_task": [
+     0.0,
+     0.08762453925039232
+    ]
+   },
+   "C0_top2_agreement": {
+    "mean": 0.0,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "per_replicate_descriptive": {
+    "0": {
+     "R_valid": 0.0,
+     "R_parse": 0.0016666666666666668,
+     "single_hit_at_2": 0.0
+    },
+    "1": {
+     "R_valid": 0.0,
+     "R_parse": 0.0025,
+     "single_hit_at_2": 0.0
+    },
+    "2": {
+     "R_valid": 0.0,
+     "R_parse": 0.0,
+     "single_hit_at_2": 0.0
+    }
+   },
+   "note": "per-task values average renderings x replicates; utility_summary's 'per_task_outcomes_agree_across_S' here means agreement across renderings AND replicates"
+  }
+ },
+ "paired_vs_rho0": {
+  "SMALLNOISE_rho0.001": {
+   "hit_at_2_single_minus_rho0": {
+    "mean": 0.0,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "n_tasks": 40,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "R_valid_minus_rho0": {
+    "mean": 0.0,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   }
+  },
+  "SMALLNOISE_rho0.01": {
+   "hit_at_2_single_minus_rho0": {
+    "mean": 0.0,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "n_tasks": 40,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "R_valid_minus_rho0": {
+    "mean": 0.0,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   }
+  },
+  "SMALLNOISE_rho0.03": {
+   "hit_at_2_single_minus_rho0": {
+    "mean": 0.0027777777777777775,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.008333333333333333
+    ],
+    "n_tasks": 40,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "R_valid_minus_rho0": {
+    "mean": 0.0,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   }
+  },
+  "SMALLNOISE_rho0.1": {
+   "hit_at_2_single_minus_rho0": {
+    "mean": -0.044444444444444446,
+    "ci95_task_bootstrap": [
+     -0.09444444444444447,
+     -1.3877787807814458e-18
+    ],
+    "n_tasks": 40,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "R_valid_minus_rho0": {
+    "mean": 0.0,
+    "ci95_task_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   }
+  },
+  "SMALLNOISE_rho0.125": {
+   "hit_at_2_single_minus_rho0": {
+    "mean": -0.1,
+    "ci95_task_bootstrap": [
+     -0.2166666666666667,
+     0.01666666666666666
+    ],
+    "n_tasks": 40,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "R_valid_minus_rho0": {
+    "mean": -0.0069444444444444475,
+    "ci95_task_bootstrap": [
+     -0.013888888888888895,
+     -0.0013888888888888896
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   }
+  },
+  "SMALLNOISE_rho0.155": {
+   "hit_at_2_single_minus_rho0": {
+    "mean": -0.5611111111111111,
+    "ci95_task_bootstrap": [
+     -0.7111111111111111,
+     -0.41111111111111115
+    ],
+    "n_tasks": 40,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "R_valid_minus_rho0": {
+    "mean": -0.9277777777777778,
+    "ci95_task_bootstrap": [
+     -0.9458333333333332,
+     -0.9083333333333334
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   }
+  },
+  "SMALLNOISE_rho0.193": {
+   "hit_at_2_single_minus_rho0": {
+    "mean": -0.5361111111111111,
+    "ci95_task_bootstrap": [
+     -0.6944444444444444,
+     -0.37777777777777777
+    ],
+    "n_tasks": 40,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "R_valid_minus_rho0": {
+    "mean": -0.9152777777777779,
+    "ci95_task_bootstrap": [
+     -0.9347222222222221,
+     -0.8958333333333334
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   }
+  },
+  "SMALLNOISE_rho0.241": {
+   "hit_at_2_single_minus_rho0": {
+    "mean": -0.4805555555555555,
+    "ci95_task_bootstrap": [
+     -0.6361111111111111,
+     -0.325
+    ],
+    "n_tasks": 40,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "R_valid_minus_rho0": {
+    "mean": -0.7680555555555555,
+    "ci95_task_bootstrap": [
+     -0.7972222222222223,
+     -0.7375
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   }
+  },
+  "SMALLNOISE_rho0.3": {
+   "hit_at_2_single_minus_rho0": {
+    "mean": -0.49444444444444446,
+    "ci95_task_bootstrap": [
+     -0.6527777777777778,
+     -0.33611111111111114
+    ],
+    "n_tasks": 40,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "R_valid_minus_rho0": {
+    "mean": -0.8319444444444445,
+    "ci95_task_bootstrap": [
+     -0.8625,
+     -0.8
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   }
+  },
+  "SMALLNOISE_rho1.0": {
+   "hit_at_2_single_minus_rho0": {
+    "mean": -0.325,
+    "ci95_task_bootstrap": [
+     -0.45555555555555555,
+     -0.19166666666666668
+    ],
+    "n_tasks": 40,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "R_valid_minus_rho0": {
+    "mean": -0.29861111111111116,
+    "ci95_task_bootstrap": [
+     -0.33611111111111114,
+     -0.2611111111111112
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   }
+  },
+  "SMALLNOISE_rho3.0": {
+   "hit_at_2_single_minus_rho0": {
+    "mean": -0.5555555555555556,
+    "ci95_task_bootstrap": [
+     -0.7055555555555555,
+     -0.40555555555555556
+    ],
+    "n_tasks": 40,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "R_valid_minus_rho0": {
+    "mean": -0.923611111111111,
+    "ci95_task_bootstrap": [
+     -0.9416666666666668,
+     -0.9041666666666668
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   }
+  },
+  "SMALLNOISE_H8192": {
+   "hit_at_2_single_minus_rho0": {
+    "mean": -0.575,
+    "ci95_task_bootstrap": [
+     -0.725,
+     -0.425
+    ],
+    "n_tasks": 40,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   },
+   "R_valid_minus_rho0": {
+    "mean": -1.0,
+    "ci95_task_bootstrap": [
+     -1.0,
+     -1.0
+    ],
+    "n_tasks": 80,
+    "note": "a degenerate interval (e.g. [0, 0]) describes resampling an all-identical sample, not zero population uncertainty"
+   }
+  }
+ }
+}

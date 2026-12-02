@@ -1,0 +1,85 @@
+{
+ "declared_utc": "2026-10-10T01:30:33Z",
+ "statement": "Written before any layer-sensitivity calibration and before any STRUCTGAUSS release or result existed. One mechanism, one profile rule, one candidate rule; no outcome-adaptive changes.",
+ "design": {
+  "condition": "STRUCTGAUSS",
+  "mechanism": "STRUCTGAUSS(eps): x = protections._flat(deepcopy(R)); x <- x * clamp(C_KV / max(||x_t||, 1e-12), max=1) [identical to C3]; n = torch.randn(x.shape, generator=Generator(device).manual_seed(release_seed(phase, task, rendering, role, eps))) [identical to C3]; STRUCT = x + (n * sigma_C3(eps)) * w_vec, where w_vec repeats w_l over the 2048 coordinates of layer block l; C3 = x + n * sigma_C3(eps); cast back with protections._unflat. All 64 layers, all K and V blocks, all positions perturbed; no layer restored from C0; no span exempted.",
+  "calibration": {
+   "data": "development families {0,1}, condition C0, all 20 tasks x 3 renderings x 5 investigator roles (300 releases), each regenerated with the frozen code and verified against its historical fingerprint",
+   "positions": "every position of each released closed-turn cache (all aligned positions, S span included)",
+   "z_tl": "concat(K_t^(l), V_t^(l)) in protections._flat order (heads x head_dim, K then V), float32 from bf16",
+   "C_l": "median over all calibration positions (all tasks, renderings, roles) of ||z_tl||_2",
+   "adjacent_pairs": "all unordered rendering pairs {(0,1),(0,2),(1,2)} of the same task and role (the frozen design's 'every pair of renderings is adjacent'); equal length and canonical adjacency asserted",
+   "d": "||clip_{C_l}(z^a_tl) - clip_{C_l}(z^b_tl)||_2 at each aligned position t",
+   "r_l": "max over pairs, positions, roles, tasks of d / (2 C_l)",
+   "DeltaHat_l": "r_l * 2 C_l = max d",
+   "weights": "w_l = DeltaHat_l / sqrt(sum_j d_j DeltaHat_j^2 / sum_j d_j)  (energy normalisation: sum_l d_l w_l^2 = sum_l d_l)",
+   "per_layer_clip_note": "the per-layer clip is used ONLY to define the profile; STRUCTGAUSS keeps C3's global clip",
+   "invalid_rule": "STOP if any C_l <= 0 or non-finite, any DeltaHat_l == 0 or non-finite, or any w_l <= 0 or non-finite; no floors, caps, smoothing or exponents"
+  },
+  "energy_tol": 1e-09,
+  "candidate_rule": {
+   "R_valid_min": 0.95,
+   "hit2_lcb_strictly_greater_than": 0.4,
+   "lr_rule": "frozen max-statistic p (7 layers, 1000 within-task permutations) then Holm across the 11 STRUCTGAUSS settings; candidate requires p_max_Holm > 0.05 (no demonstrated recovery)",
+   "r1_rule": "frozen R1 within-task permutation p (macro-F1, 10000 permutations) then Holm across the 11 settings; candidate requires p_Holm > 0.05",
+   "alpha": 0.05,
+   "interpretation": "passing yields only a candidate empirical operating point under the evaluated threat model; not a privacy or DP guarantee"
+  },
+  "eps_grid": [
+   0.5,
+   1.0,
+   2.0,
+   4.0,
+   8.0,
+   16.0,
+   32.0,
+   128.0,
+   512.0,
+   2048.0,
+   8192.0
+  ],
+  "dev_families": [
+   0,
+   1
+  ],
+  "eval_families": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "primary_role": "I1",
+  "seed_rule": "release_seed(phase='confirm', task, rendering, role k+1, eps) -- identical to historical C3",
+  "lr": {
+   "n_perm": 1000,
+   "layers": [
+    7,
+    16,
+    26,
+    35,
+    44,
+    54,
+    63
+   ],
+   "procedure": "privacy.evaluate_condition, with_max_stat=True",
+   "multiplicity": "Holm across the 11 STRUCTGAUSS max-statistic p values"
+  },
+  "r1": "frozen R1 attacker and statistics, Holm across 11 settings",
+  "utility": {
+   "n_boot": 10000,
+   "paired_n_boot": 10000,
+   "seed": 42
+  }
+ },
+ "design_sha256": "5a5ab6358cc180cbb14f579350feafadcd784535d6452677ac51fcea513e670c",
+ "spec_sha256": "ed203e3728dcfe02d2c962d6aa44d834ffbe1d30c5806c2936e6312a1e37ee9d",
+ "config_r2_sha256": "01424315230a836b53b6513e5d64987e9c14f1badbded17cb5fefe7df8e4de3c",
+ "protections_r2_sha256": "1bb101bc5421536fa1f96d0b4e0a5812a7e7adf76ea0c535dea75f7f7900a3cb",
+ "original_FROZEN_sha256": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
+ "FROZEN_R1_sha256": "6fefdae71f8e228b5815e4ef050d746d217166d50c033f61f2c5874294351001"
+}

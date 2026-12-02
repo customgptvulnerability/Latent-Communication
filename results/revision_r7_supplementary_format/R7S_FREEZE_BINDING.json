@@ -1,0 +1,23 @@
+{
+ "created_utc": "2026-10-18T00:39:48Z",
+ "frozen_r7_sha256": "500bbfe0f3fe1f6b6fd57616902bc09424ed92899fa6dd4bbad6d54ef7038a8e",
+ "frozen_r7_utc": "2026-10-18T00:39:15Z",
+ "final_rho_grid_repr": [
+  "0.001",
+  "0.01",
+  "0.03",
+  "0.1",
+  "0.125",
+  "0.155",
+  "0.193",
+  "0.241",
+  "0.3",
+  "1.0",
+  "3.0"
+ ],
+ "K_nonzero_settings": 12,
+ "amendment_sha256": "f0f28b9268984cf3932e0b30e5d78de3ed1b65dca293af3c8a1a67a524fbc9d3",
+ "analysis_script_sha256": "2994aaffe4cabc64453b9d9a5177a48318bece730a69f34e442c5513683aa5f3",
+ "evaluation_records_exist": false,
+ "statement": "binds the R7S supplementary amendment and script to this R7 freeze; the freeze and its verifier are unchanged; the diagnostic is descriptive and does not enter any primary analysis"
+}
