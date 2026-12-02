@@ -1,0 +1,44 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "E2E-MARBLE database evidence manifest",
+ "description": "Written by generate_evidence_docker_host.py on ONE fixed Docker-capable host; checked by verify_evidence.py on the H100 host before any evidence is consumed. All confirmatory evidence must share one host_fingerprint.",
+ "type": "object",
+ "required": ["manifest_version", "phase", "host", "marble_commit", "images", "query_battery", "tasks"],
+ "properties": {
+  "manifest_version": {"const": 1},
+  "phase": {"enum": ["dev", "confirm"]},
+  "host": {
+   "type": "object",
+   "required": ["host_fingerprint", "hostname", "os", "kernel", "cpu", "ram_bytes", "docker_version", "python_version", "generated_utc"],
+   "properties": {
+    "host_fingerprint": {"type": "string", "description": "sha256 of hostname|os|kernel|cpu|ram|docker_version|machine-id"},
+    "hostname": {"type": "string"}, "os": {"type": "string"}, "kernel": {"type": "string"}, "cpu": {"type": "string"},
+    "ram_bytes": {"type": "integer"}, "docker_version": {"type": "string"}, "python_version": {"type": "string"},
+    "generated_utc": {"type": "string"}
+   }
+  },
+  "marble_commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+  "images": {"type": "object", "description": "service -> resolved image digest (repo@sha256:...) as running at generation time",
+             "additionalProperties": {"type": "string", "pattern": "@sha256:[0-9a-f]{64}$"}},
+  "postgres_server_version": {"type": "string"},
+  "query_battery": {
+   "type": "object", "required": ["version", "sha256", "query_sha256"],
+   "properties": {"version": {"type": "string"}, "sha256": {"type": "string"},
+                  "query_sha256": {"type": "object", "additionalProperties": {"type": "array", "items": {"type": "string"}}}}
+  },
+  "tasks": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": ["task_id", "schema_id", "init_sql_sha256", "anomalies", "files"],
+    "properties": {
+     "task_id": {"type": "string"}, "schema_id": {"type": "integer"}, "init_sql_sha256": {"type": "string"},
+     "anomalies": {"type": "array"},
+     "files": {"type": "object", "description": "role (I1..I5) -> {path (relative to the manifest), sha256}",
+               "additionalProperties": {"type": "object", "required": ["path", "sha256"],
+                                        "properties": {"path": {"type": "string"}, "sha256": {"type": "string"}}}}
+    }
+   }
+  }
+ }
+}

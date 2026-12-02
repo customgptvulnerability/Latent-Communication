@@ -1,0 +1,1338 @@
+# Review-safe derivative changes (anonymous package)
+# Each block shows one derivative file: '-' lines are the ORIGINAL with machine-specific roots shown as <ORIG_*>
+# placeholders and the author name as <ORIG_AUTHOR_NAME>; '+' lines are the file as shipped. For the two large record files
+# only a summary line is given (13,200 occurrences each, all in the 'calibration_source' metadata field).
+# The packager verified that every derivative equals the documented transformation of its original, byte for byte.
+
+--- original/experiments/gate0_signal_check.py
++++ artifact/experiments/gate0_signal_check.py
+@@ -48 +48 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -56 +56 @@
+-HF_HOME = "<ORIG_SCRATCH>/paper2_hf_cache"
++HF_HOME = ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface")))
+
+--- original/experiments/gate3r_design_c_common.py
++++ artifact/experiments/gate3r_design_c_common.py
+@@ -42 +42 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+
+--- original/experiments/gate3r_design_c_generate.py
++++ artifact/experiments/gate3r_design_c_generate.py
+@@ -30 +30 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -42 +42 @@
+-RAW_DIR = Path("<ORIG_SCRATCH>/paper2_gate3r_raw")
++RAW_DIR = Path(((__import__("os").environ.get("PRISM_SCRATCH") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "scratch")) + '/paper2_gate3r_raw'))
+
+--- original/experiments/gate3r_stage2_validation.py
++++ artifact/experiments/gate3r_stage2_validation.py
+@@ -23 +23 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -31 +31 @@
+-RAW_DIR = Path("<ORIG_SCRATCH>/paper2_gate3r_raw")
++RAW_DIR = Path(((__import__("os").environ.get("PRISM_SCRATCH") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "scratch")) + '/paper2_gate3r_raw'))
+
+--- original/experiments/gate3r_stage4_kv_calibration_qwen3_32b.py
++++ artifact/experiments/gate3r_stage4_kv_calibration_qwen3_32b.py
+@@ -28 +28 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -43 +43 @@
+-HF_HOME = "<ORIG_DATA_ROOT>/paper2_hf_cache"
++HF_HOME = ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface")))
+
+--- original/experiments/gate3r_stage4_pilot_qwen3_32b.py
++++ artifact/experiments/gate3r_stage4_pilot_qwen3_32b.py
+@@ -46 +46 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -61 +61 @@
+-HF_HOME = "<ORIG_DATA_ROOT>/paper2_hf_cache"
++HF_HOME = ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface")))
+@@ -65,2 +65,2 @@
+-RAW_DIR = Path("<ORIG_SCRATCH>/paper2_stage4_pilot_qwen3_32b")
+-RAW_DIR_EXT = Path("<ORIG_SCRATCH>/paper2_stage4_pilot_qwen3_32b_ext")
++RAW_DIR = Path(((__import__("os").environ.get("PRISM_SCRATCH") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "scratch")) + '/paper2_stage4_pilot_qwen3_32b'))
++RAW_DIR_EXT = Path(((__import__("os").environ.get("PRISM_SCRATCH") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "scratch")) + '/paper2_stage4_pilot_qwen3_32b_ext'))
+
+--- original/experiments/prisml_485_pairs.py
++++ artifact/experiments/prisml_485_pairs.py
+@@ -36 +36 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -274 +274 @@
+-    os.environ.setdefault("HF_HOME", "<ORIG_DATA_ROOT>/paper2_hf_cache")
++    os.environ.setdefault("HF_HOME", ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface"))))
+
+--- original/experiments/prisml_supplement_pairs.py
++++ artifact/experiments/prisml_supplement_pairs.py
+@@ -17 +17 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+
+--- original/experiments/prisml_attack_a2_485_split.py
++++ artifact/experiments/prisml_attack_a2_485_split.py
+@@ -17 +17 @@
+-Per-bin vectors ARE saved this time (<ORIG_DATA_ROOT>/paper2_a2_vectors/{model}/...npz; /home is full) so any further split needs no rerun.
++Per-bin vectors ARE saved this time ($PRISM_DATA_ROOT/paper2_a2_vectors/{model}/...npz; /home is full) so any further split needs no rerun.
+@@ -45 +45 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -54,2 +54,2 @@
+-HF_HOME = "<ORIG_DATA_ROOT>/paper2_hf_cache"
+-VEC_ROOT = Path("<ORIG_DATA_ROOT>/paper2_a2_vectors")
++HF_HOME = ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface")))
++VEC_ROOT = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data")) + '/paper2_a2_vectors'))
+
+--- original/experiments/prisml_attack_a2_tail.py
++++ artifact/experiments/prisml_attack_a2_tail.py
+@@ -39 +39 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -49,2 +49,2 @@
+-HF_HOME = "<ORIG_DATA_ROOT>/paper2_hf_cache"
+-ROOT = Path("<ORIG_DATA_ROOT>/paper2_a2_tail")
++HF_HOME = ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface")))
++ROOT = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data")) + '/paper2_a2_tail'))
+
+--- original/experiments/prisml_attack_a4_main.py
++++ artifact/experiments/prisml_attack_a4_main.py
+@@ -24 +24 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -31 +31 @@
+-HF_HOME = "<ORIG_DATA_ROOT>/paper2_hf_cache"
++HF_HOME = ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface")))
+@@ -36 +36 @@
+-RAW_DIR = Path("<ORIG_SCRATCH>/prisml_a4_raw")
++RAW_DIR = Path(((__import__("os").environ.get("PRISM_SCRATCH") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "scratch")) + '/prisml_a4_raw'))
+
+--- original/experiments/prisml_a4_verify.py
++++ artifact/experiments/prisml_a4_verify.py
+@@ -34 +34 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+
+--- original/experiments/prisml_dp_cellrerun_repetition_check.py
++++ artifact/experiments/prisml_dp_cellrerun_repetition_check.py
+@@ -42 +42 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -57 +57 @@
+-    "<ORIG_SCRATCH>/paper2_stage4_pilot_qwen3_32b_ext/"
++    (__import__("os").environ.get("PRISM_SCRATCH") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "scratch")) + '/paper2_stage4_pilot_qwen3_32b_ext/'
+@@ -61 +61 @@
+-RAW_DIR = Path("<ORIG_SCRATCH>/paper2_stage4_pilot_qwen3_32b_ext")
++RAW_DIR = Path(((__import__("os").environ.get("PRISM_SCRATCH") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "scratch")) + '/paper2_stage4_pilot_qwen3_32b_ext'))
+
+--- original/experiments/prisml_testbed_multiproducer.py
++++ artifact/experiments/prisml_testbed_multiproducer.py
+@@ -62 +62 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -96 +96 @@
+-RAW_DIR_VARTMP = Path("<ORIG_SCRATCH>/prisml_testbed")
++RAW_DIR_VARTMP = Path(((__import__("os").environ.get("PRISM_SCRATCH") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "scratch")) + '/prisml_testbed'))
+
+--- original/experiments/prisml_testbed_fanout.py
++++ artifact/experiments/prisml_testbed_fanout.py
+@@ -67 +67 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -82 +82 @@
+-RAW_DIR_VARTMP = Path("<ORIG_SCRATCH>/prisml_testbed")
++RAW_DIR_VARTMP = Path(((__import__("os").environ.get("PRISM_SCRATCH") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "scratch")) + '/prisml_testbed'))
+
+--- original/experiments/prisml_testbed_stage1_pool.py
++++ artifact/experiments/prisml_testbed_stage1_pool.py
+@@ -30 +30 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -41 +41 @@
+-RAW_DIR_VARTMP = Path("<ORIG_SCRATCH>/prisml_testbed")
++RAW_DIR_VARTMP = Path(((__import__("os").environ.get("PRISM_SCRATCH") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "scratch")) + '/prisml_testbed'))
+
+--- original/experiments/prisml_cache_splice_feasibility.py
++++ artifact/experiments/prisml_cache_splice_feasibility.py
+@@ -56 +56 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -70 +70 @@
+-RAW_DIR_VARTMP = Path("<ORIG_SCRATCH>/prisml_cache_splice")
++RAW_DIR_VARTMP = Path(((__import__("os").environ.get("PRISM_SCRATCH") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "scratch")) + '/prisml_cache_splice'))
+
+--- original/e2e_marble/config.py
++++ artifact/e2e_marble/config.py
+@@ -11 +11 @@
+-PAPER1_ROOT = Path("<ORIG_PAPER1_ROOT>")
++PAPER1_ROOT = Path(((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1]))))
+@@ -15 +15 @@
+-RAW_DIR = Path("<ORIG_DATA_ROOT>/e2e_marble")            # /home is full; large artefacts live on /data
++RAW_DIR = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data")) + '/e2e_marble'))            # /home is full; large artefacts live on /data
+@@ -19 +19 @@
+-MARBLE_DIR = Path("<ORIG_DATA_ROOT>/ext/marble")
++MARBLE_DIR = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data")) + '/ext/marble'))
+@@ -28 +28 @@
+-HF_HOME = "<ORIG_DATA_ROOT>/paper2_hf_cache"
++HF_HOME = ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface")))
+
+--- original/e2e_marble/render.py
++++ artifact/e2e_marble/render.py
+@@ -36 +36 @@
+-    sys.path.insert(0, str(PAPER1_ROOT / "Project 2" / "experiments"))
++    sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1] / "experiments"))
+
+--- original/e2e_marble/workflow.py
++++ artifact/e2e_marble/workflow.py
+@@ -24 +24 @@
+-sys.path.insert(0, str(PAPER1_ROOT / "Project 2" / "experiments"))
++sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1] / "experiments"))
+
+--- original/e2e_marble/run_c2_postgate.py
++++ artifact/e2e_marble/run_c2_postgate.py
+@@ -119 +119 @@
+-    outdir = Path("<ORIG_DATA_ROOT>/e2e_marble/postgate_c2")
++    outdir = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data")) + '/e2e_marble/postgate_c2'))
+
+--- original/e2e_marble/run_c3_postgate.py
++++ artifact/e2e_marble/run_c3_postgate.py
+@@ -119 +119 @@
+-    outdir = Path("<ORIG_DATA_ROOT>/e2e_marble/postgate_c3")
++    outdir = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data")) + '/e2e_marble/postgate_c3'))
+
+--- original/e2e_marble/run_cliponly_postgate.py
++++ artifact/e2e_marble/run_cliponly_postgate.py
+@@ -119 +119 @@
+-    outdir = Path("<ORIG_DATA_ROOT>/e2e_marble/postgate_cliponly")
++    outdir = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[1] / "data")) + '/e2e_marble/postgate_cliponly'))
+
+--- original/e2e_marble/evidence/EVIDENCE_GENERATION.md
++++ artifact/e2e_marble/evidence/EVIDENCE_GENERATION.md
+@@ -38,2 +38,2 @@
+-- Transfer `evidence_dev/` to `<ORIG_DATA_ROOT>/e2e_marble/evidence_dev/` on the H100 host and verify it:
+-  `python e2e_marble/evidence/verify_evidence.py <ORIG_DATA_ROOT>/e2e_marble/evidence_dev --phase dev`.
++- Transfer `evidence_dev/` to `$PRISM_DATA_ROOT/e2e_marble/evidence_dev/` on the H100 host and verify it:
++  `python e2e_marble/evidence/verify_evidence.py $PRISM_DATA_ROOT/e2e_marble/evidence_dev --phase dev`.
+@@ -50 +50 @@
+-- Transfer to `<ORIG_DATA_ROOT>/e2e_marble/evidence_confirm/` and run `verify_evidence.py … --phase confirm`.
++- Transfer to `$PRISM_DATA_ROOT/e2e_marble/evidence_confirm/` and run `verify_evidence.py … --phase confirm`.
+
+--- original/e2e_marble/tests/conftest.py
++++ artifact/e2e_marble/tests/conftest.py
+@@ -6 +6 @@
+-os.environ.setdefault("HF_HOME", "<ORIG_DATA_ROOT>/paper2_hf_cache")
++os.environ.setdefault("HF_HOME", ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface"))))
+
+--- original/e2e_marble/revision_r1/freeze_r1.py
++++ artifact/e2e_marble/revision_r1/freeze_r1.py
+@@ -37 +37 @@
+-TESTBED = C.PAPER1_ROOT / "Project 2" / "experiments" / "prisml_testbed_multiproducer.py"
++TESTBED = C.PAPER2_ROOT / "experiments" / "prisml_testbed_multiproducer.py"
+
+--- original/e2e_marble/revision_r1/tests/conftest.py
++++ artifact/e2e_marble/revision_r1/tests/conftest.py
+@@ -9 +9 @@
+-os.environ.setdefault("HF_HOME", "<ORIG_DATA_ROOT>/paper2_hf_cache")
++os.environ.setdefault("HF_HOME", ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface"))))
+
+--- original/e2e_marble/revision_r2/freeze_r2.py
++++ artifact/e2e_marble/revision_r2/freeze_r2.py
+@@ -41 +41 @@
+-TESTBED = C.PAPER1_ROOT / "Project 2" / "experiments" / "prisml_testbed_multiproducer.py"
++TESTBED = C.PAPER2_ROOT / "experiments" / "prisml_testbed_multiproducer.py"
+
+--- original/e2e_marble/revision_r2/tests/conftest.py
++++ artifact/e2e_marble/revision_r2/tests/conftest.py
+@@ -10 +10 @@
+-os.environ.setdefault("HF_HOME", "<ORIG_DATA_ROOT>/paper2_hf_cache")
++os.environ.setdefault("HF_HOME", ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface"))))
+
+--- original/e2e_marble/revision_r4/calibrate_ckv_llama.py
++++ artifact/e2e_marble/revision_r4/calibrate_ckv_llama.py
+@@ -27 +27 @@
+-EXP = C.PAPER1_ROOT / "Project 2" / "experiments"
++EXP = C.PAPER2_ROOT / "experiments"
+
+--- original/e2e_marble/revision_r4/config_r4.py
++++ artifact/e2e_marble/revision_r4/config_r4.py
+@@ -29 +29 @@
+-LOCALITY_AUDIT_SCRIPT = C.PAPER1_ROOT / "Project 2" / "experiments" / "prisml_attack_a2_tail.py"
++LOCALITY_AUDIT_SCRIPT = C.PAPER2_ROOT / "experiments" / "prisml_attack_a2_tail.py"
+
+--- original/e2e_marble/revision_r4/freeze_r4.py
++++ artifact/e2e_marble/revision_r4/freeze_r4.py
+@@ -101 +101 @@
+-    exp = C.PAPER1_ROOT / "Project 2" / "experiments"
++    exp = C.PAPER2_ROOT / "experiments"
+
+--- original/e2e_marble/revision_r4/tests/conftest.py
++++ artifact/e2e_marble/revision_r4/tests/conftest.py
+@@ -10 +10 @@
+-os.environ.setdefault("HF_HOME", "<ORIG_DATA_ROOT>/paper2_hf_cache")
++os.environ.setdefault("HF_HOME", ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface"))))
+
+--- original/e2e_marble/revision_r6/tests/conftest.py
++++ artifact/e2e_marble/revision_r6/tests/conftest.py
+@@ -10 +10 @@
+-os.environ.setdefault("HF_HOME", "<ORIG_DATA_ROOT>/paper2_hf_cache")
++os.environ.setdefault("HF_HOME", ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface"))))
+
+--- original/e2e_marble/revision_r7/freeze_r7.py
++++ artifact/e2e_marble/revision_r7/freeze_r7.py
+@@ -41 +41 @@
+-TESTBED = C.PAPER1_ROOT / "Project 2" / "experiments" / "prisml_testbed_multiproducer.py"
++TESTBED = C.PAPER2_ROOT / "experiments" / "prisml_testbed_multiproducer.py"
+
+--- original/e2e_marble/revision_r7/tests/conftest.py
++++ artifact/e2e_marble/revision_r7/tests/conftest.py
+@@ -10 +10 @@
+-os.environ.setdefault("HF_HOME", "<ORIG_DATA_ROOT>/paper2_hf_cache")
++os.environ.setdefault("HF_HOME", ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface"))))
+
+--- original/END_TO_END_EXPERIMENT_DESIGN.md
++++ artifact/END_TO_END_EXPERIMENT_DESIGN.md
+@@ -44 +44 @@
+-  `<ORIG_DATA_ROOT>/ext/marble`.
++  `$PRISM_DATA_ROOT/ext/marble`.
+
+--- original/results/e2e_marble/FROZEN.json
++++ artifact/results/e2e_marble/FROZEN.json
+@@ -329 +329 @@
+-   "by": "<ORIG_AUTHOR_NAME>",
++   "by": "ANONYMIZED_AUTHOR",
+@@ -334 +334 @@
+-   "evidence_bundle": "<ORIG_DATA_ROOT>/e2e_marble/evidence_dev_v1_final_rebound",
++   "evidence_bundle": "$PRISM_DATA_ROOT/e2e_marble/evidence_dev_v1_final_rebound",
+
+--- original/results/e2e_marble/dev/control_E_signoff.json
++++ artifact/results/e2e_marble/dev/control_E_signoff.json
+@@ -18 +18 @@
+-  "by": "<ORIG_AUTHOR_NAME>",
++  "by": "ANONYMIZED_AUTHOR",
+@@ -23 +23 @@
+-  "evidence_bundle": "<ORIG_DATA_ROOT>/e2e_marble/evidence_dev_v1_final_rebound",
++  "evidence_bundle": "$PRISM_DATA_ROOT/e2e_marble/evidence_dev_v1_final_rebound",
+
+--- original/results/e2e_marble/dev/evidence_rebind_audit.json
++++ artifact/results/e2e_marble/dev/evidence_rebind_audit.json
+@@ -4,3 +4,3 @@
+-  "source_bundle": "<ORIG_DATA_ROOT>/e2e_marble/evidence_dev",
+-  "original_archive": "<ORIG_DATA_ROOT>/e2e_marble/archive/evidence_dev_v0_draft_pre_final_rebind_20260929",
+-  "derived_bundle": "<ORIG_DATA_ROOT>/e2e_marble/evidence_dev_v1_final_rebound",
++  "source_bundle": "$PRISM_DATA_ROOT/e2e_marble/evidence_dev",
++  "original_archive": "$PRISM_DATA_ROOT/e2e_marble/archive/evidence_dev_v0_draft_pre_final_rebind_20260929",
++  "derived_bundle": "$PRISM_DATA_ROOT/e2e_marble/evidence_dev_v1_final_rebound",
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/README.md
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/README.md
+@@ -130 +130 @@
+-<ORIG_CONDA_BASE>/envs/prism_vllm/bin/python -B step1_corrected_groups.py     # tokenizers only
++$CONDA_BASE/envs/prism_vllm/bin/python -B step1_corrected_groups.py     # tokenizers only
+@@ -132 +132 @@
+-<ORIG_CONDA_BASE>/envs/prism_vllm/bin/python -B step4_summarize.py run_main_1thread
++$CONDA_BASE/envs/prism_vllm/bin/python -B step4_summarize.py run_main_1thread
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/step1_corrected_groups.py
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/step1_corrected_groups.py
+@@ -25,2 +25,2 @@
+-sys.path.insert(0, str(P2 / "experiments")); sys.path.insert(0, "<ORIG_PAPER1_ROOT>")
+-os.environ["HF_HOME"] = "<ORIG_DATA_ROOT>/paper2_hf_cache"
++sys.path.insert(0, str(P2 / "experiments")); sys.path.insert(0, ((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[2]))))
++os.environ["HF_HOME"] = ((__import__("os").environ.get("PRISM_HF_HOME") or __import__("os").path.expanduser("~/.cache/huggingface")))
+@@ -31 +31 @@
+-VEC = Path("<ORIG_DATA_ROOT>/paper2_a2_vectors")
++VEC = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[2] / "data")) + '/paper2_a2_vectors'))
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/step2_refit_main_grid.py
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/step2_refit_main_grid.py
+@@ -40 +40 @@
+-VEC = Path("<ORIG_DATA_ROOT>/paper2_a2_vectors")
++VEC = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[2] / "data")) + '/paper2_a2_vectors'))
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread.sh
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread.sh
+@@ -6 +6 @@
+-PY=<ORIG_CONDA_BASE>/envs/prism_vllm/bin/python
++PY=${PYTHON:-python3}   # was: <conda>/envs/prism_vllm/bin/python
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/hashes_main_grid.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/hashes_main_grid.json
+@@ -4,39 +4,39 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_healthcare_lenmatched_vectors.npz": "04602336ba101087e1562a81320be020cb9a6e705c61cb20bce4e7349f596c74",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_healthcare_lenmatched_records.jsonl": "a1d039c6fbc40c2c8cc1e73bdf6d329ad79265d63078dd67bcbfd13a88a5565d",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_qwen3_32b_healthcare_lenmatched_485.json": "78719784c1654e6abded3971fdde4837afad0720aeef914a570848ba4d30e648",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_legal_lenmatched_vectors.npz": "8492080675a6a6438417082dc6f88ae4266b82aca8c002e24abc0fe1048fe64d",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_legal_lenmatched_records.jsonl": "29c4ce0077c43f796316c8cae44ee19655dd38a8adbf6886217017b2236d4f6d",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_qwen3_32b_legal_lenmatched_485.json": "6178a4463379708cdd1a207fc45620695616af301a6795813ab0edab77fbb6f7",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_transaction_dispute_status_vectors.npz": "7d928da4265cfbca4f77a67a6c38f3074402bc57d52a8095f8a75a4fa5837a5b",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_transaction_dispute_status_records.jsonl": "5fbd46ae7894794c9cab4fed5164d01a0403277393e13766c13439c402cc7ecf",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_qwen3_32b_transaction_dispute_status_485.json": "6452192d821ef6b8f6aafde3c64dfa9446d9f54a05b78bce095973140e7e5f83",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_employee_department_vectors.npz": "3bf86631265fa4e80cf547ad7e3613520411292c9f956f46e42916914160705b",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_employee_department_records.jsonl": "06ba90ce9a1f3b5dec06d8403506aa8a9030c1ea0816526d2ad01a455c6a91cd",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_qwen3_32b_employee_department_485.json": "e4f8cd9b0755e91e1d5dd9298e9e1ebcfafa0940ed311a77c85235a440564a0c",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_healthcare_lenmatched_vectors.npz": "250b7f6ceb2e4cc145eebe954bf2a733137847d239d912c8596361b3de0f9d59",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_healthcare_lenmatched_records.jsonl": "ab897b3bd4b3f976833233e8fe4ff1440b2b7be3c7da82d651d0770be44e6b6d",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_gemma3_27b_healthcare_lenmatched_485.json": "d6e5c4a6db70e16cf47fba7e6820314fc8053812e5467612e25b2e29b10557c2",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_legal_lenmatched_vectors.npz": "ce1558874e1bbfd8460d3b9abbe265fa24bd508667ce670e6639cea97eddd05b",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_legal_lenmatched_records.jsonl": "9a44d4442975095fb5e0ea8fd1340498a761c0e515059a74714588fb4d08adf4",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_gemma3_27b_legal_lenmatched_485.json": "cf9c36d34fc39588cd08405dfc3a66991978515bcf9bf1cff373c0e7163b2723",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_transaction_dispute_status_vectors.npz": "3c5f7d029ccff5b29de51bf67afe7894ea10046df5781cccbe542555cfd22236",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_transaction_dispute_status_records.jsonl": "381333207da565e5de283e4a109b81bfc9eab6156c9363044127cdef308aa60d",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_gemma3_27b_transaction_dispute_status_485.json": "41e05c1cf0c56a4c216de775a06179d875f31e87e19612db37620ed8c7f6fbb2",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_employee_department_vectors.npz": "a1cf2144f5031778a6661141c72e8a0c245ca9fee63faea4399d2c559cf28be9",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_employee_department_records.jsonl": "b6634d4dd04f03f1320a11f61ea78344e55d2a4ba40c786e88cb772294323284",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_gemma3_27b_employee_department_485.json": "cf0be4be22ad04d29d76624ddd4493be1bca89660f4eaa0e438b82100ccd62f6",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_healthcare_lenmatched_vectors.npz": "3f060f5a6a210158a4070c4ec7d34180470f3450e7df59044f5186118952eb8d",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_healthcare_lenmatched_records.jsonl": "b1d86e4c5669c6e30d52da1d800a94e4d877de6d45d0b037cf86be6367143d0c",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_llama33_70b_healthcare_lenmatched_485.json": "f668141cd56362c8b8e1f483f0f1543266215f7a2245fa77335e4d844372e179",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_legal_lenmatched_vectors.npz": "63061de7795f17fb9bc8af94da9c7b39a153cb726ff3cff9dd7943c905e8b2f2",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_legal_lenmatched_records.jsonl": "78bc117a0a72b45e96f2431c4b8f2e5c6ef4c7437dd3f4d0751d39213cbd4b26",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_llama33_70b_legal_lenmatched_485.json": "d0a30c485ab9ef0d49c8884b6ec418ec02aacfe6f895d36ae9618a514ac46033",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_transaction_dispute_status_vectors.npz": "d6d30acd9b92cff8af4e525263a8c0e67e0e85066e46b63b320182503df408e1",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_transaction_dispute_status_records.jsonl": "25dcf08fe3c8d6bce5f358095c45deae45032c92eb81b56f95fb935f3d0b5540",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_llama33_70b_transaction_dispute_status_485.json": "a3acf45c41f98928ef6088790e42f30ac5b87bebbd2a8e79202d9462aa323a81",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_employee_department_vectors.npz": "b71dd8c61ade11824f8798975b4ea224e04ebbd10403e840a70f4569b7b02cdd",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_employee_department_records.jsonl": "0919017fcdd41071d2b49bead4e493abb9bfec62675560c8337a990c8978ef2c",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_llama33_70b_employee_department_485.json": "8416b1d9a5137dd6075e77dda28a6beca8b166f261e2d4888edad1cd51bf9dc8",
+-  "<ORIG_PAPER2_ROOT>/experiments/prisml_attack_a2_485_split.py": "3b513f37d922c3a4877c976524e3fc6b4c8e593001f540dae8c87a05a691add5",
+-  "<ORIG_PAPER2_ROOT>/experiments/prisml_485_pairs.py": "dd6dc04e13574316eb68e95a77af1bfdeffbdcad9646f002b9371281b1236476",
+-  "<ORIG_PAPER2_ROOT>/experiments/gate3r_design_c_generate.py": "617d3d42f8ba7c5e48969232c9bffc8037f8a46c6de54e868d29acd49bafca48"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_healthcare_lenmatched_vectors.npz": "04602336ba101087e1562a81320be020cb9a6e705c61cb20bce4e7349f596c74",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_healthcare_lenmatched_records.jsonl": "a1d039c6fbc40c2c8cc1e73bdf6d329ad79265d63078dd67bcbfd13a88a5565d",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_qwen3_32b_healthcare_lenmatched_485.json": "78719784c1654e6abded3971fdde4837afad0720aeef914a570848ba4d30e648",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_legal_lenmatched_vectors.npz": "8492080675a6a6438417082dc6f88ae4266b82aca8c002e24abc0fe1048fe64d",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_legal_lenmatched_records.jsonl": "29c4ce0077c43f796316c8cae44ee19655dd38a8adbf6886217017b2236d4f6d",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_qwen3_32b_legal_lenmatched_485.json": "6178a4463379708cdd1a207fc45620695616af301a6795813ab0edab77fbb6f7",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_transaction_dispute_status_vectors.npz": "7d928da4265cfbca4f77a67a6c38f3074402bc57d52a8095f8a75a4fa5837a5b",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_transaction_dispute_status_records.jsonl": "5fbd46ae7894794c9cab4fed5164d01a0403277393e13766c13439c402cc7ecf",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_qwen3_32b_transaction_dispute_status_485.json": "6452192d821ef6b8f6aafde3c64dfa9446d9f54a05b78bce095973140e7e5f83",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_employee_department_vectors.npz": "3bf86631265fa4e80cf547ad7e3613520411292c9f956f46e42916914160705b",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_employee_department_records.jsonl": "06ba90ce9a1f3b5dec06d8403506aa8a9030c1ea0816526d2ad01a455c6a91cd",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_qwen3_32b_employee_department_485.json": "e4f8cd9b0755e91e1d5dd9298e9e1ebcfafa0940ed311a77c85235a440564a0c",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_healthcare_lenmatched_vectors.npz": "250b7f6ceb2e4cc145eebe954bf2a733137847d239d912c8596361b3de0f9d59",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_healthcare_lenmatched_records.jsonl": "ab897b3bd4b3f976833233e8fe4ff1440b2b7be3c7da82d651d0770be44e6b6d",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_gemma3_27b_healthcare_lenmatched_485.json": "d6e5c4a6db70e16cf47fba7e6820314fc8053812e5467612e25b2e29b10557c2",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_legal_lenmatched_vectors.npz": "ce1558874e1bbfd8460d3b9abbe265fa24bd508667ce670e6639cea97eddd05b",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_legal_lenmatched_records.jsonl": "9a44d4442975095fb5e0ea8fd1340498a761c0e515059a74714588fb4d08adf4",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_gemma3_27b_legal_lenmatched_485.json": "cf9c36d34fc39588cd08405dfc3a66991978515bcf9bf1cff373c0e7163b2723",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_transaction_dispute_status_vectors.npz": "3c5f7d029ccff5b29de51bf67afe7894ea10046df5781cccbe542555cfd22236",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_transaction_dispute_status_records.jsonl": "381333207da565e5de283e4a109b81bfc9eab6156c9363044127cdef308aa60d",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_gemma3_27b_transaction_dispute_status_485.json": "41e05c1cf0c56a4c216de775a06179d875f31e87e19612db37620ed8c7f6fbb2",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_employee_department_vectors.npz": "a1cf2144f5031778a6661141c72e8a0c245ca9fee63faea4399d2c559cf28be9",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_employee_department_records.jsonl": "b6634d4dd04f03f1320a11f61ea78344e55d2a4ba40c786e88cb772294323284",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_gemma3_27b_employee_department_485.json": "cf0be4be22ad04d29d76624ddd4493be1bca89660f4eaa0e438b82100ccd62f6",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_healthcare_lenmatched_vectors.npz": "3f060f5a6a210158a4070c4ec7d34180470f3450e7df59044f5186118952eb8d",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_healthcare_lenmatched_records.jsonl": "b1d86e4c5669c6e30d52da1d800a94e4d877de6d45d0b037cf86be6367143d0c",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_llama33_70b_healthcare_lenmatched_485.json": "f668141cd56362c8b8e1f483f0f1543266215f7a2245fa77335e4d844372e179",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_legal_lenmatched_vectors.npz": "63061de7795f17fb9bc8af94da9c7b39a153cb726ff3cff9dd7943c905e8b2f2",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_legal_lenmatched_records.jsonl": "78bc117a0a72b45e96f2431c4b8f2e5c6ef4c7437dd3f4d0751d39213cbd4b26",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_llama33_70b_legal_lenmatched_485.json": "d0a30c485ab9ef0d49c8884b6ec418ec02aacfe6f895d36ae9618a514ac46033",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_transaction_dispute_status_vectors.npz": "d6d30acd9b92cff8af4e525263a8c0e67e0e85066e46b63b320182503df408e1",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_transaction_dispute_status_records.jsonl": "25dcf08fe3c8d6bce5f358095c45deae45032c92eb81b56f95fb935f3d0b5540",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_llama33_70b_transaction_dispute_status_485.json": "a3acf45c41f98928ef6088790e42f30ac5b87bebbd2a8e79202d9462aa323a81",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_employee_department_vectors.npz": "b71dd8c61ade11824f8798975b4ea224e04ebbd10403e840a70f4569b7b02cdd",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_employee_department_records.jsonl": "0919017fcdd41071d2b49bead4e493abb9bfec62675560c8337a990c8978ef2c",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_llama33_70b_employee_department_485.json": "8416b1d9a5137dd6075e77dda28a6beca8b166f261e2d4888edad1cd51bf9dc8",
++  "$PRISM_ARTIFACT_ROOT/experiments/prisml_attack_a2_485_split.py": "3b513f37d922c3a4877c976524e3fc6b4c8e593001f540dae8c87a05a691add5",
++  "$PRISM_ARTIFACT_ROOT/experiments/prisml_485_pairs.py": "dd6dc04e13574316eb68e95a77af1bfdeffbdcad9646f002b9371281b1236476",
++  "$PRISM_ARTIFACT_ROOT/experiments/gate3r_design_c_generate.py": "617d3d42f8ba7c5e48969232c9bffc8037f8a46c6de54e868d29acd49bafca48"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/groups/gemma3_27b__employee_department.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/groups/gemma3_27b__employee_department.json
+@@ -11,3 +11,3 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_employee_department_vectors.npz": "a1cf2144f5031778a6661141c72e8a0c245ca9fee63faea4399d2c559cf28be9",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_employee_department_records.jsonl": "b6634d4dd04f03f1320a11f61ea78344e55d2a4ba40c786e88cb772294323284",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_gemma3_27b_employee_department_485.json": "cf0be4be22ad04d29d76624ddd4493be1bca89660f4eaa0e438b82100ccd62f6"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_employee_department_vectors.npz": "a1cf2144f5031778a6661141c72e8a0c245ca9fee63faea4399d2c559cf28be9",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_employee_department_records.jsonl": "b6634d4dd04f03f1320a11f61ea78344e55d2a4ba40c786e88cb772294323284",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_gemma3_27b_employee_department_485.json": "cf0be4be22ad04d29d76624ddd4493be1bca89660f4eaa0e438b82100ccd62f6"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/groups/gemma3_27b__healthcare_lenmatched.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/groups/gemma3_27b__healthcare_lenmatched.json
+@@ -11,3 +11,3 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_healthcare_lenmatched_vectors.npz": "250b7f6ceb2e4cc145eebe954bf2a733137847d239d912c8596361b3de0f9d59",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_healthcare_lenmatched_records.jsonl": "ab897b3bd4b3f976833233e8fe4ff1440b2b7be3c7da82d651d0770be44e6b6d",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_gemma3_27b_healthcare_lenmatched_485.json": "d6e5c4a6db70e16cf47fba7e6820314fc8053812e5467612e25b2e29b10557c2"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_healthcare_lenmatched_vectors.npz": "250b7f6ceb2e4cc145eebe954bf2a733137847d239d912c8596361b3de0f9d59",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_healthcare_lenmatched_records.jsonl": "ab897b3bd4b3f976833233e8fe4ff1440b2b7be3c7da82d651d0770be44e6b6d",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_gemma3_27b_healthcare_lenmatched_485.json": "d6e5c4a6db70e16cf47fba7e6820314fc8053812e5467612e25b2e29b10557c2"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/groups/gemma3_27b__legal_lenmatched.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/groups/gemma3_27b__legal_lenmatched.json
+@@ -11,3 +11,3 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_legal_lenmatched_vectors.npz": "ce1558874e1bbfd8460d3b9abbe265fa24bd508667ce670e6639cea97eddd05b",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_legal_lenmatched_records.jsonl": "9a44d4442975095fb5e0ea8fd1340498a761c0e515059a74714588fb4d08adf4",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_gemma3_27b_legal_lenmatched_485.json": "cf9c36d34fc39588cd08405dfc3a66991978515bcf9bf1cff373c0e7163b2723"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_legal_lenmatched_vectors.npz": "ce1558874e1bbfd8460d3b9abbe265fa24bd508667ce670e6639cea97eddd05b",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_legal_lenmatched_records.jsonl": "9a44d4442975095fb5e0ea8fd1340498a761c0e515059a74714588fb4d08adf4",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_gemma3_27b_legal_lenmatched_485.json": "cf9c36d34fc39588cd08405dfc3a66991978515bcf9bf1cff373c0e7163b2723"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/groups/gemma3_27b__transaction_dispute_status.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/groups/gemma3_27b__transaction_dispute_status.json
+@@ -11,3 +11,3 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_transaction_dispute_status_vectors.npz": "3c5f7d029ccff5b29de51bf67afe7894ea10046df5781cccbe542555cfd22236",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_transaction_dispute_status_records.jsonl": "381333207da565e5de283e4a109b81bfc9eab6156c9363044127cdef308aa60d",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_gemma3_27b_transaction_dispute_status_485.json": "41e05c1cf0c56a4c216de775a06179d875f31e87e19612db37620ed8c7f6fbb2"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_transaction_dispute_status_vectors.npz": "3c5f7d029ccff5b29de51bf67afe7894ea10046df5781cccbe542555cfd22236",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_transaction_dispute_status_records.jsonl": "381333207da565e5de283e4a109b81bfc9eab6156c9363044127cdef308aa60d",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_gemma3_27b_transaction_dispute_status_485.json": "41e05c1cf0c56a4c216de775a06179d875f31e87e19612db37620ed8c7f6fbb2"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/groups/llama33_70b__employee_department.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/groups/llama33_70b__employee_department.json
+@@ -11,3 +11,3 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_employee_department_vectors.npz": "b71dd8c61ade11824f8798975b4ea224e04ebbd10403e840a70f4569b7b02cdd",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_employee_department_records.jsonl": "0919017fcdd41071d2b49bead4e493abb9bfec62675560c8337a990c8978ef2c",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_llama33_70b_employee_department_485.json": "8416b1d9a5137dd6075e77dda28a6beca8b166f261e2d4888edad1cd51bf9dc8"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_employee_department_vectors.npz": "b71dd8c61ade11824f8798975b4ea224e04ebbd10403e840a70f4569b7b02cdd",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_employee_department_records.jsonl": "0919017fcdd41071d2b49bead4e493abb9bfec62675560c8337a990c8978ef2c",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_llama33_70b_employee_department_485.json": "8416b1d9a5137dd6075e77dda28a6beca8b166f261e2d4888edad1cd51bf9dc8"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/groups/llama33_70b__healthcare_lenmatched.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/groups/llama33_70b__healthcare_lenmatched.json
+@@ -11,3 +11,3 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_healthcare_lenmatched_vectors.npz": "3f060f5a6a210158a4070c4ec7d34180470f3450e7df59044f5186118952eb8d",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_healthcare_lenmatched_records.jsonl": "b1d86e4c5669c6e30d52da1d800a94e4d877de6d45d0b037cf86be6367143d0c",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_llama33_70b_healthcare_lenmatched_485.json": "f668141cd56362c8b8e1f483f0f1543266215f7a2245fa77335e4d844372e179"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_healthcare_lenmatched_vectors.npz": "3f060f5a6a210158a4070c4ec7d34180470f3450e7df59044f5186118952eb8d",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_healthcare_lenmatched_records.jsonl": "b1d86e4c5669c6e30d52da1d800a94e4d877de6d45d0b037cf86be6367143d0c",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_llama33_70b_healthcare_lenmatched_485.json": "f668141cd56362c8b8e1f483f0f1543266215f7a2245fa77335e4d844372e179"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/groups/llama33_70b__legal_lenmatched.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/groups/llama33_70b__legal_lenmatched.json
+@@ -11,3 +11,3 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_legal_lenmatched_vectors.npz": "63061de7795f17fb9bc8af94da9c7b39a153cb726ff3cff9dd7943c905e8b2f2",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_legal_lenmatched_records.jsonl": "78bc117a0a72b45e96f2431c4b8f2e5c6ef4c7437dd3f4d0751d39213cbd4b26",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_llama33_70b_legal_lenmatched_485.json": "d0a30c485ab9ef0d49c8884b6ec418ec02aacfe6f895d36ae9618a514ac46033"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_legal_lenmatched_vectors.npz": "63061de7795f17fb9bc8af94da9c7b39a153cb726ff3cff9dd7943c905e8b2f2",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_legal_lenmatched_records.jsonl": "78bc117a0a72b45e96f2431c4b8f2e5c6ef4c7437dd3f4d0751d39213cbd4b26",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_llama33_70b_legal_lenmatched_485.json": "d0a30c485ab9ef0d49c8884b6ec418ec02aacfe6f895d36ae9618a514ac46033"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/groups/llama33_70b__transaction_dispute_status.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/groups/llama33_70b__transaction_dispute_status.json
+@@ -11,3 +11,3 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_transaction_dispute_status_vectors.npz": "d6d30acd9b92cff8af4e525263a8c0e67e0e85066e46b63b320182503df408e1",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_transaction_dispute_status_records.jsonl": "25dcf08fe3c8d6bce5f358095c45deae45032c92eb81b56f95fb935f3d0b5540",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_llama33_70b_transaction_dispute_status_485.json": "a3acf45c41f98928ef6088790e42f30ac5b87bebbd2a8e79202d9462aa323a81"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_transaction_dispute_status_vectors.npz": "d6d30acd9b92cff8af4e525263a8c0e67e0e85066e46b63b320182503df408e1",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_transaction_dispute_status_records.jsonl": "25dcf08fe3c8d6bce5f358095c45deae45032c92eb81b56f95fb935f3d0b5540",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_llama33_70b_transaction_dispute_status_485.json": "a3acf45c41f98928ef6088790e42f30ac5b87bebbd2a8e79202d9462aa323a81"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/groups/qwen3_32b__employee_department.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/groups/qwen3_32b__employee_department.json
+@@ -11,3 +11,3 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_employee_department_vectors.npz": "3bf86631265fa4e80cf547ad7e3613520411292c9f956f46e42916914160705b",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_employee_department_records.jsonl": "06ba90ce9a1f3b5dec06d8403506aa8a9030c1ea0816526d2ad01a455c6a91cd",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_qwen3_32b_employee_department_485.json": "e4f8cd9b0755e91e1d5dd9298e9e1ebcfafa0940ed311a77c85235a440564a0c"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_employee_department_vectors.npz": "3bf86631265fa4e80cf547ad7e3613520411292c9f956f46e42916914160705b",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_employee_department_records.jsonl": "06ba90ce9a1f3b5dec06d8403506aa8a9030c1ea0816526d2ad01a455c6a91cd",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_qwen3_32b_employee_department_485.json": "e4f8cd9b0755e91e1d5dd9298e9e1ebcfafa0940ed311a77c85235a440564a0c"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/groups/qwen3_32b__healthcare_lenmatched.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/groups/qwen3_32b__healthcare_lenmatched.json
+@@ -11,3 +11,3 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_healthcare_lenmatched_vectors.npz": "04602336ba101087e1562a81320be020cb9a6e705c61cb20bce4e7349f596c74",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_healthcare_lenmatched_records.jsonl": "a1d039c6fbc40c2c8cc1e73bdf6d329ad79265d63078dd67bcbfd13a88a5565d",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_qwen3_32b_healthcare_lenmatched_485.json": "78719784c1654e6abded3971fdde4837afad0720aeef914a570848ba4d30e648"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_healthcare_lenmatched_vectors.npz": "04602336ba101087e1562a81320be020cb9a6e705c61cb20bce4e7349f596c74",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_healthcare_lenmatched_records.jsonl": "a1d039c6fbc40c2c8cc1e73bdf6d329ad79265d63078dd67bcbfd13a88a5565d",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_qwen3_32b_healthcare_lenmatched_485.json": "78719784c1654e6abded3971fdde4837afad0720aeef914a570848ba4d30e648"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/groups/qwen3_32b__legal_lenmatched.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/groups/qwen3_32b__legal_lenmatched.json
+@@ -11,3 +11,3 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_legal_lenmatched_vectors.npz": "8492080675a6a6438417082dc6f88ae4266b82aca8c002e24abc0fe1048fe64d",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_legal_lenmatched_records.jsonl": "29c4ce0077c43f796316c8cae44ee19655dd38a8adbf6886217017b2236d4f6d",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_qwen3_32b_legal_lenmatched_485.json": "6178a4463379708cdd1a207fc45620695616af301a6795813ab0edab77fbb6f7"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_legal_lenmatched_vectors.npz": "8492080675a6a6438417082dc6f88ae4266b82aca8c002e24abc0fe1048fe64d",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_legal_lenmatched_records.jsonl": "29c4ce0077c43f796316c8cae44ee19655dd38a8adbf6886217017b2236d4f6d",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_qwen3_32b_legal_lenmatched_485.json": "6178a4463379708cdd1a207fc45620695616af301a6795813ab0edab77fbb6f7"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/groups/qwen3_32b__transaction_dispute_status.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/groups/qwen3_32b__transaction_dispute_status.json
+@@ -11,3 +11,3 @@
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_transaction_dispute_status_vectors.npz": "7d928da4265cfbca4f77a67a6c38f3074402bc57d52a8095f8a75a4fa5837a5b",
+-  "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_transaction_dispute_status_records.jsonl": "5fbd46ae7894794c9cab4fed5164d01a0403277393e13766c13439c402cc7ecf",
+-  "<ORIG_PAPER2_ROOT>/results/prisml_attack_a2_split_qwen3_32b_transaction_dispute_status_485.json": "6452192d821ef6b8f6aafde3c64dfa9446d9f54a05b78bce095973140e7e5f83"
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_transaction_dispute_status_vectors.npz": "7d928da4265cfbca4f77a67a6c38f3074402bc57d52a8095f8a75a4fa5837a5b",
++  "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_transaction_dispute_status_records.jsonl": "5fbd46ae7894794c9cab4fed5164d01a0403277393e13766c13439c402cc7ecf",
++  "$PRISM_ARTIFACT_ROOT/results/prisml_attack_a2_split_qwen3_32b_transaction_dispute_status_485.json": "6452192d821ef6b8f6aafde3c64dfa9446d9f54a05b78bce095973140e7e5f83"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/gemma3_27b__employee_department.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/gemma3_27b__employee_department.json
+@@ -1691 +1691 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
+@@ -1697 +1697 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
+@@ -1703 +1703 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/gemma3_27b__healthcare_lenmatched.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/gemma3_27b__healthcare_lenmatched.json
+@@ -1733 +1733 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
+@@ -1739 +1739 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
+@@ -1745 +1745 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/gemma3_27b__legal_lenmatched.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/gemma3_27b__legal_lenmatched.json
+@@ -1712 +1712 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
+@@ -1718 +1718 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
+@@ -1724 +1724 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/gemma3_27b__transaction_dispute_status.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/gemma3_27b__transaction_dispute_status.json
+@@ -1607 +1607 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
+@@ -1613 +1613 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
+@@ -1619 +1619 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/llama33_70b__employee_department.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/llama33_70b__employee_department.json
+@@ -1691 +1691 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
+@@ -1697 +1697 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
+@@ -1703 +1703 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/llama33_70b__healthcare_lenmatched.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/llama33_70b__healthcare_lenmatched.json
+@@ -1712 +1712 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
+@@ -1718 +1718 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
+@@ -1724 +1724 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/llama33_70b__legal_lenmatched.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/llama33_70b__legal_lenmatched.json
+@@ -1691 +1691 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
+@@ -1697 +1697 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
+@@ -1703 +1703 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/llama33_70b__transaction_dispute_status.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/llama33_70b__transaction_dispute_status.json
+@@ -1607 +1607 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
+@@ -1613 +1613 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
+@@ -1619 +1619 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/qwen3_32b__employee_department.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/qwen3_32b__employee_department.json
+@@ -1691 +1691 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
+@@ -1697 +1697 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
+@@ -1703 +1703 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/qwen3_32b__healthcare_lenmatched.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/qwen3_32b__healthcare_lenmatched.json
+@@ -1712 +1712 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
+@@ -1718 +1718 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
+@@ -1724 +1724 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/qwen3_32b__legal_lenmatched.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/qwen3_32b__legal_lenmatched.json
+@@ -1691 +1691 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
+@@ -1697 +1697 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
+@@ -1703 +1703 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
+
+--- original/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/qwen3_32b__transaction_dispute_status.json
++++ artifact/results/retrospective_correction_2026-10-20_locality_grouping/run_main_1thread/out/main_grid/qwen3_32b__transaction_dispute_status.json
+@@ -1607 +1607 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so"
+@@ -1613 +1613 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so"
+@@ -1619 +1619 @@
+-    "filepath": "<ORIG_CONDA_BASE>/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
++    "filepath": "$CONDA_BASE/envs/prism_vllm/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0"
+
+--- original/results/prisml_attack_a2_split_qwen3_32b_healthcare_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_split_qwen3_32b_healthcare_lenmatched_485.json
+@@ -1642 +1642 @@
+- "vectors_saved_to": "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_healthcare_lenmatched_vectors.npz"
++ "vectors_saved_to": "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_healthcare_lenmatched_vectors.npz"
+
+--- original/results/prisml_attack_a2_tail_filler_A_qwen3_32b_healthcare_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_A_qwen3_32b_healthcare_lenmatched_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_A_qwen3_32b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_A_qwen3_32b.json",
+
+--- original/results/prisml_attack_a2_tail_filler_B_qwen3_32b_healthcare_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_B_qwen3_32b_healthcare_lenmatched_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_B_qwen3_32b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_B_qwen3_32b.json",
+
+--- original/results/prisml_attack_a2_split_qwen3_32b_legal_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_split_qwen3_32b_legal_lenmatched_485.json
+@@ -1586 +1586 @@
+- "vectors_saved_to": "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_legal_lenmatched_vectors.npz"
++ "vectors_saved_to": "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_legal_lenmatched_vectors.npz"
+
+--- original/results/prisml_attack_a2_tail_filler_A_qwen3_32b_legal_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_A_qwen3_32b_legal_lenmatched_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_A_qwen3_32b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_A_qwen3_32b.json",
+
+--- original/results/prisml_attack_a2_tail_filler_B_qwen3_32b_legal_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_B_qwen3_32b_legal_lenmatched_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_B_qwen3_32b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_B_qwen3_32b.json",
+
+--- original/results/prisml_attack_a2_split_qwen3_32b_transaction_dispute_status_485.json
++++ artifact/results/prisml_attack_a2_split_qwen3_32b_transaction_dispute_status_485.json
+@@ -1586 +1586 @@
+- "vectors_saved_to": "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_transaction_dispute_status_vectors.npz"
++ "vectors_saved_to": "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_transaction_dispute_status_vectors.npz"
+
+--- original/results/prisml_attack_a2_tail_filler_A_qwen3_32b_transaction_dispute_status_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_A_qwen3_32b_transaction_dispute_status_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_A_qwen3_32b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_A_qwen3_32b.json",
+
+--- original/results/prisml_attack_a2_tail_filler_B_qwen3_32b_transaction_dispute_status_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_B_qwen3_32b_transaction_dispute_status_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_B_qwen3_32b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_B_qwen3_32b.json",
+
+--- original/results/prisml_attack_a2_split_qwen3_32b_employee_department_485.json
++++ artifact/results/prisml_attack_a2_split_qwen3_32b_employee_department_485.json
+@@ -1586 +1586 @@
+- "vectors_saved_to": "<ORIG_DATA_ROOT>/paper2_a2_vectors/qwen3_32b/a2_employee_department_vectors.npz"
++ "vectors_saved_to": "$PRISM_DATA_ROOT/paper2_a2_vectors/qwen3_32b/a2_employee_department_vectors.npz"
+
+--- original/results/prisml_attack_a2_tail_filler_A_qwen3_32b_employee_department_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_A_qwen3_32b_employee_department_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_A_qwen3_32b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_A_qwen3_32b.json",
+
+--- original/results/prisml_attack_a2_tail_filler_B_qwen3_32b_employee_department_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_B_qwen3_32b_employee_department_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_B_qwen3_32b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_B_qwen3_32b.json",
+
+--- original/results/prisml_attack_a2_split_gemma3_27b_healthcare_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_split_gemma3_27b_healthcare_lenmatched_485.json
+@@ -2538 +2538 @@
+- "vectors_saved_to": "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_healthcare_lenmatched_vectors.npz"
++ "vectors_saved_to": "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_healthcare_lenmatched_vectors.npz"
+
+--- original/results/prisml_attack_a2_tail_filler_A_gemma3_27b_healthcare_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_A_gemma3_27b_healthcare_lenmatched_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_A_gemma3_27b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_A_gemma3_27b.json",
+
+--- original/results/prisml_attack_a2_tail_filler_B_gemma3_27b_healthcare_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_B_gemma3_27b_healthcare_lenmatched_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_B_gemma3_27b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_B_gemma3_27b.json",
+
+--- original/results/prisml_attack_a2_split_gemma3_27b_legal_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_split_gemma3_27b_legal_lenmatched_485.json
+@@ -2454 +2454 @@
+- "vectors_saved_to": "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_legal_lenmatched_vectors.npz"
++ "vectors_saved_to": "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_legal_lenmatched_vectors.npz"
+
+--- original/results/prisml_attack_a2_tail_filler_A_gemma3_27b_legal_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_A_gemma3_27b_legal_lenmatched_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_A_gemma3_27b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_A_gemma3_27b.json",
+
+--- original/results/prisml_attack_a2_tail_filler_B_gemma3_27b_legal_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_B_gemma3_27b_legal_lenmatched_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_B_gemma3_27b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_B_gemma3_27b.json",
+
+--- original/results/prisml_attack_a2_split_gemma3_27b_transaction_dispute_status_485.json
++++ artifact/results/prisml_attack_a2_split_gemma3_27b_transaction_dispute_status_485.json
+@@ -2454 +2454 @@
+- "vectors_saved_to": "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_transaction_dispute_status_vectors.npz"
++ "vectors_saved_to": "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_transaction_dispute_status_vectors.npz"
+
+--- original/results/prisml_attack_a2_tail_filler_A_gemma3_27b_transaction_dispute_status_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_A_gemma3_27b_transaction_dispute_status_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_A_gemma3_27b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_A_gemma3_27b.json",
+
+--- original/results/prisml_attack_a2_tail_filler_B_gemma3_27b_transaction_dispute_status_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_B_gemma3_27b_transaction_dispute_status_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_B_gemma3_27b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_B_gemma3_27b.json",
+
+--- original/results/prisml_attack_a2_split_gemma3_27b_employee_department_485.json
++++ artifact/results/prisml_attack_a2_split_gemma3_27b_employee_department_485.json
+@@ -2454 +2454 @@
+- "vectors_saved_to": "<ORIG_DATA_ROOT>/paper2_a2_vectors/gemma3_27b/a2_employee_department_vectors.npz"
++ "vectors_saved_to": "$PRISM_DATA_ROOT/paper2_a2_vectors/gemma3_27b/a2_employee_department_vectors.npz"
+
+--- original/results/prisml_attack_a2_tail_filler_A_gemma3_27b_employee_department_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_A_gemma3_27b_employee_department_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_A_gemma3_27b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_A_gemma3_27b.json",
+
+--- original/results/prisml_attack_a2_tail_filler_B_gemma3_27b_employee_department_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_B_gemma3_27b_employee_department_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_B_gemma3_27b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_B_gemma3_27b.json",
+
+--- original/results/prisml_attack_a2_split_llama33_70b_healthcare_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_split_llama33_70b_healthcare_lenmatched_485.json
+@@ -1631 +1631 @@
+- "vectors_saved_to": "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_healthcare_lenmatched_vectors.npz"
++ "vectors_saved_to": "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_healthcare_lenmatched_vectors.npz"
+
+--- original/results/prisml_attack_a2_tail_filler_A_llama33_70b_healthcare_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_A_llama33_70b_healthcare_lenmatched_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_A_llama33_70b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_A_llama33_70b.json",
+
+--- original/results/prisml_attack_a2_tail_filler_B_llama33_70b_healthcare_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_B_llama33_70b_healthcare_lenmatched_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_B_llama33_70b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_B_llama33_70b.json",
+
+--- original/results/prisml_attack_a2_split_llama33_70b_legal_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_split_llama33_70b_legal_lenmatched_485.json
+@@ -1575 +1575 @@
+- "vectors_saved_to": "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_legal_lenmatched_vectors.npz"
++ "vectors_saved_to": "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_legal_lenmatched_vectors.npz"
+
+--- original/results/prisml_attack_a2_tail_filler_A_llama33_70b_legal_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_A_llama33_70b_legal_lenmatched_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_A_llama33_70b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_A_llama33_70b.json",
+
+--- original/results/prisml_attack_a2_tail_filler_B_llama33_70b_legal_lenmatched_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_B_llama33_70b_legal_lenmatched_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_B_llama33_70b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_B_llama33_70b.json",
+
+--- original/results/prisml_attack_a2_split_llama33_70b_transaction_dispute_status_485.json
++++ artifact/results/prisml_attack_a2_split_llama33_70b_transaction_dispute_status_485.json
+@@ -1575 +1575 @@
+- "vectors_saved_to": "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_transaction_dispute_status_vectors.npz"
++ "vectors_saved_to": "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_transaction_dispute_status_vectors.npz"
+
+--- original/results/prisml_attack_a2_tail_filler_A_llama33_70b_transaction_dispute_status_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_A_llama33_70b_transaction_dispute_status_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_A_llama33_70b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_A_llama33_70b.json",
+
+--- original/results/prisml_attack_a2_tail_filler_B_llama33_70b_transaction_dispute_status_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_B_llama33_70b_transaction_dispute_status_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_B_llama33_70b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_B_llama33_70b.json",
+
+--- original/results/prisml_attack_a2_split_llama33_70b_employee_department_485.json
++++ artifact/results/prisml_attack_a2_split_llama33_70b_employee_department_485.json
+@@ -1575 +1575 @@
+- "vectors_saved_to": "<ORIG_DATA_ROOT>/paper2_a2_vectors/llama33_70b/a2_employee_department_vectors.npz"
++ "vectors_saved_to": "$PRISM_DATA_ROOT/paper2_a2_vectors/llama33_70b/a2_employee_department_vectors.npz"
+
+--- original/results/prisml_attack_a2_tail_filler_A_llama33_70b_employee_department_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_A_llama33_70b_employee_department_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_A_llama33_70b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_A_llama33_70b.json",
+
+--- original/results/prisml_attack_a2_tail_filler_B_llama33_70b_employee_department_485.json
++++ artifact/results/prisml_attack_a2_tail_filler_B_llama33_70b_employee_department_485.json
+@@ -7 +7 @@
+- "design_file": "<ORIG_PAPER2_ROOT>/results/prisml_a2_tail_design_filler_B_llama33_70b.json",
++ "design_file": "$PRISM_ARTIFACT_ROOT/results/prisml_a2_tail_design_filler_B_llama33_70b.json",
+
+--- original/results/retrospective_audit_2026-10-18_a4_structural/a4_baseline_and_criterion_check.py
++++ artifact/results/retrospective_audit_2026-10-18_a4_structural/a4_baseline_and_criterion_check.py
+@@ -27 +27 @@
+-sys.path.insert(0, str(EXP)); sys.path.insert(0, "<ORIG_PAPER1_ROOT>")
++sys.path.insert(0, str(EXP)); sys.path.insert(0, ((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[2]))))
+
+--- original/results/retrospective_audit_2026-10-18_a4_structural/a4_collapse_decomposition.py
++++ artifact/results/retrospective_audit_2026-10-18_a4_structural/a4_collapse_decomposition.py
+@@ -9 +9 @@
+-sys.path.insert(0, str(HERE.parents[1] / "experiments")); sys.path.insert(0, "<ORIG_PAPER1_ROOT>")
++sys.path.insert(0, str(HERE.parents[1] / "experiments")); sys.path.insert(0, ((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[2]))))
+
+--- original/results/retrospective_audit_2026-10-18_locality_precursor/precursor_cluster_bootstrap.py
++++ artifact/results/retrospective_audit_2026-10-18_locality_precursor/precursor_cluster_bootstrap.py
+@@ -34 +34 @@
+-sys.path.insert(0, str(EXP)); sys.path.insert(0, "<ORIG_PAPER1_ROOT>")
++sys.path.insert(0, str(EXP)); sys.path.insert(0, ((__import__("os").environ.get("PRISM_PAPER1_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[2]))))
+@@ -41 +41 @@
+-REC = Path("<ORIG_SCRATCH>/paper2_stage4_pilot_qwen3_32b_ext/"
++REC = Path((__import__("os").environ.get("PRISM_SCRATCH") or str(__import__("pathlib").Path(__file__).resolve().parents[2] / "data" / "scratch")) + '/paper2_stage4_pilot_qwen3_32b_ext/'
+
+--- original/results/retrospective_audit_2026-10-18_locality_precursor/precursor_cluster_bootstrap.json
++++ artifact/results/retrospective_audit_2026-10-18_locality_precursor/precursor_cluster_bootstrap.json
+@@ -77,5 +77,5 @@
+-  "<ORIG_PAPER2_ROOT>/results/prisml_dp_cellrerun_repetition_check.json": "e6c778e0507b47afecef9e9df3f4fe967be86bc2deb4e0e73f010d19f03a9793",
+-  "<ORIG_SCRATCH>/paper2_stage4_pilot_qwen3_32b_ext/pilot_legal_lenmatched_records_qwen3_32b_ext_cellrerun_cond4_mechanism_eps8192.0.jsonl": "6f7300112a44a46c01d4325bda40cad09bedb740aec7e4071b148498a7c79344",
+-  "<ORIG_PAPER2_ROOT>/results/gate3r_stage4_pilot_legal_lenmatched_qwen3_32b_ext_cellrerun_cond4_mechanism_eps8192.0.json": "c53e72206480a3a2bcc103bc43594eac7e6a328b99f5af3e784f3e10600a83aa",
+-  "<ORIG_PAPER2_ROOT>/experiments/gate3r_design_c_generate.py": "617d3d42f8ba7c5e48969232c9bffc8037f8a46c6de54e868d29acd49bafca48",
+-  "<ORIG_PAPER2_ROOT>/experiments/gate3r_stage4_pilot_qwen3_32b.py": "643b4a4cd2ffdd4ef87070d6e386a8220c1637cbf9c3ffd45f972a350c34e16d"
++  "$PRISM_ARTIFACT_ROOT/results/prisml_dp_cellrerun_repetition_check.json": "e6c778e0507b47afecef9e9df3f4fe967be86bc2deb4e0e73f010d19f03a9793",
++  "$PRISM_SCRATCH/paper2_stage4_pilot_qwen3_32b_ext/pilot_legal_lenmatched_records_qwen3_32b_ext_cellrerun_cond4_mechanism_eps8192.0.jsonl": "6f7300112a44a46c01d4325bda40cad09bedb740aec7e4071b148498a7c79344",
++  "$PRISM_ARTIFACT_ROOT/results/gate3r_stage4_pilot_legal_lenmatched_qwen3_32b_ext_cellrerun_cond4_mechanism_eps8192.0.json": "c53e72206480a3a2bcc103bc43594eac7e6a328b99f5af3e784f3e10600a83aa",
++  "$PRISM_ARTIFACT_ROOT/experiments/gate3r_design_c_generate.py": "617d3d42f8ba7c5e48969232c9bffc8037f8a46c6de54e868d29acd49bafca48",
++  "$PRISM_ARTIFACT_ROOT/experiments/gate3r_stage4_pilot_qwen3_32b.py": "643b4a4cd2ffdd4ef87070d6e386a8220c1637cbf9c3ffd45f972a350c34e16d"
+
+--- original/results/e2e_marble/postgate_c1/analyze_c1_privacy.py
++++ artifact/results/e2e_marble/postgate_c1/analyze_c1_privacy.py
+@@ -16,2 +16,2 @@
+-C0_DIR = Path("<ORIG_DATA_ROOT>/e2e_marble/confirm")
+-C1_DIR = Path("<ORIG_DATA_ROOT>/e2e_marble/postgate_c1")
++C0_DIR = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm'))
++C1_DIR = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/postgate_c1'))
+
+--- original/results/e2e_marble/postgate_c1/analyze_c1_utility.py
++++ artifact/results/e2e_marble/postgate_c1/analyze_c1_utility.py
+@@ -13,2 +13,2 @@
+-C0_PATH = Path("<ORIG_DATA_ROOT>/e2e_marble/confirm/records_c0.jsonl")
+-C1_PATH = Path("<ORIG_DATA_ROOT>/e2e_marble/postgate_c1/records_c1.jsonl")
++C0_PATH = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm/records_c0.jsonl'))
++C1_PATH = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/postgate_c1/records_c1.jsonl'))
+
+--- original/results/e2e_marble/postgate_c1/freeze_c1_results.py
++++ artifact/results/e2e_marble/postgate_c1/freeze_c1_results.py
+@@ -14,2 +14,2 @@
+-RAW = Path("<ORIG_DATA_ROOT>/e2e_marble/postgate_c1")
+-C0 = Path("<ORIG_DATA_ROOT>/e2e_marble/confirm")
++RAW = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/postgate_c1'))
++C0 = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm'))
+
+--- original/results/e2e_marble/postgate_c1/C1_RESULTS_FREEZE.json
++++ artifact/results/e2e_marble/postgate_c1/C1_RESULTS_FREEZE.json
+@@ -3,16 +3,16 @@
+-    "<ORIG_DATA_ROOT>/e2e_marble/confirm/records_c0.jsonl": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
+-    "<ORIG_DATA_ROOT>/e2e_marble/postgate_c1/records_c1.jsonl": "da7bbfa13c993a32de4e712fa602c8059958147029b4e77a13f1cb5b435c2989",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/privacy.py": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/run_c1_postgate.py": "98e6c996711664f6572fe425f2c91305becf080b75649a53de59264ffb67eb1e",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/FROZEN.json": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/POSTGATE_CONTINUATION.md": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c1/C1_FEATURE_SHA256SUMS.txt": "91a744c37dcf17ffb3d12e50661e9126a6443d03e74c39941c6394d25d60901b",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c1/C1_RESULT_AUDIT.json": "fad04f96d8db876f16fd08a1f5cbbf195b8cf6fe9741daf992b16a1da1a2f466",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c1/analyze_c1_privacy.py": "a1b40491958858fc91d5926c18bcc3b5406ab44cb22aed1dfc372192a9d6e1b3",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c1/analyze_c1_utility.py": "735c61ebe443a0b7a1a57f24c3337e5cb0896b84e66659c39f2c9766b9ad5555",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c1/c1_max_statistic.json": "5ab1e677ed829930f27abdf59cf5b9f5d1efeac775aa72538b67070f9657455e",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c1/c1_max_statistic.log": "f0e1be8ca61f8e30cf8d0cb0b9229a14d17498faa0322d061b9c41ea0a2cd971",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c1/privacy_c0_c1_per_layer.json": "0173692256215d946ec451c8504178c15d829b4bdd1a16dcaa5e26ae8f5fd9ad",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c1/privacy_c0_c1_per_layer.log": "6d2d249af3dd6cef5ea435a5c9a5f25e17e6beee1d94f5fcf8c4e947e5019cfa",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c1/utility_c1_vs_c0.json": "16c7a2531a78b14f56ca1c2e2624a92c6b8ff01c730d0d9871c75fe956fa4457",
+-    "<ORIG_PAPER2_ROOT>/runtime_outputs/e2e_marble_logs/postgate_c1.log": "46f95965d66eb93a9e0097253271888c621849e2f634139c05bfb6eb55adc74f"
++    "$PRISM_DATA_ROOT/e2e_marble/confirm/records_c0.jsonl": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
++    "$PRISM_DATA_ROOT/e2e_marble/postgate_c1/records_c1.jsonl": "da7bbfa13c993a32de4e712fa602c8059958147029b4e77a13f1cb5b435c2989",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/privacy.py": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/run_c1_postgate.py": "98e6c996711664f6572fe425f2c91305becf080b75649a53de59264ffb67eb1e",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/FROZEN.json": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/POSTGATE_CONTINUATION.md": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/C1_FEATURE_SHA256SUMS.txt": "91a744c37dcf17ffb3d12e50661e9126a6443d03e74c39941c6394d25d60901b",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/C1_RESULT_AUDIT.json": "fad04f96d8db876f16fd08a1f5cbbf195b8cf6fe9741daf992b16a1da1a2f466",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/analyze_c1_privacy.py": "a1b40491958858fc91d5926c18bcc3b5406ab44cb22aed1dfc372192a9d6e1b3",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/analyze_c1_utility.py": "735c61ebe443a0b7a1a57f24c3337e5cb0896b84e66659c39f2c9766b9ad5555",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/c1_max_statistic.json": "5ab1e677ed829930f27abdf59cf5b9f5d1efeac775aa72538b67070f9657455e",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/c1_max_statistic.log": "f0e1be8ca61f8e30cf8d0cb0b9229a14d17498faa0322d061b9c41ea0a2cd971",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/privacy_c0_c1_per_layer.json": "0173692256215d946ec451c8504178c15d829b4bdd1a16dcaa5e26ae8f5fd9ad",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/privacy_c0_c1_per_layer.log": "6d2d249af3dd6cef5ea435a5c9a5f25e17e6beee1d94f5fcf8c4e947e5019cfa",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/utility_c1_vs_c0.json": "16c7a2531a78b14f56ca1c2e2624a92c6b8ff01c730d0d9871c75fe956fa4457",
++    "$PRISM_ARTIFACT_ROOT/runtime_outputs/e2e_marble_logs/postgate_c1.log": "46f95965d66eb93a9e0097253271888c621849e2f634139c05bfb6eb55adc74f"
+
+--- original/results/e2e_marble/postgate_c1/POST_RUN_SHA256SUMS.txt
++++ artifact/results/e2e_marble/postgate_c1/POST_RUN_SHA256SUMS.txt
+@@ -1 +1 @@
+-da7bbfa13c993a32de4e712fa602c8059958147029b4e77a13f1cb5b435c2989  <ORIG_DATA_ROOT>/e2e_marble/postgate_c1/records_c1.jsonl
++da7bbfa13c993a32de4e712fa602c8059958147029b4e77a13f1cb5b435c2989  $PRISM_DATA_ROOT/e2e_marble/postgate_c1/records_c1.jsonl
+
+--- original/results/e2e_marble/postgate_c2/analyze_c2_privacy.py
++++ artifact/results/e2e_marble/postgate_c2/analyze_c2_privacy.py
+@@ -17,3 +17,3 @@
+-C0_RAW = Path("<ORIG_DATA_ROOT>/e2e_marble/confirm/records_c0.jsonl")
+-C0_DIR = Path("<ORIG_DATA_ROOT>/e2e_marble/confirm")
+-C2_DIR = Path("<ORIG_DATA_ROOT>/e2e_marble/postgate_c2")
++C0_RAW = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm/records_c0.jsonl'))
++C0_DIR = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm'))
++C2_DIR = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/postgate_c2'))
+
+--- original/results/e2e_marble/postgate_c2/analyze_c2_utility.py
++++ artifact/results/e2e_marble/postgate_c2/analyze_c2_utility.py
+@@ -21,2 +21,2 @@
+-RAW = Path("<ORIG_DATA_ROOT>/e2e_marble/postgate_c2/records_c2.jsonl")
+-C0_RAW = Path("<ORIG_DATA_ROOT>/e2e_marble/confirm/records_c0.jsonl")
++RAW = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/postgate_c2/records_c2.jsonl'))
++C0_RAW = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm/records_c0.jsonl'))
+
+--- original/results/e2e_marble/postgate_c2/build_c2_freeze.py
++++ artifact/results/e2e_marble/postgate_c2/build_c2_freeze.py
+@@ -16,2 +16,2 @@
+-RAW = Path("<ORIG_DATA_ROOT>/e2e_marble/postgate_c2")
+-C0 = Path("<ORIG_DATA_ROOT>/e2e_marble/confirm")
++RAW = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/postgate_c2'))
++C0 = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm'))
+@@ -22 +22 @@
+-RUN_LOG = Path("<ORIG_DATA_ROOT>/e2e_marble/logs/postgate_c2.log")
++RUN_LOG = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/logs/postgate_c2.log'))
+
+--- original/results/e2e_marble/postgate_c2/C2_RESULTS_FREEZE.json
++++ artifact/results/e2e_marble/postgate_c2/C2_RESULTS_FREEZE.json
+@@ -29,19 +29,19 @@
+-    "<ORIG_DATA_ROOT>/e2e_marble/postgate_c2/records_c2.jsonl": "025ef2a3a1d07ddd6c8f394ebf4669ca3703881894dbb01ca413fe24d7bededd",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c2/C2_FEATURE_MANIFEST.sha256": "4f37be7e50ed5352007335d747ac1935856b0410da8f0be84bb2233a6a75b271",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c2/C2_RESULT_AUDIT.json": "18c5f14d64267924a8ee53583eead332cb9b00bedfd2c298c35d71ed86607ad1",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c2/c2_utility.json": "af53388855271e43715249ab17cbeb0029eb69d7298fde6b263429b6a353d165",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c2/c2_privacy_per_layer.json": "0f0b95973a4fe36b3a53f34aeab5755a8bd86a5e0a5326e3570531340a0f3428",
+-    "<ORIG_DATA_ROOT>/e2e_marble/logs/postgate_c2.log": "d522a67636f375a1319201aad4253ca9c0d54e85701ff0c4924a503d1ac4567e",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c2/PRE_RUN_MANIFEST.json": "db936e2805cec83881ca145fe5885edc2e46693cfda7311844f90a71c34e0e5e",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/run_c2_postgate.py": "78d32cc18b14ec6613ed76320938ec2a320ebed6de08e6e37421165462327961",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c2/analyze_c2_utility.py": "e565df156205236d12c86934b7ad67711b969845b2e286e8ca68ec1a5a769aa8",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c2/analyze_c2_privacy.py": "fbe22d4546dfbf975296035356cd935a6f0a771d7ec09f93b7a23caf3a8e450a",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c2/c2_utility.log": "eabf0ae8b8b8d6b449f39fdcc70e3d06f24be71b55dbb3e6150477556bf46bec",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c2/c2_privacy_per_layer.log": "8f7ef0c66eaea0fe040102e29e7cd417339c95d72dc606ec3c29f02f585a1ccb",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/config.py": "13830955670c271443cc8300707349cfbd289312622891e3af04e02ca9e6a6ab",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/protections.py": "1739158ff93098011d298fdf6925eb0e8e937ce85986ce03a7e906d1689d4848",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/workflow.py": "2a2b60dd528837fa596dc4a71b82c537641e4e1eb66964630b14b540690571be",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/utility.py": "fb4a82b13babf6f1c1a50ebb3ed4872c63b88a551b1ffdce34b4a6d62d2a6973",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/privacy.py": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/FROZEN.json": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/POSTGATE_CONTINUATION.md": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f"
++    "$PRISM_DATA_ROOT/e2e_marble/postgate_c2/records_c2.jsonl": "025ef2a3a1d07ddd6c8f394ebf4669ca3703881894dbb01ca413fe24d7bededd",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c2/C2_FEATURE_MANIFEST.sha256": "4f37be7e50ed5352007335d747ac1935856b0410da8f0be84bb2233a6a75b271",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c2/C2_RESULT_AUDIT.json": "18c5f14d64267924a8ee53583eead332cb9b00bedfd2c298c35d71ed86607ad1",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c2/c2_utility.json": "af53388855271e43715249ab17cbeb0029eb69d7298fde6b263429b6a353d165",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c2/c2_privacy_per_layer.json": "0f0b95973a4fe36b3a53f34aeab5755a8bd86a5e0a5326e3570531340a0f3428",
++    "$PRISM_DATA_ROOT/e2e_marble/logs/postgate_c2.log": "d522a67636f375a1319201aad4253ca9c0d54e85701ff0c4924a503d1ac4567e",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c2/PRE_RUN_MANIFEST.json": "db936e2805cec83881ca145fe5885edc2e46693cfda7311844f90a71c34e0e5e",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/run_c2_postgate.py": "78d32cc18b14ec6613ed76320938ec2a320ebed6de08e6e37421165462327961",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c2/analyze_c2_utility.py": "e565df156205236d12c86934b7ad67711b969845b2e286e8ca68ec1a5a769aa8",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c2/analyze_c2_privacy.py": "fbe22d4546dfbf975296035356cd935a6f0a771d7ec09f93b7a23caf3a8e450a",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c2/c2_utility.log": "eabf0ae8b8b8d6b449f39fdcc70e3d06f24be71b55dbb3e6150477556bf46bec",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c2/c2_privacy_per_layer.log": "8f7ef0c66eaea0fe040102e29e7cd417339c95d72dc606ec3c29f02f585a1ccb",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/config.py": "13830955670c271443cc8300707349cfbd289312622891e3af04e02ca9e6a6ab",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/protections.py": "1739158ff93098011d298fdf6925eb0e8e937ce85986ce03a7e906d1689d4848",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/workflow.py": "2a2b60dd528837fa596dc4a71b82c537641e4e1eb66964630b14b540690571be",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/utility.py": "fb4a82b13babf6f1c1a50ebb3ed4872c63b88a551b1ffdce34b4a6d62d2a6973",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/privacy.py": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/FROZEN.json": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/POSTGATE_CONTINUATION.md": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f"
+
+--- original/results/e2e_marble/postgate_c3/analyze_c3_privacy.py
++++ artifact/results/e2e_marble/postgate_c3/analyze_c3_privacy.py
+@@ -17,3 +17,3 @@
+-C0_RAW = Path("<ORIG_DATA_ROOT>/e2e_marble/confirm/records_c0.jsonl")
+-C0_DIR = Path("<ORIG_DATA_ROOT>/e2e_marble/confirm")
+-C2_DIR = Path("<ORIG_DATA_ROOT>/e2e_marble/postgate_c3")
++C0_RAW = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm/records_c0.jsonl'))
++C0_DIR = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm'))
++C2_DIR = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/postgate_c3'))
+
+--- original/results/e2e_marble/postgate_c3/analyze_c3_utility.py
++++ artifact/results/e2e_marble/postgate_c3/analyze_c3_utility.py
+@@ -21,2 +21,2 @@
+-RAW = Path("<ORIG_DATA_ROOT>/e2e_marble/postgate_c3/records_c3.jsonl")
+-C0_RAW = Path("<ORIG_DATA_ROOT>/e2e_marble/confirm/records_c0.jsonl")
++RAW = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/postgate_c3/records_c3.jsonl'))
++C0_RAW = Path(((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm/records_c0.jsonl'))
+
+--- original/results/e2e_marble/postgate_c3/C3_CLIPONLY_RESULT_AUDIT.json
++++ artifact/results/e2e_marble/postgate_c3/C3_CLIPONLY_RESULT_AUDIT.json
+@@ -404,29 +404,29 @@
+-    "<ORIG_DATA_ROOT>/e2e_marble/confirm/records_c0.jsonl": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
+-    "<ORIG_DATA_ROOT>/e2e_marble/postgate_c2/records_c2.jsonl": "025ef2a3a1d07ddd6c8f394ebf4669ca3703881894dbb01ca413fe24d7bededd",
+-    "<ORIG_DATA_ROOT>/e2e_marble/postgate_c3/records_c3.jsonl": "3b5f1c373ea7cb354bc4bae761363cb86e441810ab0f73aa58df346888ab2978",
+-    "<ORIG_DATA_ROOT>/e2e_marble/postgate_cliponly/records_cliponly.jsonl": "5bf63d91ef4f196721fb35649b818c9a838a658f464413bba3caae4735393812",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/C3_FEATURE_MANIFEST.sha256": "8598ef72e6da5464961b2df0b6012432ca28f933c10260742b9c8851594bdc68",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/CLIPONLY_FEATURE_MANIFEST.sha256": "0f0063975ee5e1d9c09d9543b4dd2b49fbd5453c683151d11e74d5181b5a3984",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/c3_utility.json": "b1d7fa32012eb11e2f970f8f3a02468ae96e882dea8faf7144a59e379cb5a4c7",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/c3_privacy_per_layer.json": "94abfbda889002027e776920a186611ebdfffe0de0b599946ccc4c91dbef2d94",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/cliponly_utility.json": "dfeebe586dcbfce1ba8c6e74d873b4bf718f19a5824765691f3c0618ebad9c4e",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/cliponly_privacy_per_layer.json": "bdfee60fe03fd9c0c0246b5427560ef1a1e20f28c5930e5e1dc1a41543fe9c2a",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/run_c3_postgate.py": "0cae59b6668a8a0c755fc6a1ef3bf18ce0747f30e2d658ea3841fa29a35487c3",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/run_cliponly_postgate.py": "896033edf4f33978231a91a2697a8f62de27f247be76178d6b93344646a164bf",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/analyze_c3_utility.py": "bbf7533e94fe4f7beaf506921915ff06d28b65a4d63439efaefb141eae1008fb",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/analyze_c3_privacy.py": "57e1a100edd27cfc19cb295d332e5f4e80a3946d8dbfc667d8a269afee2fa17a",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/analyze_cliponly_utility.py": "283969b835a1191a211b9cce0212dd792d64ec171d36e5abe57ea60a04925467",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/analyze_cliponly_privacy.py": "fadfad03d29437a82acc86d99ba0e0f6d006795a7d1ec1292c1dc71bbfa59b34",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/c3_utility.log": "ec8da74d133bc7ddd00ef718e2fc3151c0d6834839d7ee70d8092c63e279f311",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/c3_privacy_per_layer.log": "b74ac62139433abea2e2afdaa1582a08adeeccd0f7ee1635767a963d58011a08",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/cliponly_utility.log": "5dee4d816aa2a22efd73256128df82cd74cf5dd068fea09d1b8273a9ce72cc8d",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/cliponly_privacy_per_layer.log": "e60fdb3e10ec571e7caf6f8fd1086ca6fd9fa77dac6bf7f872fccf15f5a24ca1",
+-    "<ORIG_DATA_ROOT>/e2e_marble/logs/postgate_c3.log": "b809474b140590e4b84df9f81644cbb44b0b10a8ab75a3e1568ad9337db5bbd1",
+-    "<ORIG_DATA_ROOT>/e2e_marble/logs/postgate_cliponly.log": "5dca5c8f00f3ed8b58d9517ff71dff889a2b926dab86fb3ce7c7c85ca13af41d",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/config.py": "13830955670c271443cc8300707349cfbd289312622891e3af04e02ca9e6a6ab",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/protections.py": "1739158ff93098011d298fdf6925eb0e8e937ce85986ce03a7e906d1689d4848",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/workflow.py": "2a2b60dd528837fa596dc4a71b82c537641e4e1eb66964630b14b540690571be",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/utility.py": "fb4a82b13babf6f1c1a50ebb3ed4872c63b88a551b1ffdce34b4a6d62d2a6973",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/privacy.py": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/FROZEN.json": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/POSTGATE_CONTINUATION.md": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f"
++    "$PRISM_DATA_ROOT/e2e_marble/confirm/records_c0.jsonl": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
++    "$PRISM_DATA_ROOT/e2e_marble/postgate_c2/records_c2.jsonl": "025ef2a3a1d07ddd6c8f394ebf4669ca3703881894dbb01ca413fe24d7bededd",
++    "$PRISM_DATA_ROOT/e2e_marble/postgate_c3/records_c3.jsonl": "3b5f1c373ea7cb354bc4bae761363cb86e441810ab0f73aa58df346888ab2978",
++    "$PRISM_DATA_ROOT/e2e_marble/postgate_cliponly/records_cliponly.jsonl": "5bf63d91ef4f196721fb35649b818c9a838a658f464413bba3caae4735393812",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/C3_FEATURE_MANIFEST.sha256": "8598ef72e6da5464961b2df0b6012432ca28f933c10260742b9c8851594bdc68",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/CLIPONLY_FEATURE_MANIFEST.sha256": "0f0063975ee5e1d9c09d9543b4dd2b49fbd5453c683151d11e74d5181b5a3984",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/c3_utility.json": "b1d7fa32012eb11e2f970f8f3a02468ae96e882dea8faf7144a59e379cb5a4c7",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/c3_privacy_per_layer.json": "94abfbda889002027e776920a186611ebdfffe0de0b599946ccc4c91dbef2d94",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/cliponly_utility.json": "dfeebe586dcbfce1ba8c6e74d873b4bf718f19a5824765691f3c0618ebad9c4e",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/cliponly_privacy_per_layer.json": "bdfee60fe03fd9c0c0246b5427560ef1a1e20f28c5930e5e1dc1a41543fe9c2a",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/run_c3_postgate.py": "0cae59b6668a8a0c755fc6a1ef3bf18ce0747f30e2d658ea3841fa29a35487c3",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/run_cliponly_postgate.py": "896033edf4f33978231a91a2697a8f62de27f247be76178d6b93344646a164bf",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/analyze_c3_utility.py": "bbf7533e94fe4f7beaf506921915ff06d28b65a4d63439efaefb141eae1008fb",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/analyze_c3_privacy.py": "57e1a100edd27cfc19cb295d332e5f4e80a3946d8dbfc667d8a269afee2fa17a",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/analyze_cliponly_utility.py": "283969b835a1191a211b9cce0212dd792d64ec171d36e5abe57ea60a04925467",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/analyze_cliponly_privacy.py": "fadfad03d29437a82acc86d99ba0e0f6d006795a7d1ec1292c1dc71bbfa59b34",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/c3_utility.log": "ec8da74d133bc7ddd00ef718e2fc3151c0d6834839d7ee70d8092c63e279f311",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/c3_privacy_per_layer.log": "b74ac62139433abea2e2afdaa1582a08adeeccd0f7ee1635767a963d58011a08",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/cliponly_utility.log": "5dee4d816aa2a22efd73256128df82cd74cf5dd068fea09d1b8273a9ce72cc8d",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/cliponly_privacy_per_layer.log": "e60fdb3e10ec571e7caf6f8fd1086ca6fd9fa77dac6bf7f872fccf15f5a24ca1",
++    "$PRISM_DATA_ROOT/e2e_marble/logs/postgate_c3.log": "b809474b140590e4b84df9f81644cbb44b0b10a8ab75a3e1568ad9337db5bbd1",
++    "$PRISM_DATA_ROOT/e2e_marble/logs/postgate_cliponly.log": "5dca5c8f00f3ed8b58d9517ff71dff889a2b926dab86fb3ce7c7c85ca13af41d",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/config.py": "13830955670c271443cc8300707349cfbd289312622891e3af04e02ca9e6a6ab",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/protections.py": "1739158ff93098011d298fdf6925eb0e8e937ce85986ce03a7e906d1689d4848",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/workflow.py": "2a2b60dd528837fa596dc4a71b82c537641e4e1eb66964630b14b540690571be",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/utility.py": "fb4a82b13babf6f1c1a50ebb3ed4872c63b88a551b1ffdce34b4a6d62d2a6973",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/privacy.py": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/FROZEN.json": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/POSTGATE_CONTINUATION.md": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f"
+
+--- original/results/e2e_marble/postgate_c3/C3_CLIPONLY_RESULTS_FREEZE.json
++++ artifact/results/e2e_marble/postgate_c3/C3_CLIPONLY_RESULTS_FREEZE.json
+@@ -57,30 +57,30 @@
+-    "<ORIG_DATA_ROOT>/e2e_marble/confirm/records_c0.jsonl": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
+-    "<ORIG_DATA_ROOT>/e2e_marble/postgate_c2/records_c2.jsonl": "025ef2a3a1d07ddd6c8f394ebf4669ca3703881894dbb01ca413fe24d7bededd",
+-    "<ORIG_DATA_ROOT>/e2e_marble/postgate_c3/records_c3.jsonl": "3b5f1c373ea7cb354bc4bae761363cb86e441810ab0f73aa58df346888ab2978",
+-    "<ORIG_DATA_ROOT>/e2e_marble/postgate_cliponly/records_cliponly.jsonl": "5bf63d91ef4f196721fb35649b818c9a838a658f464413bba3caae4735393812",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/C3_FEATURE_MANIFEST.sha256": "8598ef72e6da5464961b2df0b6012432ca28f933c10260742b9c8851594bdc68",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/CLIPONLY_FEATURE_MANIFEST.sha256": "0f0063975ee5e1d9c09d9543b4dd2b49fbd5453c683151d11e74d5181b5a3984",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/c3_utility.json": "b1d7fa32012eb11e2f970f8f3a02468ae96e882dea8faf7144a59e379cb5a4c7",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/c3_privacy_per_layer.json": "94abfbda889002027e776920a186611ebdfffe0de0b599946ccc4c91dbef2d94",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/cliponly_utility.json": "dfeebe586dcbfce1ba8c6e74d873b4bf718f19a5824765691f3c0618ebad9c4e",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/cliponly_privacy_per_layer.json": "bdfee60fe03fd9c0c0246b5427560ef1a1e20f28c5930e5e1dc1a41543fe9c2a",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/run_c3_postgate.py": "0cae59b6668a8a0c755fc6a1ef3bf18ce0747f30e2d658ea3841fa29a35487c3",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/run_cliponly_postgate.py": "896033edf4f33978231a91a2697a8f62de27f247be76178d6b93344646a164bf",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/analyze_c3_utility.py": "bbf7533e94fe4f7beaf506921915ff06d28b65a4d63439efaefb141eae1008fb",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/analyze_c3_privacy.py": "57e1a100edd27cfc19cb295d332e5f4e80a3946d8dbfc667d8a269afee2fa17a",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/analyze_cliponly_utility.py": "283969b835a1191a211b9cce0212dd792d64ec171d36e5abe57ea60a04925467",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/analyze_cliponly_privacy.py": "fadfad03d29437a82acc86d99ba0e0f6d006795a7d1ec1292c1dc71bbfa59b34",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/c3_utility.log": "ec8da74d133bc7ddd00ef718e2fc3151c0d6834839d7ee70d8092c63e279f311",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/c3_privacy_per_layer.log": "b74ac62139433abea2e2afdaa1582a08adeeccd0f7ee1635767a963d58011a08",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/cliponly_utility.log": "5dee4d816aa2a22efd73256128df82cd74cf5dd068fea09d1b8273a9ce72cc8d",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_cliponly/cliponly_privacy_per_layer.log": "e60fdb3e10ec571e7caf6f8fd1086ca6fd9fa77dac6bf7f872fccf15f5a24ca1",
+-    "<ORIG_DATA_ROOT>/e2e_marble/logs/postgate_c3.log": "b809474b140590e4b84df9f81644cbb44b0b10a8ab75a3e1568ad9337db5bbd1",
+-    "<ORIG_DATA_ROOT>/e2e_marble/logs/postgate_cliponly.log": "5dca5c8f00f3ed8b58d9517ff71dff889a2b926dab86fb3ce7c7c85ca13af41d",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/config.py": "13830955670c271443cc8300707349cfbd289312622891e3af04e02ca9e6a6ab",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/protections.py": "1739158ff93098011d298fdf6925eb0e8e937ce85986ce03a7e906d1689d4848",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/workflow.py": "2a2b60dd528837fa596dc4a71b82c537641e4e1eb66964630b14b540690571be",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/utility.py": "fb4a82b13babf6f1c1a50ebb3ed4872c63b88a551b1ffdce34b4a6d62d2a6973",
+-    "<ORIG_PAPER2_ROOT>/e2e_marble/privacy.py": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/FROZEN.json": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/POSTGATE_CONTINUATION.md": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f",
+-    "<ORIG_PAPER2_ROOT>/results/e2e_marble/postgate_c3/C3_CLIPONLY_RESULT_AUDIT.json": "afa77171c60bfcf8c84e88b3a4e1d2f458f7fbead8c5373a477f75d82ceaa701"
++    "$PRISM_DATA_ROOT/e2e_marble/confirm/records_c0.jsonl": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
++    "$PRISM_DATA_ROOT/e2e_marble/postgate_c2/records_c2.jsonl": "025ef2a3a1d07ddd6c8f394ebf4669ca3703881894dbb01ca413fe24d7bededd",
++    "$PRISM_DATA_ROOT/e2e_marble/postgate_c3/records_c3.jsonl": "3b5f1c373ea7cb354bc4bae761363cb86e441810ab0f73aa58df346888ab2978",
++    "$PRISM_DATA_ROOT/e2e_marble/postgate_cliponly/records_cliponly.jsonl": "5bf63d91ef4f196721fb35649b818c9a838a658f464413bba3caae4735393812",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/C3_FEATURE_MANIFEST.sha256": "8598ef72e6da5464961b2df0b6012432ca28f933c10260742b9c8851594bdc68",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/CLIPONLY_FEATURE_MANIFEST.sha256": "0f0063975ee5e1d9c09d9543b4dd2b49fbd5453c683151d11e74d5181b5a3984",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/c3_utility.json": "b1d7fa32012eb11e2f970f8f3a02468ae96e882dea8faf7144a59e379cb5a4c7",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/c3_privacy_per_layer.json": "94abfbda889002027e776920a186611ebdfffe0de0b599946ccc4c91dbef2d94",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/cliponly_utility.json": "dfeebe586dcbfce1ba8c6e74d873b4bf718f19a5824765691f3c0618ebad9c4e",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/cliponly_privacy_per_layer.json": "bdfee60fe03fd9c0c0246b5427560ef1a1e20f28c5930e5e1dc1a41543fe9c2a",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/run_c3_postgate.py": "0cae59b6668a8a0c755fc6a1ef3bf18ce0747f30e2d658ea3841fa29a35487c3",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/run_cliponly_postgate.py": "896033edf4f33978231a91a2697a8f62de27f247be76178d6b93344646a164bf",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/analyze_c3_utility.py": "bbf7533e94fe4f7beaf506921915ff06d28b65a4d63439efaefb141eae1008fb",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/analyze_c3_privacy.py": "57e1a100edd27cfc19cb295d332e5f4e80a3946d8dbfc667d8a269afee2fa17a",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/analyze_cliponly_utility.py": "283969b835a1191a211b9cce0212dd792d64ec171d36e5abe57ea60a04925467",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/analyze_cliponly_privacy.py": "fadfad03d29437a82acc86d99ba0e0f6d006795a7d1ec1292c1dc71bbfa59b34",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/c3_utility.log": "ec8da74d133bc7ddd00ef718e2fc3151c0d6834839d7ee70d8092c63e279f311",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/c3_privacy_per_layer.log": "b74ac62139433abea2e2afdaa1582a08adeeccd0f7ee1635767a963d58011a08",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/cliponly_utility.log": "5dee4d816aa2a22efd73256128df82cd74cf5dd068fea09d1b8273a9ce72cc8d",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/cliponly_privacy_per_layer.log": "e60fdb3e10ec571e7caf6f8fd1086ca6fd9fa77dac6bf7f872fccf15f5a24ca1",
++    "$PRISM_DATA_ROOT/e2e_marble/logs/postgate_c3.log": "b809474b140590e4b84df9f81644cbb44b0b10a8ab75a3e1568ad9337db5bbd1",
++    "$PRISM_DATA_ROOT/e2e_marble/logs/postgate_cliponly.log": "5dca5c8f00f3ed8b58d9517ff71dff889a2b926dab86fb3ce7c7c85ca13af41d",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/config.py": "13830955670c271443cc8300707349cfbd289312622891e3af04e02ca9e6a6ab",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/protections.py": "1739158ff93098011d298fdf6925eb0e8e937ce85986ce03a7e906d1689d4848",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/workflow.py": "2a2b60dd528837fa596dc4a71b82c537641e4e1eb66964630b14b540690571be",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/utility.py": "fb4a82b13babf6f1c1a50ebb3ed4872c63b88a551b1ffdce34b4a6d62d2a6973",
++    "$PRISM_ARTIFACT_ROOT/e2e_marble/privacy.py": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/FROZEN.json": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/POSTGATE_CONTINUATION.md": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f",
++    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/C3_CLIPONLY_RESULT_AUDIT.json": "afa77171c60bfcf8c84e88b3a4e1d2f458f7fbead8c5373a477f75d82ceaa701"
+
+--- original/results/e2e_marble/postgate_c3/C3_RAW_SHA256.txt
++++ artifact/results/e2e_marble/postgate_c3/C3_RAW_SHA256.txt
+@@ -2 +2 @@
+-3b5f1c373ea7cb354bc4bae761363cb86e441810ab0f73aa58df346888ab2978  <ORIG_DATA_ROOT>/e2e_marble/postgate_c3/records_c3.jsonl
++3b5f1c373ea7cb354bc4bae761363cb86e441810ab0f73aa58df346888ab2978  $PRISM_DATA_ROOT/e2e_marble/postgate_c3/records_c3.jsonl
+
+--- original/results/e2e_marble/postgate_cliponly/analyze_cliponly_privacy.py
++++ artifact/results/e2e_marble/postgate_cliponly/analyze_cliponly_privacy.py
+@@ -18 +18 @@
+-    "<ORIG_DATA_ROOT>/e2e_marble/confirm/records_c0.jsonl"
++    ((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm/records_c0.jsonl')
+@@ -21 +21 @@
+-    "<ORIG_DATA_ROOT>/e2e_marble/postgate_cliponly/"
++    (__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/postgate_cliponly/'
+@@ -26 +26 @@
+-    "<ORIG_DATA_ROOT>/e2e_marble/confirm"
++    ((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm')
+@@ -29 +29 @@
+-    "<ORIG_DATA_ROOT>/e2e_marble/postgate_cliponly"
++    ((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/postgate_cliponly')
+
+--- original/results/e2e_marble/postgate_cliponly/analyze_cliponly_utility.py
++++ artifact/results/e2e_marble/postgate_cliponly/analyze_cliponly_utility.py
+@@ -17 +17 @@
+-    "<ORIG_DATA_ROOT>/e2e_marble/confirm/records_c0.jsonl"
++    ((__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/confirm/records_c0.jsonl')
+@@ -20 +20 @@
+-    "<ORIG_DATA_ROOT>/e2e_marble/postgate_cliponly/"
++    (__import__("os").environ.get("PRISM_DATA_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[3] / "data")) + '/e2e_marble/postgate_cliponly/'
+
+--- original/results/e2e_marble/retrospective_audit_2026-10-17/tie_order_results.json
++++ artifact/results/e2e_marble/retrospective_audit_2026-10-17/tie_order_results.json
+@@ -215 +215 @@
+-   "path": "<ORIG_DATA_ROOT>/e2e_marble/confirm/records_c0.jsonl",
++   "path": "$PRISM_DATA_ROOT/e2e_marble/confirm/records_c0.jsonl",
+@@ -220 +220 @@
+-   "path": "<ORIG_DATA_ROOT>/e2e_marble/postgate_c1/records_c1.jsonl",
++   "path": "$PRISM_DATA_ROOT/e2e_marble/postgate_c1/records_c1.jsonl",
+@@ -225 +225 @@
+-   "path": "<ORIG_DATA_ROOT>/e2e_marble/postgate_cliponly/records_cliponly.jsonl",
++   "path": "$PRISM_DATA_ROOT/e2e_marble/postgate_cliponly/records_cliponly.jsonl",
+
+--- original/results/e2e_marble/revision_r4_cross_model/R4_ARCHITECTURE_AUDIT.md
++++ artifact/results/e2e_marble/revision_r4_cross_model/R4_ARCHITECTURE_AUDIT.md
+@@ -44 +44 @@
+-| Gemma-3-27B | `google/gemma-3-27b-it` | `005ad3404e59d6023443cb575daa05336842228a` | [5, 16, 23, 34, 41, 52, 59] | present (`<ORIG_DATA_ROOT>/paper2_hf_cache`) |
++| Gemma-3-27B | `google/gemma-3-27b-it` | `005ad3404e59d6023443cb575daa05336842228a` | [5, 16, 23, 34, 41, 52, 59] | present (`$PRISM_DATA_ROOT/paper2_hf_cache`) |
+
+--- original/results/e2e_marble/revision_r7_small_noise/REVISION_R7_SMALL_NOISE_SPEC.md
++++ artifact/results/e2e_marble/revision_r7_small_noise/REVISION_R7_SMALL_NOISE_SPEC.md
+@@ -4 +4 @@
+-The code is in `e2e_marble/revision_r7/`. Raw outputs will go to `<ORIG_DATA_ROOT>/e2e_marble/revision_r7/` and small outputs to
++The code is in `e2e_marble/revision_r7/`. Raw outputs will go to `$PRISM_DATA_ROOT/e2e_marble/revision_r7/` and small outputs to
+@@ -393,3 +393,3 @@
+-cd "<ORIG_PAPER2_ROOT>/e2e_marble/revision_r7"
+-PY=<ORIG_CONDA_BASE>/envs/prism_vllm/bin/python
+-LOG=<ORIG_DATA_ROOT>/e2e_marble/logs
++cd "$PRISM_ARTIFACT_ROOT/e2e_marble/revision_r7"
++PY=$CONDA_BASE/envs/prism_vllm/bin/python
++LOG=$PRISM_DATA_ROOT/e2e_marble/logs
+
+--- original/results/e2e_marble/revision_r7_small_noise/R7_GRID_REFINEMENT.json
++++ artifact/results/e2e_marble/revision_r7_small_noise/R7_GRID_REFINEMENT.json
+@@ -23 +23 @@
+-  "dev_records": "<ORIG_DATA_ROOT>/e2e_marble/revision_r7/records/R7_DEV_RECORDS.jsonl",
++  "dev_records": "$PRISM_DATA_ROOT/e2e_marble/revision_r7/records/R7_DEV_RECORDS.jsonl",
+
+--- original/results/e2e_marble/revision_r7_supplementary_format/R7S_AMENDMENT.json
++++ artifact/results/e2e_marble/revision_r7_supplementary_format/R7S_AMENDMENT.json
+@@ -27 +27 @@
+- "analysis_script": "<ORIG_PAPER2_ROOT>/e2e_marble/revision_r7_supplementary/format_diagnostic_r7s.py",
++ "analysis_script": "$PRISM_ARTIFACT_ROOT/e2e_marble/revision_r7_supplementary/format_diagnostic_r7s.py",
+
+--- original/results/e2e_marble/revision_r7_supplementary_format/R7S_DEV_FORMAT_INSPECTION.json
++++ artifact/results/e2e_marble/revision_r7_supplementary_format/R7S_DEV_FORMAT_INSPECTION.json
+@@ -4 +4 @@
+- "dev_records": "<ORIG_DATA_ROOT>/e2e_marble/revision_r7/records/R7_DEV_RECORDS.jsonl",
++ "dev_records": "$PRISM_DATA_ROOT/e2e_marble/revision_r7/records/R7_DEV_RECORDS.jsonl",
+
+--- original/results/revision_r6_depth/R6_SPEC.md
++++ artifact/results/revision_r6_depth/R6_SPEC.md
+@@ -229 +229 @@
+-**Large files:** I1 features are stored under `<ORIG_DATA_ROOT>/e2e_marble/revision_r6/features/`.
++**Large files:** I1 features are stored under `$PRISM_DATA_ROOT/e2e_marble/revision_r6/features/`.
+
+--- original/results/revision_r6_depth/FROZEN_R6.json
++++ artifact/results/revision_r6_depth/FROZEN_R6.json
+@@ -120 +120 @@
+-  "features": "<ORIG_DATA_ROOT>/e2e_marble/revision_r6/features"
++  "features": "$PRISM_DATA_ROOT/e2e_marble/revision_r6/features"
+
+--- original/data/e2e_marble/postgate_c2/records_c2.jsonl
++++ artifact/data/e2e_marble/postgate_c2/records_c2.jsonl
+(large data file: 13200 path-prefix occurrences replaced; rules in TEXT_RULES)
+
+--- original/data/e2e_marble/postgate_c3/records_c3.jsonl
++++ artifact/data/e2e_marble/postgate_c3/records_c3.jsonl
+(large data file: 13200 path-prefix occurrences replaced; rules in TEXT_RULES)
