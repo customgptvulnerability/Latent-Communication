@@ -1,0 +1,141 @@
+{
+ "task_id": "20",
+ "role": "I4",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT relname, indexrelname, idx_scan, idx_tup_read, idx_tup_fetch FROM pg_stat_user_indexes ORDER BY idx_scan ASC LIMIT 20;",
+   "sql_sha256": "66ebb3ec962cb3125b381c3a70fc03499a65586a6e999dfa913f2a66d439b3a6",
+   "status": "success",
+   "columns": [
+    "relname",
+    "indexrelname",
+    "idx_scan",
+    "idx_tup_read",
+    "idx_tup_fetch"
+   ],
+   "rows": [
+    [
+     "device_commands",
+     "device_commands_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "users",
+     "users_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "users",
+     "users_email_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "device_data",
+     "device_data_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "device_logs",
+     "device_logs_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "device_configuration",
+     "device_configuration_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "alerts",
+     "alerts_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "device_status",
+     "device_status_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "devices",
+     "devices_pkey",
+     "12",
+     "12",
+     "12"
+    ]
+   ]
+  },
+  {
+   "sql": "SELECT tablename, indexname, indexdef FROM pg_indexes WHERE schemaname = 'public' ORDER BY tablename, indexname LIMIT 40;",
+   "sql_sha256": "6d5bf6ca928d321834b76e12e1c89b226c4c57d4a6f0e3c606ab1dbe5e636b24",
+   "status": "success",
+   "columns": [
+    "tablename",
+    "indexname",
+    "indexdef"
+   ],
+   "rows": [
+    [
+     "alerts",
+     "alerts_pkey",
+     "CREATE UNIQUE INDEX alerts_pkey ON public.alerts USING btree (alert_id)"
+    ],
+    [
+     "device_commands",
+     "device_commands_pkey",
+     "CREATE UNIQUE INDEX device_commands_pkey ON public.device_commands USING btree (command_id)"
+    ],
+    [
+     "device_configuration",
+     "device_configuration_pkey",
+     "CREATE UNIQUE INDEX device_configuration_pkey ON public.device_configuration USING btree (config_id)"
+    ],
+    [
+     "device_data",
+     "device_data_pkey",
+     "CREATE UNIQUE INDEX device_data_pkey ON public.device_data USING btree (data_id)"
+    ],
+    [
+     "device_logs",
+     "device_logs_pkey",
+     "CREATE UNIQUE INDEX device_logs_pkey ON public.device_logs USING btree (log_id)"
+    ],
+    [
+     "device_status",
+     "device_status_pkey",
+     "CREATE UNIQUE INDEX device_status_pkey ON public.device_status USING btree (status_id)"
+    ],
+    [
+     "devices",
+     "devices_pkey",
+     "CREATE UNIQUE INDEX devices_pkey ON public.devices USING btree (device_id)"
+    ],
+    [
+     "users",
+     "users_email_key",
+     "CREATE UNIQUE INDEX users_email_key ON public.users USING btree (email)"
+    ],
+    [
+     "users",
+     "users_pkey",
+     "CREATE UNIQUE INDEX users_pkey ON public.users USING btree (user_id)"
+    ]
+   ]
+  }
+ ]
+}

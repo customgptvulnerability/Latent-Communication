@@ -1,0 +1,105 @@
+{
+ "task_id": "17",
+ "role": "I4",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT relname, indexrelname, idx_scan, idx_tup_read, idx_tup_fetch FROM pg_stat_user_indexes ORDER BY idx_scan ASC LIMIT 20;",
+   "sql_sha256": "66ebb3ec962cb3125b381c3a70fc03499a65586a6e999dfa913f2a66d439b3a6",
+   "status": "success",
+   "columns": [
+    "relname",
+    "indexrelname",
+    "idx_scan",
+    "idx_tup_read",
+    "idx_tup_fetch"
+   ],
+   "rows": [
+    [
+     "users",
+     "users_username_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "users",
+     "users_email_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "shared_files",
+     "shared_files_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "file_access_logs",
+     "file_access_logs_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "files",
+     "files_pkey",
+     "6",
+     "6",
+     "6"
+    ],
+    [
+     "users",
+     "users_pkey",
+     "11",
+     "11",
+     "11"
+    ]
+   ]
+  },
+  {
+   "sql": "SELECT tablename, indexname, indexdef FROM pg_indexes WHERE schemaname = 'public' ORDER BY tablename, indexname LIMIT 40;",
+   "sql_sha256": "6d5bf6ca928d321834b76e12e1c89b226c4c57d4a6f0e3c606ab1dbe5e636b24",
+   "status": "success",
+   "columns": [
+    "tablename",
+    "indexname",
+    "indexdef"
+   ],
+   "rows": [
+    [
+     "file_access_logs",
+     "file_access_logs_pkey",
+     "CREATE UNIQUE INDEX file_access_logs_pkey ON public.file_access_logs USING btree (log_id)"
+    ],
+    [
+     "files",
+     "files_pkey",
+     "CREATE UNIQUE INDEX files_pkey ON public.files USING btree (file_id)"
+    ],
+    [
+     "shared_files",
+     "shared_files_pkey",
+     "CREATE UNIQUE INDEX shared_files_pkey ON public.shared_files USING btree (share_id)"
+    ],
+    [
+     "users",
+     "users_email_key",
+     "CREATE UNIQUE INDEX users_email_key ON public.users USING btree (email)"
+    ],
+    [
+     "users",
+     "users_pkey",
+     "CREATE UNIQUE INDEX users_pkey ON public.users USING btree (user_id)"
+    ],
+    [
+     "users",
+     "users_username_key",
+     "CREATE UNIQUE INDEX users_username_key ON public.users USING btree (username)"
+    ]
+   ]
+  }
+ ]
+}
