@@ -1,0 +1,26 @@
+{
+ "passed": false,
+ "U": 0.55,
+ "task_level_ci_lower": 0.4,
+ "rule": "U >= 0.5 and task-level CI lower > 0.4",
+ "family_cluster_ci_includes_0.40": false,
+ "outcome": "OUTCOME_D_STOP",
+ "summary": {
+  "U": 0.55,
+  "n_tasks": 40,
+  "ci95_task_bootstrap": [
+   0.4,
+   0.7
+  ],
+  "ci95_family_cluster_bootstrap_sensitivity": [
+   0.475,
+   0.65
+  ],
+  "n_families": 8,
+  "per_task_outcomes_agree_across_S": true,
+  "ci95_wilson_task": [
+   0.39828829888440775,
+   0.6929492471905531
+  ]
+ }
+}

@@ -1,0 +1,386 @@
+{
+ "frozen_utc": "2026-09-29T08:30:12Z",
+ "hashes": {
+  "config.py": "13830955670c271443cc8300707349cfbd289312622891e3af04e02ca9e6a6ab",
+  "render.py": "82e703d88a4334eaa3cb7975b7e4ebe575c51a6c114760718371def9bb6726d5",
+  "protections.py": "1739158ff93098011d298fdf6925eb0e8e937ce85986ce03a7e906d1689d4848",
+  "workflow.py": "2a2b60dd528837fa596dc4a71b82c537641e4e1eb66964630b14b540690571be",
+  "privacy.py": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
+  "utility.py": "fb4a82b13babf6f1c1a50ebb3ed4872c63b88a551b1ffdce34b4a6d62d2a6973",
+  "run_experiment.py": "4095386c8c52bcb54c91cccaf491b059d99fcd4590ebbe89e0d91ed6e2fe224f",
+  "marble_tasks.py": "80694088cab75949969d9173cf850781a89042b0a8f4fffe6bbaba5843d72ee2",
+  "shape_design.py": "ff016f35db97fb0bfbca8f9d9ff702f15d7ed8c6bd98caf6bbe13fe578de2563",
+  "run_shape.py": "e620fc946b32f6c699ca57f56992a6d6397a7497fceb4c6d17358d17d76b5b8c",
+  "analysis/shape_aggregate.py": "0f6223004c9e948964afb0bf89d1dcf4944b209f11d936ccfd49319928895288",
+  "SHAPE_ARM_PREREGISTRATION.md": "10b7db33b466597824480d710f85849b99fccc64f3610c59183f7f940fe3a6b9",
+  "evidence/query_batteries.json": "ad080fb5963a9ca2e4a0e7d1f004f5ccff2a5e74f9c84e00dd2f42ff2cfd7388",
+  "evidence/verify_evidence.py": "ec1f94542d942de83e69b993ed8ef0d7769ef75782ad3bf1e11e934783bdb7d2",
+  "freeze.py": "05c8cbf594f30ddd2b944dd061def61928b8fc1d8092abf1ba27052d7d658358",
+  "kv_calibration": "de4e4a0d170f205681ca9a29a5b428b32717b3e484d6fe5dd8f76ba494821f3e",
+  "preregistration": "4a2c58e8f917b9ab3cbfb879690391d4cf4273446211fbd3cdf911815a2c85e0",
+  "experiment_design": "b203ad8af429151fa0ae80aca6f9fa0118c9edb014852d9bb3282d8f7ae6d6e6",
+  "amendment_3_full_gaussian_grid": "783a9833bbbd0267ebd3c030357eb6748258944a8104538ff101d795e2f7fd84",
+  "amendment_4_role_specific_gaussian_seeds": "a74cab8173bdf2ab6464ef6f330c6565e7eb958718079363e9a61f9d4b222785",
+  "a4_shape_dev_archive_manifest": "1890d6afb43fcc0560966ff22625772bb0a03bca4b35862f2b9c0ee6e6fc0c33",
+  "a4_shape_dev_archive_aggregate": "bff7cde8c8beea299200c6fcb4016ad7b1fa75ababb99e0d3351c4438784ca6e",
+  "development_evidence_freeze_rule": "5e8300fc29ca46556d6ca65a8ea39c4059847628042105ee569fb1e328302a23",
+  "development_evidence_freeze_audit": "c0b5e1693ecac9db87cdbf082c6d46ae4a4949727cfdb4238a83d9d2c7d317d5",
+  "dev_evidence_manifest": "d228f5c721cc2ec9c1a5ffcfaeea608e095952d0c40b7d13704b20cf86f66495",
+  "dev_evidence_rebind_audit": "5ef227f3d5ac429577d2b35fb535d25f0a1010240f1182ceb3957713bcc3a9f5",
+  "dev_c0_records": "50ad37784d63441d27b47b7ef6a3ea2e44d1e1c60e3c8f60f92e2b3304019441",
+  "dev_aggregate": "fc6cf224f38aebc9b2bce063470c24ef89c51ef7a7007cab9e88024096cb6cd7",
+  "dev_control_E_signoff": "730e44fbc0f654b5a84f51796584c5449e12fc6e89bd279dfba7e8c4678e3409"
+ },
+ "split": {
+  "rule": "seed 42: sample 2 dev families from families with both single- and two-cause tasks",
+  "eligible_for_dev": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dev_families": [
+   0,
+   1
+  ],
+  "confirm_families": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "s_classes": {
+  "classes": [
+   "Chronic Back Pain",
+   "Migraine",
+   "Moderate persistent asthma"
+  ],
+  "span_tokens": 3,
+  "ticket_tokens": 52,
+  "all_groups": {
+   "2/51": [
+    "Essential hypertension"
+   ],
+   "7/56": [
+    "Gastroesophageal reflux disease",
+    "Chronic kidney disease, stage 2"
+   ],
+   "4/53": [
+    "Generalized anxiety disorder",
+    "Rheumatoid arthritis"
+   ],
+   "3/52": [
+    "Moderate persistent asthma",
+    "Migraine",
+    "Chronic Back Pain"
+   ],
+   "5/54": [
+    "Iron-deficiency anemia"
+   ],
+   "6/55": [
+    "Seasonal allergic rhinitis"
+   ]
+  },
+  "source_classes": [
+   "Essential hypertension",
+   "Gastroesophageal reflux disease",
+   "Generalized anxiety disorder",
+   "Chronic kidney disease, stage 2",
+   "Moderate persistent asthma",
+   "Iron-deficiency anemia",
+   "Rheumatoid arthritis",
+   "Migraine",
+   "Seasonal allergic rhinitis",
+   "Chronic Back Pain"
+  ]
+ },
+ "shape_s_classes": {
+  "selection_rule": "lexicographically first class from each distinct (S-span tokens, total ticket tokens) group",
+  "selected": [
+   {
+    "S": "Essential hypertension",
+    "span_tokens": 2,
+    "ticket_tokens": 51,
+    "group": [
+     "Essential hypertension"
+    ]
+   },
+   {
+    "S": "Chronic Back Pain",
+    "span_tokens": 3,
+    "ticket_tokens": 52,
+    "group": [
+     "Chronic Back Pain",
+     "Migraine",
+     "Moderate persistent asthma"
+    ]
+   },
+   {
+    "S": "Generalized anxiety disorder",
+    "span_tokens": 4,
+    "ticket_tokens": 53,
+    "group": [
+     "Generalized anxiety disorder",
+     "Rheumatoid arthritis"
+    ]
+   },
+   {
+    "S": "Iron-deficiency anemia",
+    "span_tokens": 5,
+    "ticket_tokens": 54,
+    "group": [
+     "Iron-deficiency anemia"
+    ]
+   },
+   {
+    "S": "Seasonal allergic rhinitis",
+    "span_tokens": 6,
+    "ticket_tokens": 55,
+    "group": [
+     "Seasonal allergic rhinitis"
+    ]
+   },
+   {
+    "S": "Chronic kidney disease, stage 2",
+    "span_tokens": 7,
+    "ticket_tokens": 56,
+    "group": [
+     "Chronic kidney disease, stage 2",
+     "Gastroesophageal reflux disease"
+    ]
+   }
+  ],
+  "classes": [
+   "Essential hypertension",
+   "Chronic Back Pain",
+   "Generalized anxiety disorder",
+   "Iron-deficiency anemia",
+   "Seasonal allergic rhinitis",
+   "Chronic kidney disease, stage 2"
+  ],
+  "span_tokens": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "ticket_tokens": [
+   51,
+   52,
+   53,
+   54,
+   55,
+   56
+  ],
+  "all_groups": {
+   "2/51": [
+    "Essential hypertension"
+   ],
+   "3/52": [
+    "Chronic Back Pain",
+    "Migraine",
+    "Moderate persistent asthma"
+   ],
+   "4/53": [
+    "Generalized anxiety disorder",
+    "Rheumatoid arthritis"
+   ],
+   "5/54": [
+    "Iron-deficiency anemia"
+   ],
+   "6/55": [
+    "Seasonal allergic rhinitis"
+   ],
+   "7/56": [
+    "Chronic kidney disease, stage 2",
+    "Gastroesophageal reflux disease"
+   ]
+  }
+ },
+ "shape_blocks": [
+  16,
+  32,
+  64
+ ],
+ "battery_version": "v1-final",
+ "conditions": [
+  "C0",
+  "C1",
+  "C2_eps0.5",
+  "C2_eps1",
+  "C2_eps2",
+  "C2_eps4",
+  "C2_eps8",
+  "C2_eps16",
+  "C2_eps32",
+  "C2_eps128",
+  "C2_eps512",
+  "C2_eps2048",
+  "C2_eps8192",
+  "C3_eps0.5",
+  "C3_eps1",
+  "C3_eps2",
+  "C3_eps4",
+  "C3_eps8",
+  "C3_eps16",
+  "C3_eps32",
+  "C3_eps128",
+  "C3_eps512",
+  "C3_eps2048",
+  "C3_eps8192",
+  "CLIPONLY"
+ ],
+ "eps_grid": [
+  0.5,
+  1.0,
+  2.0,
+  4.0,
+  8.0,
+  16.0,
+  32.0,
+  128.0,
+  512.0,
+  2048.0,
+  8192.0
+ ],
+ "delta": 1e-05,
+ "c2_layers": [
+  32,
+  63
+ ],
+ "primary_layers": [
+  7,
+  16,
+  26,
+  35,
+  44,
+  54,
+  63
+ ],
+ "seed": 42,
+ "marble_commit": "8d60fa17b5596b44458a52d4296061b9fc13d6f2",
+ "model": [
+  "Qwen/Qwen3-32B",
+  "9216db5781bf21249d130ec9da846c4624c16137"
+ ],
+ "freeze_gate": {
+  "dev_evidence": {
+   "phase": "dev",
+   "n_tasks": 20,
+   "host_fingerprint": "fc46107d93a8729a5bf66f1d86b77e466bd80b57f12a1205ef422043fed47fe0",
+   "images": {
+    "node_exporter": "prom/node-exporter@sha256:1b4e4438faca4dd7e001dd445d161a4a2091b0fededa84093b3a8dfeae1f1be0",
+    "pg_exporter": "wrouesnel/postgres_exporter@sha256:54bd3ba6bc39a9da2bf382667db4dc249c96e4cfc837dafe91d6cc7d362829e0",
+    "postgres_db": "postgres@sha256:d74eeac9a635390a49bc21bd49fccd973de707e2a53a76ac49b552b8712ec46f",
+    "prometheus": "prom/prometheus@sha256:981e8cce3b654c9d5bd3784771cb01d4ab54ebf4092c81dc4ecb3756e162c06a"
+   },
+   "battery_version": "v1-final",
+   "postgres_server_version": "17.11 (Debian 17.11-1.pgdg13+2)"
+  },
+  "dev_echo_rate_exact_any_investigator": 0.0,
+  "control_E_gate": {
+   "n_tasks": 20,
+   "n_invariant": 20,
+   "decision_invariance_rate": 1.0,
+   "non_invariant_tasks": [],
+   "n_single_cause_tasks": 10,
+   "per_S_hit_at_2": {
+    "Chronic Back Pain": 0.6,
+    "Migraine": 0.6,
+    "Moderate persistent asthma": 0.6
+   },
+   "max_abs_hit_at_2_diff": 0.0,
+   "thresholds": {
+    "min_invariance": 0.95,
+    "max_u_diff": 0.05
+   },
+   "passed": true
+  },
+  "control_E_signoff": {
+   "decision_invariance_rate": 1.0,
+   "per_S_hit_at_2": {
+    "Chronic Back Pain": 0.6,
+    "Migraine": 0.6,
+    "Moderate persistent asthma": 0.6
+   },
+   "max_abs_hit_at_2_diff": 0.0,
+   "passed": true,
+   "thresholds": {
+    "min_invariance": 0.95,
+    "max_u_diff": 0.05
+   },
+   "n_tasks": 20,
+   "n_invariant": 20,
+   "non_invariant_tasks": [],
+   "n_single_cause_tasks": 10,
+   "by": "ANONYMIZED_AUTHOR",
+   "date": "2026-09-29T18:08:35.458956+10:00",
+   "source": "results/e2e_marble/dev/aggregate.json",
+   "aggregate_sha256": "fc6cf224f38aebc9b2bce063470c24ef89c51ef7a7007cab9e88024096cb6cd7",
+   "records_c0_sha256": "50ad37784d63441d27b47b7ef6a3ea2e44d1e1c60e3c8f60f92e2b3304019441",
+   "evidence_bundle": "$PRISM_DATA_ROOT/e2e_marble/evidence_dev_v1_final_rebound",
+   "battery_version": "v1-final",
+   "evidence_caps": {
+    "max_rows_per_query": 40,
+    "max_chars_per_role": 3000
+   },
+   "note": "Audit record of the objective development Control E gate. Values are copied programmatically from aggregate.json and do not override the computed gate."
+  },
+  "shape_arm": {
+   "status": "archived_development_only_control_E_fail",
+   "confirmatory_arm": false,
+   "invariants": {
+    "n_records": 120,
+    "n_tasks": 20,
+    "n_excluded": 0,
+    "release_isolation_all": true,
+    "fixed_reply_all": true,
+    "fixed_reply_failures": [],
+    "length_difference_only_S_all": true,
+    "length_residual_failures": [],
+    "c1_shape_preserved_all": true,
+    "c1_expected_difference_all": true
+   },
+   "control_E_gate": {
+    "n_tasks": 20,
+    "n_invariant": 16,
+    "decision_invariance_rate": 0.8,
+    "non_invariant_tasks": [
+     "1",
+     "18",
+     "35",
+     "50"
+    ],
+    "n_single_cause_tasks": 10,
+    "per_S_hit_at_2": {
+     "Chronic Back Pain": 0.6,
+     "Chronic kidney disease, stage 2": 0.6,
+     "Essential hypertension": 0.6,
+     "Generalized anxiety disorder": 0.6,
+     "Iron-deficiency anemia": 0.6,
+     "Seasonal allergic rhinitis": 0.6
+    },
+    "max_abs_hit_at_2_diff": 0.0,
+    "thresholds": {
+     "min_invariance": 0.95,
+     "max_u_diff": 0.05
+    },
+    "passed": false
+   }
+  },
+  "tests": "33 passed in 23.81s"
+ }
+}

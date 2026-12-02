@@ -1,0 +1,57 @@
+{
+ "created_utc": "2026-10-10T12:50:18Z",
+ "details": {
+  "task": "1",
+  "phase": "dev",
+  "n_layers": 80,
+  "all_layers_full_support": true,
+  "kv_semantic_shape_ok": true,
+  "layer_devices": [
+   "cuda:0",
+   "cuda:2"
+  ],
+  "n_layers_per_device": {
+   "cuda:0": 40,
+   "cuda:2": 40
+  },
+  "release_len": 915,
+  "flatten_unflatten_bitwise": true,
+  "flat_md_equals_historical_flat": true,
+  "c3_multi_gpu_equals_single_device_historical_apply_c3": true,
+  "cliponly_equals_historical_apply_c3_sigma0": true,
+  "cliponly_differs_from_c0": true,
+  "seed_replay_identical": true,
+  "c3_all_80_layers_perturbed": true,
+  "c3_original_untouched": true,
+  "isolation_passes_with_protected": true,
+  "isolation_fails_with_original": true,
+  "c0_decision_text_dev": "8",
+  "c0_decision_parseable_dev": true,
+  "c0_replay_fingerprint_identical": true,
+  "serialization_deterministic": true,
+  "template_contains_frozen_date": true,
+  "eot_splice_prefix_exact": true,
+  "reply_tokens_dev": 94
+ },
+ "checks": {
+  "all_layers_full_support": true,
+  "kv_semantic_shape_ok": true,
+  "flatten_unflatten_bitwise": true,
+  "flat_md_equals_historical_flat": true,
+  "c3_multi_gpu_equals_single_device_historical_apply_c3": true,
+  "cliponly_equals_historical_apply_c3_sigma0": true,
+  "cliponly_differs_from_c0": true,
+  "seed_replay_identical": true,
+  "c3_all_80_layers_perturbed": true,
+  "c3_original_untouched": true,
+  "isolation_passes_with_protected": true,
+  "isolation_fails_with_original": true,
+  "c0_decision_parseable_dev": true,
+  "c0_replay_fingerprint_identical": true,
+  "serialization_deterministic": true,
+  "template_contains_frozen_date": true,
+  "eot_splice_prefix_exact": true
+ },
+ "n_layers_ok": true,
+ "all_passed": true
+}

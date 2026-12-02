@@ -1,0 +1,128 @@
+{
+ "declared_utc": "2026-10-10T12:56:46Z",
+ "statement": "Written before any MARBLE evaluation-family R4 run. Llama-3.3-70B only; Gemma-3-27B CASE E. Gate, criteria and outcome cases are fixed here; Gate A2 is PRESPECIFIED to permit a descriptive C3 analysis.",
+ "design": {
+  "model": [
+   "meta-llama/Llama-3.3-70B-Instruct",
+   "6f6073b423013f6a7d4d9f39144961bfbfbc386b"
+  ],
+  "attack_layers": [
+   9,
+   21,
+   32,
+   44,
+   56,
+   67,
+   79
+  ],
+  "object_dim": 163840,
+  "protected_values": [
+   "Chronic Back Pain",
+   "Migraine",
+   "Moderate persistent asthma"
+  ],
+  "template_date": "26 Jul 2024",
+  "eot_id": 128009,
+  "eos_ids": [
+   128001,
+   128008,
+   128009
+  ],
+  "devices": [
+   "cuda:0",
+   "cuda:2"
+  ],
+  "max_memory": {
+   "0": "70GiB",
+   "2": "70GiB"
+  },
+  "proc_device": "cuda:2",
+  "calibration": {
+   "source": "experiments/gate3r_stage4_kv_calibration_qwen3_32b.py procedure: random.Random(42); 20 pairs sampled from load_pairs_for_domain('healthcare_lenmatched') then 20 from 'legal_lenmatched' (same rng, in that order); text = tau_text + DOMAIN_CONFIG[domain]['suffix']; tokenizer(text, truncation=True, max_length=4096) with the tokenizer's default special tokens; one forward pass; per-position concat over all layers of [K | V] (heads x head_dim, layer order).",
+   "C_kv_rule": "median over all tau-text token positions of the L2 norm of the full per-position K/V object",
+   "ratio_rule": "median over pairs of ||mean_outside_span(tau) - mean_outside_span(tau')|| / (2 C_kv); recorded only, never enters sigma",
+   "sigma_rule": "sigma(eps) = protections.solve_noise_multiplier(eps) * 2 * C_kv  (compute_noise_std diameter mode); delta = 1e-5",
+   "erratum": "R2_C3_CALIBRATION_AUDIT.md describes the historical source as '40 Paper 1 healthcare pairs'; the frozen code uses 20 healthcare_lenmatched + 20 legal_lenmatched pairs. R4 reproduces the code (the exact 40 pairs)."
+  },
+  "calib_pairset_sha256": "334839a8e120c1ca54b4c87b608a0380cd190a76eaf5b09b00f0aea5818693d5",
+  "eps_grid": [
+   0.5,
+   1.0,
+   2.0,
+   4.0,
+   8.0,
+   16.0,
+   32.0,
+   128.0,
+   512.0,
+   2048.0,
+   8192.0
+  ],
+  "delta": 1e-05,
+  "seed_rule": "release_seed('r4', 'llama33_70b', 'confirm', task_id, rendering, role k+1, eps); Gaussian draw by torch.Generator(device=PROC_DEVICE).manual_seed(seed) on the gathered [seq, 163840] float32 object",
+  "conditions": [
+   "C0",
+   "CLIPONLY",
+   "C3_eps0.5",
+   "C3_eps1",
+   "C3_eps2",
+   "C3_eps4",
+   "C3_eps8",
+   "C3_eps16",
+   "C3_eps32",
+   "C3_eps128",
+   "C3_eps512",
+   "C3_eps2048",
+   "C3_eps8192"
+  ],
+  "gate": {
+   "operational_R_valid_min": 0.95,
+   "viability": "single-cause Hit@2 >= 0.50 AND task-bootstrap 95% lower bound > 0.40 (utility.utility_summary, 10000, seed 42)",
+   "cliponly_operational": "ClipOnly R_valid >= 0.95",
+   "A1": "C0 viable AND C0 R_valid >= 0.95 AND ClipOnly R_valid >= 0.95 -> run all 11 C3 settings",
+   "A2": "C0 R_valid >= 0.95 AND ClipOnly R_valid >= 0.95 but C0 not viable -> PRESPECIFIED: run all 11 C3 settings as a DESCRIPTIVE paired analysis; baseline not confirmatory; operating-point test classified BASELINE_NOT_SUFFICIENT_FOR_OPERATING_POINT_TEST; claims correspondingly weaker",
+   "A3": "C0 R_valid < 0.95 -> STOP before C3; baseline-ineligible (CASE D)",
+   "A4": "C0 R_valid >= 0.95 AND ClipOnly R_valid < 0.95 -> STOP before C3; cache/clipping port confounded"
+  },
+  "candidate_rule": {
+   "R_valid_min": 0.95,
+   "hit2_lcb_gt": 0.4,
+   "alpha": 0.05,
+   "lr": "frozen max-statistic p over the 7 frozen Llama layers (1000 within-task permutations), Holm across the 11 C3 settings",
+   "r1": "frozen R1 within-task permutation p (10000), Holm across the 11 C3 settings"
+  },
+  "outcomes": {
+   "A": "operational C0/ClipOnly baseline (gate A1) and no C3 setting is a candidate operating point (no usable authorised decision path)",
+   "B": "at least one C3 setting is a candidate operating point",
+   "C": "mixed: some C3 setting keeps R_valid >= 0.95 and Hit@2 LCB > 0.40 but an attack is significant, or attacks become non-significant only where utility fails while utility survives elsewhere -- reported as a model-dependent frontier",
+   "D": "baseline not sufficiently operational (gate A3/A4), or gate A2 (no confirmatory baseline): R4 cannot answer the operating-point question; C3 effects descriptive only",
+   "E": "architecture incompatibility (Gemma-3-27B, permanent)"
+  },
+  "n_perm_lr": 1000,
+  "gemma": "CASE E, no runs"
+ },
+ "design_sha256": "c055fbce0047089b43233c549ffb81a93258cf0d968e1be6fc46ae576bcc2dcd",
+ "calibration": {
+  "C_kv_llama": 575.469970703125,
+  "n_positions": 4462,
+  "pair_set_sha256": "334839a8e120c1ca54b4c87b608a0380cd190a76eaf5b09b00f0aea5818693d5",
+  "sigma_by_eps": {
+   "0.5": 11559.097587213735,
+   "1": 5806.467161918933,
+   "2": 2932.347190799978,
+   "4": 1499.9520934884495,
+   "8": 797.7492095765336,
+   "16": 440.4050495240553,
+   "32": 254.28972869042624,
+   "128": 97.2785084331581,
+   "512": 42.15307809870431,
+   "2048": 20.335721619209263,
+   "8192": 10.08143544641328
+  }
+ },
+ "spec_sha256": "66c57a2d021514d6aab0bde8cb40736da7cb92df6867f0f32683bff7e7229dd3",
+ "upstream": {
+  "historical_r1_r2_r3": "verified",
+  "n_checked": 15
+ }
+}

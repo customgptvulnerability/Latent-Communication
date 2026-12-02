@@ -1,0 +1,23 @@
+{
+  "operation": "metadata-only rebinding of development evidence from v0-draft to v1-final",
+  "created_local": "2026-09-29T17:35:03.639914+10:00",
+  "source_bundle": "$PRISM_DATA_ROOT/e2e_marble/evidence_dev",
+  "original_archive": "$PRISM_DATA_ROOT/e2e_marble/archive/evidence_dev_v0_draft_pre_final_rebind_20260929",
+  "derived_bundle": "$PRISM_DATA_ROOT/e2e_marble/evidence_dev_v1_final_rebound",
+  "old_battery_version": "v0-draft",
+  "new_battery_version": "v1-final",
+  "old_battery_sha256": "6c6e077d0985322db2f6fa24621a0a37810bdd666aa32d03e285f139e791610d",
+  "new_battery_sha256": "ad080fb5963a9ca2e4a0e7d1f004f5ccff2a5e74f9c84e00dd2f42ff2cfd7388",
+  "query_sha256_identical": true,
+  "n_task_role_files": 100,
+  "results_payload_sha256_before": "c82860e6c4eb7f3ce131db668c1c5fa9f828476350636df59e9d002a12be901b",
+  "results_payload_sha256_after": "c82860e6c4eb7f3ce131db668c1c5fa9f828476350636df59e9d002a12be901b",
+  "results_payload_identical": true,
+  "source_tree_sha256": "1cf6fcf211a586262452677c8881b93e492a445093382777240b513d5ba24dc9",
+  "archive_tree_sha256": "1cf6fcf211a586262452677c8881b93e492a445093382777240b513d5ba24dc9",
+  "derived_tree_sha256": "c0546a5a9c93435f1aee9332f8d02f65a87dfdc80e205835e2bffdb3aeca273d",
+  "original_manifest_sha256": "14206de97634e0d5de9541e3c59ec0e1f62d6829e547fd7955bead548e199a5a",
+  "derived_manifest_sha256": "d228f5c721cc2ec9c1a5ffcfaeea608e095952d0c40b7d13704b20cf86f66495",
+  "source_and_archive_unchanged": true,
+  "reason": "The development evidence was collected using the draft battery. The preregistered development audit later finalized that SQL battery unchanged as v1-final. No SQL query or saved query-result payload was modified or regenerated. Only battery identity metadata and dependent file hashes were rebound."
+}

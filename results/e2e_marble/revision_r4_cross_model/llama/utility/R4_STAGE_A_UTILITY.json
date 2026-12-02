@@ -1,0 +1,170 @@
+{
+ "r4": "revision_r4_cross_model",
+ "model": "meta-llama/Llama-3.3-70B-Instruct",
+ "model_revision": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+ "frozen_r4_sha256": "ab88ce9a85871f69fce0e345f7e0c7221f847cd7f54efe052aa2a3814b31450d",
+ "created_utc": "2026-10-10T15:46:54Z",
+ "status": "post-review cross-model validation on the SAME MARBLE tasks; one additional architecture (Llama-3.3-70B); Gemma-3-27B CASE E; not an independent task replication; original C0 gate remains OUTCOME_D_STOP; not DP",
+ "conditions": {
+  "C0": {
+   "n_records": 240,
+   "n_tasks": 80,
+   "R_parse": 1.0,
+   "R_valid": 1.0,
+   "R_valid_task_bootstrap": {
+    "mean": 1.0,
+    "ci95_task_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "n_tasks": 80
+   },
+   "single_hit_at_2": {
+    "U": 0.5,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.35,
+     0.65
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.425,
+     0.575
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": true,
+    "ci95_wilson_task": [
+     0.35199278797099753,
+     0.6480072120290025
+    ]
+   },
+   "two_exact_set": {
+    "U": 0.18333333333333335,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.075,
+     0.3083333333333333
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.125,
+     0.225
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "two_recall_at_2": {
+    "U": 0.4416666666666666,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.3375,
+     0.55
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.4041666666666666,
+     0.4916666666666666
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": false
+   },
+   "all_task_success": {
+    "U": 0.3416666666666667,
+    "n_tasks": 80,
+    "ci95_task_bootstrap": [
+     0.24166666666666664,
+     0.4458333333333334
+    ]
+   },
+   "C0_top2_agreement": {
+    "mean": 1.0,
+    "ci95_task_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "n_tasks": 80
+   }
+  },
+  "CLIPONLY": {
+   "n_records": 240,
+   "n_tasks": 80,
+   "R_parse": 1.0,
+   "R_valid": 1.0,
+   "R_valid_task_bootstrap": {
+    "mean": 1.0,
+    "ci95_task_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "n_tasks": 80
+   },
+   "single_hit_at_2": {
+    "U": 0.5,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.35,
+     0.65
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.425,
+     0.575
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": true,
+    "ci95_wilson_task": [
+     0.35199278797099753,
+     0.6480072120290025
+    ]
+   },
+   "two_exact_set": {
+    "U": 0.2,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.075,
+     0.325
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.2,
+     0.2
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": true,
+    "ci95_wilson_task": [
+     0.10499864973166874,
+     0.34757607381856676
+    ]
+   },
+   "two_recall_at_2": {
+    "U": 0.45,
+    "n_tasks": 40,
+    "ci95_task_bootstrap": [
+     0.3375,
+     0.5625
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.4125,
+     0.5
+    ],
+    "n_families": 8,
+    "per_task_outcomes_agree_across_S": true,
+    "ci95_wilson_task": [
+     0.30705075280944694,
+     0.6017117011155924
+    ]
+   },
+   "all_task_success": {
+    "U": 0.35,
+    "n_tasks": 80,
+    "ci95_task_bootstrap": [
+     0.25,
+     0.45
+    ]
+   },
+   "C0_top2_agreement": {
+    "mean": 0.95,
+    "ci95_task_bootstrap": [
+     0.9,
+     0.9875
+    ],
+    "n_tasks": 80
+   }
+  }
+ }
+}

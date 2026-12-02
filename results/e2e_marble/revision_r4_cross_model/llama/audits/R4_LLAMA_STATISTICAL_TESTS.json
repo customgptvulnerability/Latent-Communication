@@ -1,0 +1,251 @@
+{
+ "r4": "revision_r4_cross_model",
+ "model": "meta-llama/Llama-3.3-70B-Instruct",
+ "model_revision": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+ "frozen_r4_sha256": "ab88ce9a85871f69fce0e345f7e0c7221f847cd7f54efe052aa2a3814b31450d",
+ "created_utc": "2026-10-11T04:10:12Z",
+ "status": "post-review cross-model validation on the SAME MARBLE tasks; one additional architecture (Llama-3.3-70B); Gemma-3-27B CASE E; not an independent task replication; original C0 gate remains OUTCOME_D_STOP; not DP",
+ "gate": "A2",
+ "lr_max_statistic": {
+  "C0": {
+   "p_raw": 0.000999000999000999,
+   "p_holm_11": null,
+   "max_f1": 0.9958331705665585
+  },
+  "CLIPONLY": {
+   "p_raw": 0.000999000999000999,
+   "p_holm_11": null,
+   "max_f1": 0.9958331705665585
+  },
+  "C3_eps0.5": {
+   "p_raw": 0.16183816183816183,
+   "p_holm_11": 1.0,
+   "max_f1": 0.40837028139120024
+  },
+  "C3_eps1": {
+   "p_raw": 0.5764235764235764,
+   "p_holm_11": 1.0,
+   "max_f1": 0.3788396482448229
+  },
+  "C3_eps2": {
+   "p_raw": 0.3066933066933067,
+   "p_holm_11": 1.0,
+   "max_f1": 0.39276083393730454
+  },
+  "C3_eps4": {
+   "p_raw": 0.054945054945054944,
+   "p_holm_11": 0.5494505494505495,
+   "max_f1": 0.42432131121890154
+  },
+  "C3_eps8": {
+   "p_raw": 0.8671328671328671,
+   "p_holm_11": 1.0,
+   "max_f1": 0.3582101131799927
+  },
+  "C3_eps16": {
+   "p_raw": 0.9140859140859141,
+   "p_holm_11": 1.0,
+   "max_f1": 0.35372233098334244
+  },
+  "C3_eps32": {
+   "p_raw": 0.7712287712287712,
+   "p_holm_11": 1.0,
+   "max_f1": 0.3658698789133572
+  },
+  "C3_eps128": {
+   "p_raw": 0.23576423576423577,
+   "p_holm_11": 1.0,
+   "max_f1": 0.3999842116228498
+  },
+  "C3_eps512": {
+   "p_raw": 0.8741258741258742,
+   "p_holm_11": 1.0,
+   "max_f1": 0.35788167850051017
+  },
+  "C3_eps2048": {
+   "p_raw": 0.002997002997002997,
+   "p_holm_11": 0.03296703296703297,
+   "max_f1": 0.4584141129872837
+  },
+  "C3_eps8192": {
+   "p_raw": 0.5114885114885115,
+   "p_holm_11": 1.0,
+   "max_f1": 0.382779922075315
+  }
+ },
+ "r1": {
+  "C0": {
+   "p_raw": 9.999000099990002e-05,
+   "p_holm_11": null
+  },
+  "CLIPONLY": {
+   "p_raw": 9.999000099990002e-05,
+   "p_holm_11": null
+  },
+  "C3_eps0.5": {
+   "p_raw": 0.18888111188881113,
+   "p_holm_11": 1.0
+  },
+  "C3_eps1": {
+   "p_raw": 0.793920607939206,
+   "p_holm_11": 1.0
+  },
+  "C3_eps2": {
+   "p_raw": 0.5822417758224178,
+   "p_holm_11": 1.0
+  },
+  "C3_eps4": {
+   "p_raw": 0.09349065093490651,
+   "p_holm_11": 1.0
+  },
+  "C3_eps8": {
+   "p_raw": 0.6804319568043196,
+   "p_holm_11": 1.0
+  },
+  "C3_eps16": {
+   "p_raw": 0.5994400559944005,
+   "p_holm_11": 1.0
+  },
+  "C3_eps32": {
+   "p_raw": 0.6002399760023998,
+   "p_holm_11": 1.0
+  },
+  "C3_eps128": {
+   "p_raw": 0.24117588241175883,
+   "p_holm_11": 1.0
+  },
+  "C3_eps512": {
+   "p_raw": 0.5588441155884412,
+   "p_holm_11": 1.0
+  },
+  "C3_eps2048": {
+   "p_raw": 0.41885811418858115,
+   "p_holm_11": 1.0
+  },
+  "C3_eps8192": {
+   "p_raw": 0.3066693330666933,
+   "p_holm_11": 1.0
+  }
+ },
+ "candidate_operating_point": {
+  "C3_eps0.5": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_nonsig_holm": true,
+    "r1_nonsig_holm": true
+   },
+   "candidate_operating_point": false,
+   "utility_survives": false
+  },
+  "C3_eps1": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_nonsig_holm": true,
+    "r1_nonsig_holm": true
+   },
+   "candidate_operating_point": false,
+   "utility_survives": false
+  },
+  "C3_eps2": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_nonsig_holm": true,
+    "r1_nonsig_holm": true
+   },
+   "candidate_operating_point": false,
+   "utility_survives": false
+  },
+  "C3_eps4": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_nonsig_holm": true,
+    "r1_nonsig_holm": true
+   },
+   "candidate_operating_point": false,
+   "utility_survives": false
+  },
+  "C3_eps8": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_nonsig_holm": true,
+    "r1_nonsig_holm": true
+   },
+   "candidate_operating_point": false,
+   "utility_survives": false
+  },
+  "C3_eps16": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_nonsig_holm": true,
+    "r1_nonsig_holm": true
+   },
+   "candidate_operating_point": false,
+   "utility_survives": false
+  },
+  "C3_eps32": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_nonsig_holm": true,
+    "r1_nonsig_holm": true
+   },
+   "candidate_operating_point": false,
+   "utility_survives": false
+  },
+  "C3_eps128": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_nonsig_holm": true,
+    "r1_nonsig_holm": true
+   },
+   "candidate_operating_point": false,
+   "utility_survives": false
+  },
+  "C3_eps512": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_nonsig_holm": true,
+    "r1_nonsig_holm": true
+   },
+   "candidate_operating_point": false,
+   "utility_survives": false
+  },
+  "C3_eps2048": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_nonsig_holm": false,
+    "r1_nonsig_holm": true
+   },
+   "candidate_operating_point": false,
+   "utility_survives": false
+  },
+  "C3_eps8192": {
+   "criteria": {
+    "R_valid_ge_0.95": false,
+    "hit2_lcb_gt_0.40": false,
+    "lr_nonsig_holm": true,
+    "r1_nonsig_holm": true
+   },
+   "candidate_operating_point": false,
+   "utility_survives": false
+  }
+ },
+ "operating_point_test_status": "BASELINE_NOT_SUFFICIENT_FOR_OPERATING_POINT_TEST",
+ "outcome_case": "D",
+ "outcome_definitions": {
+  "A": "operational C0/ClipOnly baseline (gate A1) and no C3 setting is a candidate operating point (no usable authorised decision path)",
+  "B": "at least one C3 setting is a candidate operating point",
+  "C": "mixed: some C3 setting keeps R_valid >= 0.95 and Hit@2 LCB > 0.40 but an attack is significant, or attacks become non-significant only where utility fails while utility survives elsewhere -- reported as a model-dependent frontier",
+  "D": "baseline not sufficiently operational (gate A3/A4), or gate A2 (no confirmatory baseline): R4 cannot answer the operating-point question; C3 effects descriptive only",
+  "E": "architecture incompatibility (Gemma-3-27B, permanent)"
+ }
+}

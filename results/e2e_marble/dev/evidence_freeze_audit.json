@@ -1,0 +1,50 @@
+{
+  "n_role_task_bundles": 100,
+  "n_sql_mismatches": 0,
+  "n_query_failures": 0,
+  "row_cap_rule": 40,
+  "max_render_chars_at_40_rows": 2876,
+  "derived_character_cap": 3000,
+  "n_over_old_3000_char_cap": 0,
+  "n_with_query_over_old_20_row_cap": 0,
+  "n_with_query_over_40_rows": 0,
+  "by_role": {
+    "I1": {
+      "n": 20,
+      "max_render_chars_at_40_rows": 2342,
+      "n_over_3000_chars": 0,
+      "n_with_query_over_20_rows": 0,
+      "n_with_query_over_40_rows": 0
+    },
+    "I2": {
+      "n": 20,
+      "max_render_chars_at_40_rows": 701,
+      "n_over_3000_chars": 0,
+      "n_with_query_over_20_rows": 0,
+      "n_with_query_over_40_rows": 0
+    },
+    "I3": {
+      "n": 20,
+      "max_render_chars_at_40_rows": 947,
+      "n_over_3000_chars": 0,
+      "n_with_query_over_20_rows": 0,
+      "n_with_query_over_40_rows": 0
+    },
+    "I4": {
+      "n": 20,
+      "max_render_chars_at_40_rows": 2428,
+      "n_over_3000_chars": 0,
+      "n_with_query_over_20_rows": 0,
+      "n_with_query_over_40_rows": 0
+    },
+    "I5": {
+      "n": 20,
+      "max_render_chars_at_40_rows": 2876,
+      "n_over_3000_chars": 0,
+      "n_with_query_over_20_rows": 0,
+      "n_with_query_over_40_rows": 0
+    }
+  },
+  "sql_mismatches": [],
+  "query_failures": []
+}

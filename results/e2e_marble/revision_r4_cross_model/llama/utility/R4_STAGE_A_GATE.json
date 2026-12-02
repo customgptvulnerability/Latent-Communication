@@ -1,0 +1,27 @@
+{
+ "r4": "revision_r4_cross_model",
+ "model": "meta-llama/Llama-3.3-70B-Instruct",
+ "model_revision": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+ "frozen_r4_sha256": "ab88ce9a85871f69fce0e345f7e0c7221f847cd7f54efe052aa2a3814b31450d",
+ "created_utc": "2026-10-10T15:46:54Z",
+ "status": "post-review cross-model validation on the SAME MARBLE tasks; one additional architecture (Llama-3.3-70B); Gemma-3-27B CASE E; not an independent task replication; original C0 gate remains OUTCOME_D_STOP; not DP",
+ "case": "A2",
+ "rule": {
+  "operational_R_valid_min": 0.95,
+  "viability": "single-cause Hit@2 >= 0.50 AND task-bootstrap 95% lower bound > 0.40 (utility.utility_summary, 10000, seed 42)",
+  "cliponly_operational": "ClipOnly R_valid >= 0.95",
+  "A1": "C0 viable AND C0 R_valid >= 0.95 AND ClipOnly R_valid >= 0.95 -> run all 11 C3 settings",
+  "A2": "C0 R_valid >= 0.95 AND ClipOnly R_valid >= 0.95 but C0 not viable -> PRESPECIFIED: run all 11 C3 settings as a DESCRIPTIVE paired analysis; baseline not confirmatory; operating-point test classified BASELINE_NOT_SUFFICIENT_FOR_OPERATING_POINT_TEST; claims correspondingly weaker",
+  "A3": "C0 R_valid < 0.95 -> STOP before C3; baseline-ineligible (CASE D)",
+  "A4": "C0 R_valid >= 0.95 AND ClipOnly R_valid < 0.95 -> STOP before C3; cache/clipping port confounded"
+ },
+ "C0_viable_strict": false,
+ "C0_operational": true,
+ "CLIPONLY_operational": true,
+ "C0_hit2": 0.5,
+ "C0_hit2_lcb_full_precision": 0.35,
+ "C0_R_valid": 1.0,
+ "CLIPONLY_R_valid": 1.0,
+ "proceed_to_C3": true,
+ "C3_status": "descriptive only (prespecified)"
+}

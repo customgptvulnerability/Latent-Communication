@@ -1,0 +1,101 @@
+{
+ "model_id": "meta-llama/Llama-3.3-70B-Instruct",
+ "model_revision": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+ "created_utc": "2026-10-10T12:49:15Z",
+ "procedure": {
+  "source": "experiments/gate3r_stage4_kv_calibration_qwen3_32b.py procedure: random.Random(42); 20 pairs sampled from load_pairs_for_domain('healthcare_lenmatched') then 20 from 'legal_lenmatched' (same rng, in that order); text = tau_text + DOMAIN_CONFIG[domain]['suffix']; tokenizer(text, truncation=True, max_length=4096) with the tokenizer's default special tokens; one forward pass; per-position concat over all layers of [K | V] (heads x head_dim, layer order).",
+  "C_kv_rule": "median over all tau-text token positions of the L2 norm of the full per-position K/V object",
+  "ratio_rule": "median over pairs of ||mean_outside_span(tau) - mean_outside_span(tau')|| / (2 C_kv); recorded only, never enters sigma",
+  "sigma_rule": "sigma(eps) = protections.solve_noise_multiplier(eps) * 2 * C_kv  (compute_noise_std diameter mode); delta = 1e-5",
+  "erratum": "R2_C3_CALIBRATION_AUDIT.md describes the historical source as '40 Paper 1 healthcare pairs'; the frozen code uses 20 healthcare_lenmatched + 20 legal_lenmatched pairs. R4 reproduces the code (the exact 40 pairs)."
+ },
+ "pair_set_sha256": "334839a8e120c1ca54b4c87b608a0380cd190a76eaf5b09b00f0aea5818693d5",
+ "n_pairs": 40,
+ "n_span_missing": 0,
+ "qwen_tokenizer_positions_check": 4463,
+ "object_dim": 163840,
+ "cache_devices": [
+  "cuda:0",
+  "cuda:2"
+ ],
+ "n_token_positions_for_C": 4462,
+ "n_pairs_for_ratio": 40,
+ "C_kv_per_token_median_norm": 575.469970703125,
+ "bound_2C_kv": 1150.93994140625,
+ "median_outside_span_diff": 7.859883069992065,
+ "ratio_kv_outside_span_to_2C": 0.006829099232049106,
+ "delta": 1e-05,
+ "sigma_by_eps": {
+  "0.5": {
+   "epsilon_like": 0.5,
+   "noise_multiplier": 10.04318050956726,
+   "sigma": 11559.097587213735,
+   "sigma_over_per_coord_rms_of_C": 8130.387292785416
+  },
+  "1": {
+   "epsilon_like": 1.0,
+   "noise_multiplier": 5.044978415489197,
+   "sigma": 5806.467161918933,
+   "sigma_over_per_coord_rms_of_C": 4084.1273700692886
+  },
+  "2": {
+   "epsilon_like": 2.0,
+   "noise_multiplier": 2.547784715175629,
+   "sigma": 2932.347190799978,
+   "sigma_over_per_coord_rms_of_C": 2062.5414880558974
+  },
+  "4": {
+   "epsilon_like": 4.0,
+   "noise_multiplier": 1.3032409768104554,
+   "sigma": 1499.9520934884495,
+   "sigma_over_per_coord_rms_of_C": 1055.0297156566323
+  },
+  "8": {
+   "epsilon_like": 8.0,
+   "noise_multiplier": 0.6931284430027007,
+   "sigma": 797.7492095765336,
+   "sigma_over_per_coord_rms_of_C": 561.1173352792915
+  },
+  "16": {
+   "epsilon_like": 16.0,
+   "noise_multiplier": 0.3826481588482856,
+   "sigma": 440.4050495240553,
+   "sigma_over_per_coord_rms_of_C": 309.7701694542067
+  },
+  "32": {
+   "epsilon_like": 32.0,
+   "noise_multiplier": 0.22094091928005216,
+   "sigma": 254.28972869042624,
+   "sigma_over_per_coord_rms_of_C": 178.86119251363178
+  },
+  "128": {
+   "epsilon_like": 128.0,
+   "noise_multiplier": 0.08452092497050762,
+   "sigma": 97.2785084331581,
+   "sigma_over_per_coord_rms_of_C": 68.42333000985703
+  },
+  "512": {
+   "epsilon_like": 512.0,
+   "noise_multiplier": 0.03662491549924015,
+   "sigma": 42.15307809870431,
+   "sigma_over_per_coord_rms_of_C": 29.64944693473325
+  },
+  "2048": {
+   "epsilon_like": 2048.0,
+   "noise_multiplier": 0.01766879477165639,
+   "sigma": 20.335721619209263,
+   "sigma_over_per_coord_rms_of_C": 14.30365055705827
+  },
+  "8192": {
+   "epsilon_like": 8192.0,
+   "noise_multiplier": 0.008759306271094829,
+   "sigma": 10.08143544641328,
+   "sigma_over_per_coord_rms_of_C": 7.091035786151928
+  }
+ },
+ "qwen_reference": {
+  "C_kv": 767.2639770507812,
+  "object_dim": 131072,
+  "note": "different object; not expected to match; reported side by side only"
+ }
+}

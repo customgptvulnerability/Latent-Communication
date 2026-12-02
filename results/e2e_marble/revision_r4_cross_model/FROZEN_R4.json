@@ -1,0 +1,196 @@
+{
+ "r4": "revision_r4_cross_model",
+ "frozen_utc": "2026-10-10T12:57:44Z",
+ "status": "frozen before any MARBLE evaluation-family R4 run",
+ "upstream": {
+  "historical_r1_r2_r3": "verified",
+  "n_checked": 15
+ },
+ "tests": {
+  "historical": "33 passed in 23.65s",
+  "r1": "25 passed in 6.25s",
+  "r2": "18 passed in 8.05s",
+  "r4": "14 passed in 4.59s"
+ },
+ "hashes": {
+  "r4/config_r4.py": "a1d036ee22535549eb74a256400c9dfa7c828f6acb41fd71b8e6f48a40e81bf1",
+  "r4/llama_adapter.py": "aaf8de86a6c177e332fa2bc41afc48c3d48c691c8422b68f6303f125adaa8c94",
+  "r4/calibrate_ckv_llama.py": "e213488d75b25fed182f7679e2f8c0c7976c01a7af60ac4c0cbe9edf23f2d476",
+  "r4/run_r4.py": "c3763da251dfdd4ea094708cf25cfb0159624a71f2e7ed3e41aad153ed15d7af",
+  "r4/aggregate_r4.py": "e11998e28a85c5a1a78f643b911ea908f486c1074d8deab9ad296cdeae53ee8c",
+  "r4/freeze_r4.py": "16ee30a83f98f80e34e491cda0ee8b89d3376cefe085b79b69ce2b153b352f7e",
+  "r4/precheck_r4.py": "0ded91096bc5535507a1eec7d78d27f6371d20fd9d7b35ad27a7ea3dbdd0a942",
+  "r4/tests/conftest.py": "272e3ef3e917f64ec80349151583dbbf1a8c2aec316887d6382a3245b1b32fa9",
+  "r4/tests/test_r4.py": "094f1196026e136edea63e3f7ac2d5533fcef0f6042d59ba76e15cbe3da66e30",
+  "hist/config.py": "13830955670c271443cc8300707349cfbd289312622891e3af04e02ca9e6a6ab",
+  "hist/protections.py": "1739158ff93098011d298fdf6925eb0e8e937ce85986ce03a7e906d1689d4848",
+  "hist/render.py": "82e703d88a4334eaa3cb7975b7e4ebe575c51a6c114760718371def9bb6726d5",
+  "hist/workflow.py": "2a2b60dd528837fa596dc4a71b82c537641e4e1eb66964630b14b540690571be",
+  "hist/utility.py": "fb4a82b13babf6f1c1a50ebb3ed4872c63b88a551b1ffdce34b4a6d62d2a6973",
+  "hist/privacy.py": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
+  "hist/marble_tasks.py": "80694088cab75949969d9173cf850781a89042b0a8f4fffe6bbaba5843d72ee2",
+  "hist/freeze.py": "05c8cbf594f30ddd2b944dd061def61928b8fc1d8092abf1ba27052d7d658358",
+  "hist/evidence/verify_evidence.py": "ec1f94542d942de83e69b993ed8ef0d7769ef75782ad3bf1e11e934783bdb7d2",
+  "hist/evidence/query_batteries.json": "ad080fb5963a9ca2e4a0e7d1f004f5ccff2a5e74f9c84e00dd2f42ff2cfd7388",
+  "r1r2/revision_r1/attack_continuation.py": "5960e003263048ba0f069f9a99556a0309b9b5816f11ee754dbf9b5983b6f08b",
+  "r1r2/revision_r1/statistics_r1.py": "1fd29e0a375801561109962d656b773230d6e8284c4f1e5080c61c2ea74b729b",
+  "r1r2/revision_r1/config_r1.py": "83dc400ac51457fb903c8b0093a441eee8feb7077b9e3082949942e5e557c84a",
+  "r1r2/revision_r2/statistics_r2.py": "21df5e23d36cd1c3159e035ca264517080eefe794fb58450f5d8367c65ab160f",
+  "r1r2/revision_r2/protections_r2.py": "9d9803ef9b6099f9279ecadda188c721116059bc698d17c0d45bfc3489eb833e",
+  "experiments/prisml_attack_a2_tail.py": "fbd068113244a02964e787d1471d8e44844bec78ae4018e1fd6e90ed30b4e5a3",
+  "experiments/gate3r_stage4_kv_calibration_qwen3_32b.py": "2d2da01ea212acb4c9f21a8296ad9e26861421f8e25a74bfe74c44e88d569362",
+  "experiments/gate3r_design_c_generate.py": "617d3d42f8ba7c5e48969232c9bffc8037f8a46c6de54e868d29acd49bafca48",
+  "experiments/gate0_signal_check.py": "d4ce5af8977ab78e87ac48456becf71ada2f49c60cbbbb5c075b60fac49801ab",
+  "experiments/prisml_testbed_multiproducer.py": "d4aa457bb5a5095829f1c02b8ef7063fe4e4fae10924ca98ab521e54ecaabefd",
+  "kv_calibration_qwen": "de4e4a0d170f205681ca9a29a5b428b32717b3e484d6fe5dd8f76ba494821f3e",
+  "llama_snapshot/tokenizer.json": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+  "llama_snapshot/tokenizer_config.json": "5c756ad6048c884974a331963ae3c3e1624b548a11174dadda02a69041c87352",
+  "llama_snapshot/config.json": "95ef9768e4741543dbfaf0c274f101855883ff338b235c99eca2b6a4f4abee12",
+  "llama_snapshot/generation_config.json": "2fff3b8b523fc0b5aeb23d62d093f31c4576a7282b74179d864da0653eef4ffa",
+  "llama_snapshot/model.safetensors.index.json": "2abe0910e23770a30ccf9b1b91804c64831c47f9c98defaa5293aa999433fc2b",
+  "r4_results/REVISION_R4_CROSS_MODEL_SPEC.md": "66c57a2d021514d6aab0bde8cb40736da7cb92df6867f0f32683bff7e7229dd3",
+  "r4_results/PRE_R4_DECLARATION.json": "cf05f4d32cb355acb8c3885a1ad2e1fe5ceafdf815190f7812e8967eee5662c9",
+  "r4_results/R4_ARCHITECTURE_AUDIT.md": "f83cc876145af43962e38622b2ff2ec9558f68f4124fccfe1ea87bfbcb0c8864",
+  "r4_results/llama/calibration/R4_LLAMA_CKV_CALIBRATION.json": "25b1932c3458b618d8f2e6cb4550b64aa74db47493fa511a7f1c45cac0a54395",
+  "r4_results/llama/audits/R4_LLAMA_PRECHECK.json": "21910d5c5f8047b8d26541b1cbcfadb55dfe9213e03db2e51bb78c5901fed9cf"
+ },
+ "design": {
+  "model": [
+   "meta-llama/Llama-3.3-70B-Instruct",
+   "6f6073b423013f6a7d4d9f39144961bfbfbc386b"
+  ],
+  "attack_layers": [
+   9,
+   21,
+   32,
+   44,
+   56,
+   67,
+   79
+  ],
+  "object_dim": 163840,
+  "protected_values": [
+   "Chronic Back Pain",
+   "Migraine",
+   "Moderate persistent asthma"
+  ],
+  "template_date": "26 Jul 2024",
+  "eot_id": 128009,
+  "eos_ids": [
+   128001,
+   128008,
+   128009
+  ],
+  "devices": [
+   "cuda:0",
+   "cuda:2"
+  ],
+  "max_memory": {
+   "0": "70GiB",
+   "2": "70GiB"
+  },
+  "proc_device": "cuda:2",
+  "calibration": {
+   "source": "experiments/gate3r_stage4_kv_calibration_qwen3_32b.py procedure: random.Random(42); 20 pairs sampled from load_pairs_for_domain('healthcare_lenmatched') then 20 from 'legal_lenmatched' (same rng, in that order); text = tau_text + DOMAIN_CONFIG[domain]['suffix']; tokenizer(text, truncation=True, max_length=4096) with the tokenizer's default special tokens; one forward pass; per-position concat over all layers of [K | V] (heads x head_dim, layer order).",
+   "C_kv_rule": "median over all tau-text token positions of the L2 norm of the full per-position K/V object",
+   "ratio_rule": "median over pairs of ||mean_outside_span(tau) - mean_outside_span(tau')|| / (2 C_kv); recorded only, never enters sigma",
+   "sigma_rule": "sigma(eps) = protections.solve_noise_multiplier(eps) * 2 * C_kv  (compute_noise_std diameter mode); delta = 1e-5",
+   "erratum": "R2_C3_CALIBRATION_AUDIT.md describes the historical source as '40 Paper 1 healthcare pairs'; the frozen code uses 20 healthcare_lenmatched + 20 legal_lenmatched pairs. R4 reproduces the code (the exact 40 pairs)."
+  },
+  "calib_pairset_sha256": "334839a8e120c1ca54b4c87b608a0380cd190a76eaf5b09b00f0aea5818693d5",
+  "eps_grid": [
+   0.5,
+   1.0,
+   2.0,
+   4.0,
+   8.0,
+   16.0,
+   32.0,
+   128.0,
+   512.0,
+   2048.0,
+   8192.0
+  ],
+  "delta": 1e-05,
+  "seed_rule": "release_seed('r4', 'llama33_70b', 'confirm', task_id, rendering, role k+1, eps); Gaussian draw by torch.Generator(device=PROC_DEVICE).manual_seed(seed) on the gathered [seq, 163840] float32 object",
+  "conditions": [
+   "C0",
+   "CLIPONLY",
+   "C3_eps0.5",
+   "C3_eps1",
+   "C3_eps2",
+   "C3_eps4",
+   "C3_eps8",
+   "C3_eps16",
+   "C3_eps32",
+   "C3_eps128",
+   "C3_eps512",
+   "C3_eps2048",
+   "C3_eps8192"
+  ],
+  "gate": {
+   "operational_R_valid_min": 0.95,
+   "viability": "single-cause Hit@2 >= 0.50 AND task-bootstrap 95% lower bound > 0.40 (utility.utility_summary, 10000, seed 42)",
+   "cliponly_operational": "ClipOnly R_valid >= 0.95",
+   "A1": "C0 viable AND C0 R_valid >= 0.95 AND ClipOnly R_valid >= 0.95 -> run all 11 C3 settings",
+   "A2": "C0 R_valid >= 0.95 AND ClipOnly R_valid >= 0.95 but C0 not viable -> PRESPECIFIED: run all 11 C3 settings as a DESCRIPTIVE paired analysis; baseline not confirmatory; operating-point test classified BASELINE_NOT_SUFFICIENT_FOR_OPERATING_POINT_TEST; claims correspondingly weaker",
+   "A3": "C0 R_valid < 0.95 -> STOP before C3; baseline-ineligible (CASE D)",
+   "A4": "C0 R_valid >= 0.95 AND ClipOnly R_valid < 0.95 -> STOP before C3; cache/clipping port confounded"
+  },
+  "candidate_rule": {
+   "R_valid_min": 0.95,
+   "hit2_lcb_gt": 0.4,
+   "alpha": 0.05,
+   "lr": "frozen max-statistic p over the 7 frozen Llama layers (1000 within-task permutations), Holm across the 11 C3 settings",
+   "r1": "frozen R1 within-task permutation p (10000), Holm across the 11 C3 settings"
+  },
+  "outcomes": {
+   "A": "operational C0/ClipOnly baseline (gate A1) and no C3 setting is a candidate operating point (no usable authorised decision path)",
+   "B": "at least one C3 setting is a candidate operating point",
+   "C": "mixed: some C3 setting keeps R_valid >= 0.95 and Hit@2 LCB > 0.40 but an attack is significant, or attacks become non-significant only where utility fails while utility survives elsewhere -- reported as a model-dependent frontier",
+   "D": "baseline not sufficiently operational (gate A3/A4), or gate A2 (no confirmatory baseline): R4 cannot answer the operating-point question; C3 effects descriptive only",
+   "E": "architecture incompatibility (Gemma-3-27B, permanent)"
+  },
+  "n_perm_lr": 1000,
+  "gemma": "CASE E, no runs"
+ },
+ "design_sha256": "c055fbce0047089b43233c549ffb81a93258cf0d968e1be6fc46ae576bcc2dcd",
+ "C_kv_llama": 575.469970703125,
+ "sigma_by_eps": {
+  "0.5": 11559.097587213735,
+  "1": 5806.467161918933,
+  "2": 2932.347190799978,
+  "4": 1499.9520934884495,
+  "8": 797.7492095765336,
+  "16": 440.4050495240553,
+  "32": 254.28972869042624,
+  "128": 97.2785084331581,
+  "512": 42.15307809870431,
+  "2048": 20.335721619209263,
+  "8192": 10.08143544641328
+ },
+ "precheck_summary": {
+  "created_utc": "2026-10-10T12:50:18Z",
+  "checks": {
+   "all_layers_full_support": true,
+   "kv_semantic_shape_ok": true,
+   "flatten_unflatten_bitwise": true,
+   "flat_md_equals_historical_flat": true,
+   "c3_multi_gpu_equals_single_device_historical_apply_c3": true,
+   "cliponly_equals_historical_apply_c3_sigma0": true,
+   "cliponly_differs_from_c0": true,
+   "seed_replay_identical": true,
+   "c3_all_80_layers_perturbed": true,
+   "c3_original_untouched": true,
+   "isolation_passes_with_protected": true,
+   "isolation_fails_with_original": true,
+   "c0_decision_parseable_dev": true,
+   "c0_replay_fingerprint_identical": true,
+   "serialization_deterministic": true,
+   "template_contains_frozen_date": true,
+   "eot_splice_prefix_exact": true
+  },
+  "n_layers_ok": true,
+  "all_passed": true
+ }
+}

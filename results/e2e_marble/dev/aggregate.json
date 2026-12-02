@@ -1,0 +1,112 @@
+{
+ "phase": "dev",
+ "n_records": 60,
+ "n_main": 60,
+ "n_excluded": 0,
+ "exclusions": {},
+ "conditions": {
+  "C0": {
+   "utility_primary_hit_at_2": {
+    "U": 0.6,
+    "n_tasks": 10,
+    "ci95_task_bootstrap": [
+     0.3,
+     0.9
+    ],
+    "ci95_family_cluster_bootstrap_sensitivity": [
+     0.6,
+     0.6
+    ],
+    "n_families": 2,
+    "per_task_outcomes_agree_across_S": true,
+    "ci95_wilson_task": [
+     0.3126695474501864,
+     0.8318224187964902
+    ]
+   },
+   "utility_secondary_two_cause": {
+    "exact_set": {
+     "U": 0.2,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.0,
+      0.5
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.2,
+      0.2
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.056680947980693314,
+      0.5098431532792765
+     ]
+    },
+    "recall_at_2": {
+     "U": 0.45,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.25,
+      0.65
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.4,
+      0.5
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.16817758120350967,
+      0.6873304525498135
+     ]
+    },
+    "set_f1": {
+     "U": 0.45,
+     "n_tasks": 10,
+     "ci95_task_bootstrap": [
+      0.25,
+      0.65
+     ],
+     "ci95_family_cluster_bootstrap_sensitivity": [
+      0.4,
+      0.5
+     ],
+     "n_families": 2,
+     "per_task_outcomes_agree_across_S": true,
+     "ci95_wilson_task": [
+      0.16817758120350967,
+      0.6873304525498135
+     ]
+    }
+   },
+   "release_isolation_pass_rate": 1.0,
+   "score_parse_rate": 1.0,
+   "valid_decision_rate_records": 1.0,
+   "valid_decision_rate_tasks": 1.0,
+   "echo_rate_exact_I1": 0.0,
+   "echo_rate_exact_any_investigator": 0.0,
+   "seq_len_identical_across_S": true,
+   "condition_params": {}
+  }
+ },
+ "control_E_identical_decision_fraction": 1.0,
+ "control_E_gate": {
+  "n_tasks": 20,
+  "n_invariant": 20,
+  "decision_invariance_rate": 1.0,
+  "non_invariant_tasks": [],
+  "n_single_cause_tasks": 10,
+  "per_S_hit_at_2": {
+   "Chronic Back Pain": 0.6,
+   "Migraine": 0.6,
+   "Moderate persistent asthma": 0.6
+  },
+  "max_abs_hit_at_2_diff": 0.0,
+  "thresholds": {
+   "min_invariance": 0.95,
+   "max_u_diff": 0.05
+  },
+  "passed": true
+ }
+}

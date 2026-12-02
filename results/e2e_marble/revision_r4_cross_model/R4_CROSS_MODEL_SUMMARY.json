@@ -1,0 +1,49 @@
+{
+ "r4": "revision_r4_cross_model",
+ "model": "meta-llama/Llama-3.3-70B-Instruct",
+ "model_revision": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+ "frozen_r4_sha256": "ab88ce9a85871f69fce0e345f7e0c7221f847cd7f54efe052aa2a3814b31450d",
+ "created_utc": "2026-10-11T04:10:12Z",
+ "status": "post-review cross-model validation on the SAME MARBLE tasks; one additional architecture (Llama-3.3-70B); Gemma-3-27B CASE E; not an independent task replication; original C0 gate remains OUTCOME_D_STOP; not DP",
+ "gemma_3_27b": {
+  "case": "E",
+  "reason": "architecture incompatible (sliding-window cache in 52/62 layers; frozen S values not equal-length)"
+ },
+ "llama_3_3_70b": {
+  "gate": "A2",
+  "outcome_case": "D",
+  "C0": {
+   "U": 0.5,
+   "n_tasks": 40,
+   "ci95_task_bootstrap": [
+    0.35,
+    0.65
+   ],
+   "ci95_family_cluster_bootstrap_sensitivity": [
+    0.425,
+    0.575
+   ],
+   "n_families": 8,
+   "per_task_outcomes_agree_across_S": true,
+   "ci95_wilson_task": [
+    0.35199278797099753,
+    0.6480072120290025
+   ]
+  },
+  "C0_R_valid": 1.0,
+  "CLIPONLY_hit2": 0.5,
+  "CLIPONLY_R_valid": 1.0,
+  "C3_max_R_valid": 0.0,
+  "C3_max_hit2": 0.0,
+  "n_candidate_points": 0
+ },
+ "qwen3_32b_historical": {
+  "C0_hit2": 0.55,
+  "C0_ci": [
+   0.4,
+   0.7
+  ],
+  "CLIPONLY_hit2": 0.575,
+  "C3_max_R_valid": 0.0
+ }
+}

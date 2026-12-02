@@ -1,0 +1,17 @@
+{
+ "r4": "revision_r4_cross_model",
+ "model": "meta-llama/Llama-3.3-70B-Instruct",
+ "model_revision": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+ "frozen_r4_sha256": "ab88ce9a85871f69fce0e345f7e0c7221f847cd7f54efe052aa2a3814b31450d",
+ "created_utc": "2026-10-11T04:10:12Z",
+ "status": "post-review cross-model validation on the SAME MARBLE tasks; one additional architecture (Llama-3.3-70B); Gemma-3-27B CASE E; not an independent task replication; original C0 gate remains OUTCOME_D_STOP; not DP",
+ "n_workflows": 3120,
+ "n_investigator_releases": 15600,
+ "release_isolation_all": true,
+ "expected_difference_all": true,
+ "c0_fingerprints_constant_across_conditions": true,
+ "r1_max_rescore_diff": 0.0,
+ "C_KV_llama": [
+  575.469970703125
+ ]
+}
