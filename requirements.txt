@@ -1,0 +1,10 @@
+# Offline verification (CPU only). Requires Python >= 3.11: scikit-learn 1.9.0 and scipy 1.17.1 declare
+# Requires-Python >=3.11 in their package metadata. Original environment: Python 3.11.15. Other versions untested.
+numpy==2.2.6
+scikit-learn==1.9.0
+scipy==1.17.1
+threadpoolctl==3.6.0
+joblib==1.5.3
+pytest==9.1.1
+# figures only (scripts/make_figures.py); the earlier figure run used matplotlib 3.11.1
+matplotlib>=3.8

@@ -1,0 +1,12 @@
+# Re-execution of model-dependent experiments (original environment: Python 3.11.15, CUDA 12.8, NVIDIA H100).
+# pandas 3.0.5, scikit-learn 1.9.0 and scipy 1.17.1 require Python >= 3.11.
+-r requirements.txt
+torch==2.9.0
+transformers==4.57.6
+tokenizers==0.22.2
+accelerate==1.15.0
+safetensors==0.8.0
+huggingface_hub==0.36.2
+openai==2.53.0       # client for the OpenAI-compatible judge server (served separately, e.g. with vLLM)
+pandas==3.0.5
+# MARBLE evidence regeneration additionally needs MARBLE's own requirements, psycopg2 and Docker (MARBLE @ 8d60fa17).
