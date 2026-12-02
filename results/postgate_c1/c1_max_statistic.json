@@ -1,0 +1,19 @@
+{
+  "headline_max_lr_macro_f1": 0.9833590504837427,
+  "argmax_layer_index": 0,
+  "per_layer_lr_macro_f1": [
+    0.9833590504837427,
+    0.9039936821077715,
+    0.9322791061283017,
+    0.9287890747672277,
+    0.8579980062293098,
+    0.8786467492983907,
+    0.9665831244778613
+  ],
+  "max_stat_p": 0.000999000999000999,
+  "null_max_mean": 0.35035350421447425,
+  "null_max_q95": 0.3699831525636607,
+  "n_perm": 1000,
+  "permutation": "S labels shuffled within each task; full leave-one-family-out refit at all layers",
+  "argmax_layer": 7
+}

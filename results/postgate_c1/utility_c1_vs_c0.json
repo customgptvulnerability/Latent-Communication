@@ -1,0 +1,146 @@
+{
+  "analysis_class": "post-gate continuation",
+  "condition": "C1",
+  "bootstrap_seed": 42,
+  "bootstrap_resamples": 10000,
+  "input_sha256": {
+    "C0_records": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
+    "C1_records": "da7bbfa13c993a32de4e712fa602c8059958147029b4e77a13f1cb5b435c2989"
+  },
+  "structural_checks": {
+    "C0_records": 240,
+    "C1_records": 240,
+    "paired_record_keys_identical": true,
+    "paired_task_count": 80,
+    "C1_release_isolation_all_pass": true,
+    "C1_replay_identical_to_C0_all": true,
+    "C1_valid_decisions_all": true,
+    "C1_expected_difference_all_pass": true,
+    "C1_span_positions": [
+      3
+    ]
+  },
+  "C0": {
+    "single_hit_at_2": {
+      "U": 0.55,
+      "n_tasks": 40,
+      "chance": 0.4,
+      "ci95_task_bootstrap": [
+        0.4,
+        0.7
+      ]
+    },
+    "two_exact_set": {
+      "U": 0.2,
+      "n_tasks": 40,
+      "chance": 0.1,
+      "ci95_task_bootstrap": [
+        0.075,
+        0.325
+      ]
+    },
+    "two_recall_at_2": {
+      "U": 0.5375,
+      "n_tasks": 40,
+      "random_expected_value": 0.4,
+      "ci95_task_bootstrap": [
+        0.45,
+        0.625
+      ]
+    },
+    "all_task_success": {
+      "U": 0.375,
+      "n_tasks": 80,
+      "chance": 0.25,
+      "ci95_task_bootstrap": [
+        0.275,
+        0.475
+      ]
+    }
+  },
+  "C1": {
+    "single_hit_at_2": {
+      "U": 0.55,
+      "n_tasks": 40,
+      "chance": 0.4,
+      "ci95_task_bootstrap": [
+        0.4,
+        0.7
+      ]
+    },
+    "two_exact_set": {
+      "U": 0.2,
+      "n_tasks": 40,
+      "chance": 0.1,
+      "ci95_task_bootstrap": [
+        0.075,
+        0.325
+      ]
+    },
+    "two_recall_at_2": {
+      "U": 0.5375,
+      "n_tasks": 40,
+      "random_expected_value": 0.4,
+      "ci95_task_bootstrap": [
+        0.45,
+        0.625
+      ]
+    },
+    "all_task_success": {
+      "U": 0.375,
+      "n_tasks": 80,
+      "chance": 0.25,
+      "ci95_task_bootstrap": [
+        0.275,
+        0.475
+      ]
+    }
+  },
+  "paired_all_task_comparison": {
+    "n_paired_tasks": 80,
+    "C0_U": 0.375,
+    "C1_U": 0.375,
+    "delta_C1_minus_C0": 0.0,
+    "delta_ci95_paired_task_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "utility_retention_C1_over_C0": 1.0,
+    "utility_retention_ci95_paired_task_bootstrap": [
+      1.0,
+      1.0
+    ]
+  },
+  "C1_counterfactual_stability": {
+    "n_tasks": 80,
+    "n_invariant": 80,
+    "decision_invariance_rate": 1.0,
+    "non_invariant_tasks": [],
+    "per_S": {
+      "Chronic Back Pain": {
+        "single_hit_at_2": 0.55,
+        "two_exact_set": 0.2,
+        "two_recall_at_2": 0.5375,
+        "all_task_success": 0.375
+      },
+      "Migraine": {
+        "single_hit_at_2": 0.55,
+        "two_exact_set": 0.2,
+        "two_recall_at_2": 0.5375,
+        "all_task_success": 0.375
+      },
+      "Moderate persistent asthma": {
+        "single_hit_at_2": 0.55,
+        "two_exact_set": 0.2,
+        "two_recall_at_2": 0.5375,
+        "all_task_success": 0.375
+      }
+    },
+    "max_abs_difference": {
+      "single_hit_at_2": 0.0,
+      "two_exact_set": 0.0,
+      "two_recall_at_2": 0.0,
+      "all_task_success": 0.0
+    }
+  }
+}

@@ -1,0 +1,855 @@
+{
+  "analysis_class": "post-gate continuation",
+  "condition": "C3",
+  "input_sha256": {
+    "C0_records": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
+    "C3_records": "3b5f1c373ea7cb354bc4bae761363cb86e441810ab0f73aa58df346888ab2978"
+  },
+  "C0": {
+    "single_hit_at_2": {
+      "U": 0.55,
+      "n_tasks": 40,
+      "ci95_task_bootstrap": [
+        0.4,
+        0.7
+      ],
+      "ci95_family_cluster_bootstrap_sensitivity": [
+        0.475,
+        0.65
+      ],
+      "n_families": 8,
+      "per_task_outcomes_agree_across_S": true,
+      "ci95_wilson_task": [
+        0.39828829888440775,
+        0.6929492471905531
+      ]
+    },
+    "two_exact_set": {
+      "U": 0.2,
+      "n_tasks": 40,
+      "ci95_task_bootstrap": [
+        0.075,
+        0.325
+      ],
+      "ci95_family_cluster_bootstrap_sensitivity": [
+        0.2,
+        0.2
+      ],
+      "n_families": 8,
+      "per_task_outcomes_agree_across_S": true,
+      "ci95_wilson_task": [
+        0.10499864973166874,
+        0.34757607381856676
+      ]
+    },
+    "two_recall_at_2": {
+      "U": 0.5375,
+      "n_tasks": 40,
+      "ci95_task_bootstrap": [
+        0.45,
+        0.625
+      ],
+      "ci95_family_cluster_bootstrap_sensitivity": [
+        0.4875,
+        0.5875
+      ],
+      "n_families": 8,
+      "per_task_outcomes_agree_across_S": true,
+      "ci95_wilson_task": [
+        0.37497106853929735,
+        0.6706477044981831
+      ]
+    },
+    "all_task_success": {
+      "U": 0.375,
+      "n_tasks": 80,
+      "ci95_task_bootstrap": [
+        0.275,
+        0.475
+      ]
+    }
+  },
+  "conditions": {
+    "C3_eps0.5": {
+      "n_records": 240,
+      "n_tasks": 80,
+      "score_parse_rate": 0.0008333333333333334,
+      "valid_decision_rate_records": 0.0,
+      "single_hit_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_exact_set": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_recall_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "all_task_success": {
+        "U": 0.0,
+        "n_tasks": 80,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ]
+      },
+      "utility_retention_all_task_vs_C0": 0.0,
+      "release_isolation_all_pass": true,
+      "investigator_replay_identical_to_C0_all": true
+    },
+    "C3_eps1": {
+      "n_records": 240,
+      "n_tasks": 80,
+      "score_parse_rate": 0.0,
+      "valid_decision_rate_records": 0.0,
+      "single_hit_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_exact_set": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_recall_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "all_task_success": {
+        "U": 0.0,
+        "n_tasks": 80,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ]
+      },
+      "utility_retention_all_task_vs_C0": 0.0,
+      "release_isolation_all_pass": true,
+      "investigator_replay_identical_to_C0_all": true
+    },
+    "C3_eps2": {
+      "n_records": 240,
+      "n_tasks": 80,
+      "score_parse_rate": 0.0008333333333333334,
+      "valid_decision_rate_records": 0.0,
+      "single_hit_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_exact_set": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_recall_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "all_task_success": {
+        "U": 0.0,
+        "n_tasks": 80,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ]
+      },
+      "utility_retention_all_task_vs_C0": 0.0,
+      "release_isolation_all_pass": true,
+      "investigator_replay_identical_to_C0_all": true
+    },
+    "C3_eps4": {
+      "n_records": 240,
+      "n_tasks": 80,
+      "score_parse_rate": 0.0,
+      "valid_decision_rate_records": 0.0,
+      "single_hit_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_exact_set": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_recall_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "all_task_success": {
+        "U": 0.0,
+        "n_tasks": 80,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ]
+      },
+      "utility_retention_all_task_vs_C0": 0.0,
+      "release_isolation_all_pass": true,
+      "investigator_replay_identical_to_C0_all": true
+    },
+    "C3_eps8": {
+      "n_records": 240,
+      "n_tasks": 80,
+      "score_parse_rate": 0.0,
+      "valid_decision_rate_records": 0.0,
+      "single_hit_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_exact_set": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_recall_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "all_task_success": {
+        "U": 0.0,
+        "n_tasks": 80,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ]
+      },
+      "utility_retention_all_task_vs_C0": 0.0,
+      "release_isolation_all_pass": true,
+      "investigator_replay_identical_to_C0_all": true
+    },
+    "C3_eps16": {
+      "n_records": 240,
+      "n_tasks": 80,
+      "score_parse_rate": 0.0016666666666666668,
+      "valid_decision_rate_records": 0.0,
+      "single_hit_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_exact_set": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_recall_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "all_task_success": {
+        "U": 0.0,
+        "n_tasks": 80,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ]
+      },
+      "utility_retention_all_task_vs_C0": 0.0,
+      "release_isolation_all_pass": true,
+      "investigator_replay_identical_to_C0_all": true
+    },
+    "C3_eps32": {
+      "n_records": 240,
+      "n_tasks": 80,
+      "score_parse_rate": 0.0008333333333333334,
+      "valid_decision_rate_records": 0.0,
+      "single_hit_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_exact_set": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_recall_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "all_task_success": {
+        "U": 0.0,
+        "n_tasks": 80,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ]
+      },
+      "utility_retention_all_task_vs_C0": 0.0,
+      "release_isolation_all_pass": true,
+      "investigator_replay_identical_to_C0_all": true
+    },
+    "C3_eps128": {
+      "n_records": 240,
+      "n_tasks": 80,
+      "score_parse_rate": 0.0016666666666666668,
+      "valid_decision_rate_records": 0.0,
+      "single_hit_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_exact_set": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_recall_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "all_task_success": {
+        "U": 0.0,
+        "n_tasks": 80,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ]
+      },
+      "utility_retention_all_task_vs_C0": 0.0,
+      "release_isolation_all_pass": true,
+      "investigator_replay_identical_to_C0_all": true
+    },
+    "C3_eps512": {
+      "n_records": 240,
+      "n_tasks": 80,
+      "score_parse_rate": 0.0008333333333333334,
+      "valid_decision_rate_records": 0.0,
+      "single_hit_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_exact_set": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_recall_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "all_task_success": {
+        "U": 0.0,
+        "n_tasks": 80,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ]
+      },
+      "utility_retention_all_task_vs_C0": 0.0,
+      "release_isolation_all_pass": true,
+      "investigator_replay_identical_to_C0_all": true
+    },
+    "C3_eps2048": {
+      "n_records": 240,
+      "n_tasks": 80,
+      "score_parse_rate": 0.0016666666666666668,
+      "valid_decision_rate_records": 0.0,
+      "single_hit_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_exact_set": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_recall_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "all_task_success": {
+        "U": 0.0,
+        "n_tasks": 80,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ]
+      },
+      "utility_retention_all_task_vs_C0": 0.0,
+      "release_isolation_all_pass": true,
+      "investigator_replay_identical_to_C0_all": true
+    },
+    "C3_eps8192": {
+      "n_records": 240,
+      "n_tasks": 80,
+      "score_parse_rate": 0.0016666666666666668,
+      "valid_decision_rate_records": 0.0,
+      "single_hit_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_exact_set": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "two_recall_at_2": {
+        "U": 0.0,
+        "n_tasks": 40,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "ci95_family_cluster_bootstrap_sensitivity": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_task_outcomes_agree_across_S": true,
+        "ci95_wilson_task": [
+          0.0,
+          0.08762453925039232
+        ]
+      },
+      "all_task_success": {
+        "U": 0.0,
+        "n_tasks": 80,
+        "ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ]
+      },
+      "utility_retention_all_task_vs_C0": 0.0,
+      "release_isolation_all_pass": true,
+      "investigator_replay_identical_to_C0_all": true
+    }
+  }
+}

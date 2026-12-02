@@ -1,0 +1,31 @@
+{
+  "artifact_sha256": {
+    "$PRISM_DATA_ROOT/e2e_marble/confirm/records_c0.jsonl": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
+    "$PRISM_DATA_ROOT/e2e_marble/postgate_c1/records_c1.jsonl": "da7bbfa13c993a32de4e712fa602c8059958147029b4e77a13f1cb5b435c2989",
+    "$PRISM_ARTIFACT_ROOT/e2e_marble/privacy.py": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
+    "$PRISM_ARTIFACT_ROOT/e2e_marble/run_c1_postgate.py": "98e6c996711664f6572fe425f2c91305becf080b75649a53de59264ffb67eb1e",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/FROZEN.json": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/POSTGATE_CONTINUATION.md": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/C1_FEATURE_SHA256SUMS.txt": "91a744c37dcf17ffb3d12e50661e9126a6443d03e74c39941c6394d25d60901b",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/C1_RESULT_AUDIT.json": "fad04f96d8db876f16fd08a1f5cbbf195b8cf6fe9741daf992b16a1da1a2f466",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/analyze_c1_privacy.py": "a1b40491958858fc91d5926c18bcc3b5406ab44cb22aed1dfc372192a9d6e1b3",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/analyze_c1_utility.py": "735c61ebe443a0b7a1a57f24c3337e5cb0896b84e66659c39f2c9766b9ad5555",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/c1_max_statistic.json": "5ab1e677ed829930f27abdf59cf5b9f5d1efeac775aa72538b67070f9657455e",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/c1_max_statistic.log": "f0e1be8ca61f8e30cf8d0cb0b9229a14d17498faa0322d061b9c41ea0a2cd971",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/privacy_c0_c1_per_layer.json": "0173692256215d946ec451c8504178c15d829b4bdd1a16dcaa5e26ae8f5fd9ad",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/privacy_c0_c1_per_layer.log": "6d2d249af3dd6cef5ea435a5c9a5f25e17e6beee1d94f5fcf8c4e947e5019cfa",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c1/utility_c1_vs_c0.json": "16c7a2531a78b14f56ca1c2e2624a92c6b8ff01c730d0d9871c75fe956fa4457",
+    "$PRISM_ARTIFACT_ROOT/runtime_outputs/e2e_marble_logs/postgate_c1.log": "46f95965d66eb93a9e0097253271888c621849e2f634139c05bfb6eb55adc74f"
+  },
+  "condition": "C1",
+  "created_utc": "2026-10-01T03:29:00.901040+00:00",
+  "feature_manifest_sha256": "91a744c37dcf17ffb3d12e50661e9126a6443d03e74c39941c6394d25d60901b",
+  "freeze_type": "C1 post-gate result freeze",
+  "frozen_privacy_py_sha256": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
+  "n_c1_feature_files": 1200,
+  "parent_experiment_freeze_sha256": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
+  "parent_postgate_continuation_sha256": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f",
+  "policy": "Do not overwrite C1 raw records, features, analysis outputs, or this freeze. Any later analysis must be stored as a new versioned addendum.",
+  "result_audit_sha256": "fad04f96d8db876f16fd08a1f5cbbf195b8cf6fe9741daf992b16a1da1a2f466",
+  "status": "FROZEN"
+}

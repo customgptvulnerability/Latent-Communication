@@ -1,0 +1,50 @@
+{
+  "analysis_class": "post-gate continuation",
+  "condition": "C2",
+  "created_utc": "2026-10-01T08:18:50.252135+00:00",
+  "runner": "e2e_marble/run_c2_postgate.py",
+  "runner_sha256": "78d32cc18b14ec6613ed76320938ec2a320ebed6de08e6e37421165462327961",
+  "parent_frozen_runner_sha256": "4095386c8c52bcb54c91cccaf491b059d99fcd4590ebbe89e0d91ed6e2fe224f",
+  "parent_freeze_sha256": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
+  "postgate_continuation_sha256": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f",
+  "c0_records_sha256": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
+  "epsilon_like_grid": [
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "delta": 1e-05,
+  "protected_layers": "32-63",
+  "exposed_layers": "0-31",
+  "primary_probe_layers": [
+    7,
+    16,
+    26,
+    35,
+    44,
+    54,
+    63
+  ],
+  "primary_exposed_probe_layers": [
+    7,
+    16,
+    26
+  ],
+  "primary_protected_probe_layers": [
+    35,
+    44,
+    54,
+    63
+  ],
+  "primary_release": "I1",
+  "expected_records": 2640,
+  "expected_feature_files": 13200
+}

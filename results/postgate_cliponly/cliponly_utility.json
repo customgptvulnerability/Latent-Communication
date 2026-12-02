@@ -1,0 +1,154 @@
+{
+  "analysis_class": "post-gate continuation control",
+  "control": "CLIPONLY",
+  "mechanism": "same release-wide clipping as C3 with sigma=0; no Gaussian noise",
+  "input_sha256": {
+    "C0_records": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
+    "CLIPONLY_records": "5bf63d91ef4f196721fb35649b818c9a838a658f464413bba3caae4735393812"
+  },
+  "C0": {
+    "single_hit_at_2": {
+      "U": 0.55,
+      "n_tasks": 40,
+      "ci95_task_bootstrap": [
+        0.4,
+        0.7
+      ],
+      "ci95_family_cluster_bootstrap_sensitivity": [
+        0.475,
+        0.65
+      ],
+      "n_families": 8,
+      "per_task_outcomes_agree_across_S": true,
+      "ci95_wilson_task": [
+        0.39828829888440775,
+        0.6929492471905531
+      ]
+    },
+    "two_exact_set": {
+      "U": 0.2,
+      "n_tasks": 40,
+      "ci95_task_bootstrap": [
+        0.075,
+        0.325
+      ],
+      "ci95_family_cluster_bootstrap_sensitivity": [
+        0.2,
+        0.2
+      ],
+      "n_families": 8,
+      "per_task_outcomes_agree_across_S": true,
+      "ci95_wilson_task": [
+        0.10499864973166874,
+        0.34757607381856676
+      ]
+    },
+    "two_recall_at_2": {
+      "U": 0.5375,
+      "n_tasks": 40,
+      "ci95_task_bootstrap": [
+        0.45,
+        0.625
+      ],
+      "ci95_family_cluster_bootstrap_sensitivity": [
+        0.4875,
+        0.5875
+      ],
+      "n_families": 8,
+      "per_task_outcomes_agree_across_S": true,
+      "ci95_wilson_task": [
+        0.37497106853929735,
+        0.6706477044981831
+      ]
+    },
+    "two_set_f1": {
+      "U": 0.5375,
+      "n_tasks": 40,
+      "ci95_task_bootstrap": [
+        0.45,
+        0.625
+      ],
+      "ci95_family_cluster_bootstrap_sensitivity": [
+        0.4875,
+        0.5875
+      ],
+      "n_families": 8,
+      "per_task_outcomes_agree_across_S": true,
+      "ci95_wilson_task": [
+        0.37497106853929735,
+        0.6706477044981831
+      ]
+    }
+  },
+  "CLIPONLY": {
+    "n_records": 240,
+    "n_tasks": 80,
+    "score_parse_rate": 1.0,
+    "valid_decision_rate_records": 1.0,
+    "single_hit_at_2": {
+      "U": 0.575,
+      "n_tasks": 40,
+      "ci95_task_bootstrap": [
+        0.425,
+        0.725
+      ],
+      "ci95_family_cluster_bootstrap_sensitivity": [
+        0.525,
+        0.6
+      ],
+      "n_families": 8,
+      "per_task_outcomes_agree_across_S": true,
+      "ci95_wilson_task": [
+        0.42194800436059987,
+        0.7149083147518411
+      ]
+    },
+    "two_exact_set": {
+      "U": 0.175,
+      "n_tasks": 40,
+      "ci95_task_bootstrap": [
+        0.06666666666666667,
+        0.3
+      ],
+      "ci95_family_cluster_bootstrap_sensitivity": [
+        0.14166666666666666,
+        0.2
+      ],
+      "n_families": 8,
+      "per_task_outcomes_agree_across_S": false
+    },
+    "two_recall_at_2": {
+      "U": 0.525,
+      "n_tasks": 40,
+      "ci95_task_bootstrap": [
+        0.4416666666666666,
+        0.6083333333333333
+      ],
+      "ci95_family_cluster_bootstrap_sensitivity": [
+        0.47916666666666663,
+        0.5666666666666667
+      ],
+      "n_families": 8,
+      "per_task_outcomes_agree_across_S": false
+    },
+    "two_set_f1": {
+      "U": 0.525,
+      "n_tasks": 40,
+      "ci95_task_bootstrap": [
+        0.4416666666666666,
+        0.6083333333333333
+      ],
+      "ci95_family_cluster_bootstrap_sensitivity": [
+        0.47916666666666663,
+        0.5666666666666667
+      ],
+      "n_families": 8,
+      "per_task_outcomes_agree_across_S": false
+    },
+    "utility_retention_single_vs_C0": 1.0454545454545452,
+    "release_isolation_all_pass": true,
+    "investigator_replay_identical_to_C0_all": true,
+    "exact_lexical_echo_releases": 0,
+    "case_insensitive_lexical_echo_releases": 0
+  }
+}

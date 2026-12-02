@@ -1,0 +1,40 @@
+{
+  "analysis_class": "post-gate continuation",
+  "condition": "C3",
+  "created_utc": "2026-10-02T06:48:44.328598+00:00",
+  "runner": "e2e_marble/run_c3_postgate.py",
+  "runner_sha256": "0cae59b6668a8a0c755fc6a1ef3bf18ce0747f30e2d658ea3841fa29a35487c3",
+  "parent_freeze_sha256": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
+  "postgate_continuation_sha256": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f",
+  "c2_results_freeze_sha256": "8c18766af9659b3d73a592c6eaed708a8e533fb23f9b2cf4bc388c043b930012",
+  "c0_records_sha256": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
+  "epsilon_like_grid": [
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "delta": 1e-05,
+  "mechanism": "release-wide Gaussian perturbation / Gaussian privacy stress test",
+  "scope": "all transformer layers",
+  "primary_probe_layers": [
+    7,
+    16,
+    26,
+    35,
+    44,
+    54,
+    63
+  ],
+  "primary_release": "I1",
+  "expected_records": 2640,
+  "expected_feature_files": 13200,
+  "formal_dp_claim": false
+}

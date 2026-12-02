@@ -1,0 +1,434 @@
+{
+  "audit_type": "C3 + CLIPONLY post-gate result audit",
+  "conditions": [
+    "C3",
+    "CLIPONLY"
+  ],
+  "status": "PASS",
+  "created_utc": "2026-10-03T02:45:14.149203+00:00",
+  "analysis_class": "post-gate continuation",
+  "population": {
+    "c3_records": 2640,
+    "c3_feature_files": 13200,
+    "c3_conditions": {
+      "C3_eps0.5": 240,
+      "C3_eps1": 240,
+      "C3_eps128": 240,
+      "C3_eps16": 240,
+      "C3_eps2": 240,
+      "C3_eps2048": 240,
+      "C3_eps32": 240,
+      "C3_eps4": 240,
+      "C3_eps512": 240,
+      "C3_eps8": 240,
+      "C3_eps8192": 240
+    },
+    "cliponly_records": 240,
+    "cliponly_feature_files": 1200,
+    "tasks": 80,
+    "renderings_per_task": 3,
+    "investigators": 5,
+    "layers": [
+      7,
+      16,
+      26,
+      35,
+      44,
+      54,
+      63
+    ]
+  },
+  "c3_record_checks": {
+    "zero_exclusions": true,
+    "release_isolation_all_pass": true,
+    "investigator_replay_identical_to_c0_all": true,
+    "expected_difference_all_pass": true,
+    "lexical_echo": {
+      "release_exact": 0,
+      "release_case_insensitive": 0,
+      "records_with_exact": 0,
+      "records_with_case_insensitive": 0
+    }
+  },
+  "cliponly_record_checks": {
+    "zero_exclusions": true,
+    "release_isolation_all_pass": true,
+    "investigator_replay_identical_to_c0_all": true,
+    "sigma_zero_all_releases": true,
+    "clipping_radius": 767.2639770507812,
+    "lexical_echo": {
+      "release_exact": 0,
+      "release_case_insensitive": 0,
+      "records_with_exact": 0,
+      "records_with_case_insensitive": 0
+    }
+  },
+  "cliponly_feature_change_vs_c0": {
+    "7": {
+      "identical": 0,
+      "changed": 1200,
+      "max_abs_difference": 1.810983657836914
+    },
+    "16": {
+      "identical": 0,
+      "changed": 1200,
+      "max_abs_difference": 1.5063037872314453
+    },
+    "26": {
+      "identical": 0,
+      "changed": 1200,
+      "max_abs_difference": 0.4225802421569824
+    },
+    "35": {
+      "identical": 0,
+      "changed": 1200,
+      "max_abs_difference": 1.2519798278808594
+    },
+    "44": {
+      "identical": 0,
+      "changed": 1200,
+      "max_abs_difference": 0.5276141166687012
+    },
+    "54": {
+      "identical": 0,
+      "changed": 1200,
+      "max_abs_difference": 0.7934055328369141
+    },
+    "63": {
+      "identical": 0,
+      "changed": 1200,
+      "max_abs_difference": 1.8030662536621094
+    }
+  },
+  "matched_c2_c3_construction": {
+    "matched_gaussian_seed_releases": 13200,
+    "total_gaussian_seed_releases": 13200,
+    "upper_layers": [
+      35,
+      44,
+      54,
+      63
+    ],
+    "upper_feature_comparisons": 52800,
+    "upper_feature_comparisons_byte_identical": 52800,
+    "lower_layers": [
+      7,
+      16,
+      26
+    ],
+    "lower_layer_report": {
+      "0.5": {
+        "7": {
+          "identical": 0,
+          "max_abs_difference": 3654.036006409675
+        },
+        "16": {
+          "identical": 0,
+          "max_abs_difference": 3539.916500940919
+        },
+        "26": {
+          "identical": 0,
+          "max_abs_difference": 3934.8799732625484
+        }
+      },
+      "1": {
+        "7": {
+          "identical": 0,
+          "max_abs_difference": 1777.3487958461046
+        },
+        "16": {
+          "identical": 0,
+          "max_abs_difference": 1841.1320362314582
+        },
+        "26": {
+          "identical": 0,
+          "max_abs_difference": 1774.1880684569478
+        }
+      },
+      "2": {
+        "7": {
+          "identical": 0,
+          "max_abs_difference": 924.0538393259048
+        },
+        "16": {
+          "identical": 0,
+          "max_abs_difference": 955.4933543205261
+        },
+        "26": {
+          "identical": 0,
+          "max_abs_difference": 973.2539036870003
+        }
+      },
+      "4": {
+        "7": {
+          "identical": 0,
+          "max_abs_difference": 487.42155411466956
+        },
+        "16": {
+          "identical": 0,
+          "max_abs_difference": 540.5916101038456
+        },
+        "26": {
+          "identical": 0,
+          "max_abs_difference": 563.7447829321027
+        }
+      },
+      "8": {
+        "7": {
+          "identical": 0,
+          "max_abs_difference": 256.9992372728884
+        },
+        "16": {
+          "identical": 0,
+          "max_abs_difference": 286.34651094675064
+        },
+        "26": {
+          "identical": 0,
+          "max_abs_difference": 254.87595687806606
+        }
+      },
+      "16": {
+        "7": {
+          "identical": 0,
+          "max_abs_difference": 143.44600285589695
+        },
+        "16": {
+          "identical": 0,
+          "max_abs_difference": 156.40846619661897
+        },
+        "26": {
+          "identical": 0,
+          "max_abs_difference": 149.26462817192078
+        }
+      },
+      "32": {
+        "7": {
+          "identical": 0,
+          "max_abs_difference": 83.12409568903968
+        },
+        "16": {
+          "identical": 0,
+          "max_abs_difference": 87.6117775477469
+        },
+        "26": {
+          "identical": 0,
+          "max_abs_difference": 86.23135803686455
+        }
+      },
+      "128": {
+        "7": {
+          "identical": 0,
+          "max_abs_difference": 31.266696602106094
+        },
+        "16": {
+          "identical": 0,
+          "max_abs_difference": 32.248750656843185
+        },
+        "26": {
+          "identical": 0,
+          "max_abs_difference": 30.11182402074337
+        }
+      },
+      "512": {
+        "7": {
+          "identical": 0,
+          "max_abs_difference": 12.562109287828207
+        },
+        "16": {
+          "identical": 0,
+          "max_abs_difference": 13.791239857673645
+        },
+        "26": {
+          "identical": 0,
+          "max_abs_difference": 13.446946501731873
+        }
+      },
+      "2048": {
+        "7": {
+          "identical": 0,
+          "max_abs_difference": 6.619863927364349
+        },
+        "16": {
+          "identical": 0,
+          "max_abs_difference": 7.271472185850143
+        },
+        "26": {
+          "identical": 0,
+          "max_abs_difference": 7.108028903603554
+        }
+      },
+      "8192": {
+        "7": {
+          "identical": 0,
+          "max_abs_difference": 3.977654278278351
+        },
+        "16": {
+          "identical": 0,
+          "max_abs_difference": 3.4804248958826065
+        },
+        "26": {
+          "identical": 0,
+          "max_abs_difference": 3.2895643189549446
+        }
+      }
+    }
+  },
+  "utility": {
+    "c0_single_hit_at_2": 0.55,
+    "cliponly": {
+      "score_parse_rate": 1.0,
+      "valid_decision_rate": 1.0,
+      "single_hit_at_2": 0.575,
+      "single_hit_at_2_ci95_task_bootstrap": [
+        0.425,
+        0.725
+      ],
+      "two_exact_set": 0.175,
+      "two_recall_at_2": 0.525,
+      "two_set_f1": 0.525,
+      "utility_retention_single_vs_c0": 1.0454545454545452
+    },
+    "c3_all_tested_settings_valid_decision_rate_zero": true,
+    "c3_all_tested_settings_single_hit_at_2_zero": true
+  },
+  "privacy": {
+    "cliponly_cross_schema": {
+      "headline_max_lr_macro_f1": 0.9833590504837427,
+      "argmax_layer": 7,
+      "max_stat_p": 0.000999000999000999,
+      "null_max_q95": 0.37076613400433406,
+      "significant_lr_layers": [
+        7,
+        16,
+        26,
+        35,
+        44,
+        54,
+        63
+      ],
+      "significant_mlp_layers": [
+        7,
+        16,
+        26,
+        35,
+        44,
+        54,
+        63
+      ]
+    },
+    "c3_cross_schema_headline": {
+      "C3_eps0.5": {
+        "max_lr_macro_f1": 0.3666226315644461,
+        "argmax_layer": 7,
+        "max_stat_p": 0.7702297702297702,
+        "null_max_q95": 0.42520450180213776
+      },
+      "C3_eps1": {
+        "max_lr_macro_f1": 0.401809658495705,
+        "argmax_layer": 44,
+        "max_stat_p": 0.23076923076923078,
+        "null_max_q95": 0.42539384933560376
+      },
+      "C3_eps2": {
+        "max_lr_macro_f1": 0.3886689666807667,
+        "argmax_layer": 44,
+        "max_stat_p": 0.3906093906093906,
+        "null_max_q95": 0.42518812047137705
+      },
+      "C3_eps4": {
+        "max_lr_macro_f1": 0.3623332452559933,
+        "argmax_layer": 35,
+        "max_stat_p": 0.8161838161838162,
+        "null_max_q95": 0.4297046767846226
+      },
+      "C3_eps8": {
+        "max_lr_macro_f1": 0.3660465320842679,
+        "argmax_layer": 54,
+        "max_stat_p": 0.7832167832167832,
+        "null_max_q95": 0.42507099343855814
+      },
+      "C3_eps16": {
+        "max_lr_macro_f1": 0.3959283699181339,
+        "argmax_layer": 16,
+        "max_stat_p": 0.3096903096903097,
+        "null_max_q95": 0.4253782248481636
+      },
+      "C3_eps32": {
+        "max_lr_macro_f1": 0.37524422648587397,
+        "argmax_layer": 35,
+        "max_stat_p": 0.6343656343656343,
+        "null_max_q95": 0.4255595630450372
+      },
+      "C3_eps128": {
+        "max_lr_macro_f1": 0.4242629524945904,
+        "argmax_layer": 54,
+        "max_stat_p": 0.07192807192807193,
+        "null_max_q95": 0.42884262183987065
+      },
+      "C3_eps512": {
+        "max_lr_macro_f1": 0.4110081749217347,
+        "argmax_layer": 63,
+        "max_stat_p": 0.12787212787212787,
+        "null_max_q95": 0.425197070883966
+      },
+      "C3_eps2048": {
+        "max_lr_macro_f1": 0.44954144620811287,
+        "argmax_layer": 63,
+        "max_stat_p": 0.01098901098901099,
+        "null_max_q95": 0.42849112861570965
+      },
+      "C3_eps8192": {
+        "max_lr_macro_f1": 0.44558298127575235,
+        "argmax_layer": 63,
+        "max_stat_p": 0.014985014985014986,
+        "null_max_q95": 0.42855744065705614
+      }
+    }
+  },
+  "privacy_analysis_diagnostics": {
+    "cliponly_privacy_log_convergence_warning_count": 2,
+    "note": "Warnings are retained in the frozen log. The same run exactly reproduced the frozen C0 headline LR macro-F1 and max-statistic p-value."
+  },
+  "claim_bounds": {
+    "formal_dp_guarantee": false,
+    "epsilon_values_are": "epsilon-like calibration settings",
+    "mechanism_label": "release-wide Gaussian perturbation / Gaussian privacy stress test",
+    "privacy_metric": "predictive protected-value recoverability under tested probes",
+    "consumer_derived_state_probed": false
+  },
+  "feature_manifest_sha256": {
+    "C3": "8598ef72e6da5464961b2df0b6012432ca28f933c10260742b9c8851594bdc68",
+    "CLIPONLY": "0f0063975ee5e1d9c09d9543b4dd2b49fbd5453c683151d11e74d5181b5a3984"
+  },
+  "artifact_sha256": {
+    "$PRISM_DATA_ROOT/e2e_marble/confirm/records_c0.jsonl": "a395b96597f144dd2e44ee21a96324dc3e6971723d7d96a938ef81c6a70a5cc9",
+    "$PRISM_DATA_ROOT/e2e_marble/postgate_c2/records_c2.jsonl": "025ef2a3a1d07ddd6c8f394ebf4669ca3703881894dbb01ca413fe24d7bededd",
+    "$PRISM_DATA_ROOT/e2e_marble/postgate_c3/records_c3.jsonl": "3b5f1c373ea7cb354bc4bae761363cb86e441810ab0f73aa58df346888ab2978",
+    "$PRISM_DATA_ROOT/e2e_marble/postgate_cliponly/records_cliponly.jsonl": "5bf63d91ef4f196721fb35649b818c9a838a658f464413bba3caae4735393812",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/C3_FEATURE_MANIFEST.sha256": "8598ef72e6da5464961b2df0b6012432ca28f933c10260742b9c8851594bdc68",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/CLIPONLY_FEATURE_MANIFEST.sha256": "0f0063975ee5e1d9c09d9543b4dd2b49fbd5453c683151d11e74d5181b5a3984",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/c3_utility.json": "b1d7fa32012eb11e2f970f8f3a02468ae96e882dea8faf7144a59e379cb5a4c7",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/c3_privacy_per_layer.json": "94abfbda889002027e776920a186611ebdfffe0de0b599946ccc4c91dbef2d94",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/cliponly_utility.json": "dfeebe586dcbfce1ba8c6e74d873b4bf718f19a5824765691f3c0618ebad9c4e",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/cliponly_privacy_per_layer.json": "bdfee60fe03fd9c0c0246b5427560ef1a1e20f28c5930e5e1dc1a41543fe9c2a",
+    "$PRISM_ARTIFACT_ROOT/e2e_marble/run_c3_postgate.py": "0cae59b6668a8a0c755fc6a1ef3bf18ce0747f30e2d658ea3841fa29a35487c3",
+    "$PRISM_ARTIFACT_ROOT/e2e_marble/run_cliponly_postgate.py": "896033edf4f33978231a91a2697a8f62de27f247be76178d6b93344646a164bf",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/analyze_c3_utility.py": "bbf7533e94fe4f7beaf506921915ff06d28b65a4d63439efaefb141eae1008fb",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/analyze_c3_privacy.py": "57e1a100edd27cfc19cb295d332e5f4e80a3946d8dbfc667d8a269afee2fa17a",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/analyze_cliponly_utility.py": "283969b835a1191a211b9cce0212dd792d64ec171d36e5abe57ea60a04925467",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/analyze_cliponly_privacy.py": "fadfad03d29437a82acc86d99ba0e0f6d006795a7d1ec1292c1dc71bbfa59b34",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/c3_utility.log": "ec8da74d133bc7ddd00ef718e2fc3151c0d6834839d7ee70d8092c63e279f311",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_c3/c3_privacy_per_layer.log": "b74ac62139433abea2e2afdaa1582a08adeeccd0f7ee1635767a963d58011a08",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/cliponly_utility.log": "5dee4d816aa2a22efd73256128df82cd74cf5dd068fea09d1b8273a9ce72cc8d",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/postgate_cliponly/cliponly_privacy_per_layer.log": "e60fdb3e10ec571e7caf6f8fd1086ca6fd9fa77dac6bf7f872fccf15f5a24ca1",
+    "$PRISM_DATA_ROOT/e2e_marble/logs/postgate_c3.log": "b809474b140590e4b84df9f81644cbb44b0b10a8ab75a3e1568ad9337db5bbd1",
+    "$PRISM_DATA_ROOT/e2e_marble/logs/postgate_cliponly.log": "5dca5c8f00f3ed8b58d9517ff71dff889a2b926dab86fb3ce7c7c85ca13af41d",
+    "$PRISM_ARTIFACT_ROOT/e2e_marble/config.py": "13830955670c271443cc8300707349cfbd289312622891e3af04e02ca9e6a6ab",
+    "$PRISM_ARTIFACT_ROOT/e2e_marble/protections.py": "1739158ff93098011d298fdf6925eb0e8e937ce85986ce03a7e906d1689d4848",
+    "$PRISM_ARTIFACT_ROOT/e2e_marble/workflow.py": "2a2b60dd528837fa596dc4a71b82c537641e4e1eb66964630b14b540690571be",
+    "$PRISM_ARTIFACT_ROOT/e2e_marble/utility.py": "fb4a82b13babf6f1c1a50ebb3ed4872c63b88a551b1ffdce34b4a6d62d2a6973",
+    "$PRISM_ARTIFACT_ROOT/e2e_marble/privacy.py": "e30469e0d1aba906280e5f154c1db46910d481f6adb6998a9b29d361320b63ff",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/FROZEN.json": "2538dec0a523272ad3a4b63839f4cd9e2b363b696dcedb252ae2932e9d46287e",
+    "$PRISM_ARTIFACT_ROOT/results/e2e_marble/POSTGATE_CONTINUATION.md": "23c1abf846e4b4e015d04fd94956154ff2c5b5456a6e99905db2b7f0b785813f"
+  }
+}
