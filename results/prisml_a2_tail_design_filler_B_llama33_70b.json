@@ -1,0 +1,79 @@
+{
+ "stage": "freeze",
+ "mode": "filler_B",
+ "model": "llama33_70b",
+ "written_before_scoring": true,
+ "smoke": false,
+ "timestamp_utc": "2026-09-22T06:51:53Z",
+ "filler_prose": "The trail begins at the edge of a quiet meadow and follows the river for several miles before turning uphill through a stand of tall pine trees. In the early morning the air is cool and the water is clear enough to see smooth stones on the bed. Small birds move between the branches, and a soft wind carries the smell of wet earth across the path. Walkers usually stop at the wooden bridge to rest, drink some water, and watch the current slide past the rocks. Farther on, the path narrows and climbs a ridge where the view opens over a wide valley of green fields and scattered barns. On clear days the distant hills look pale blue, and clouds cast slow shadows that drift across the grass. By midday the sun is high, the stones are warm, and the whole valley seems to hold its breath. A short descent leads to a small lake, where the surface is so still that the sky appears to lie on the water. Reeds grow along the shore, and a heron stands motionless among them, waiting for the smallest movement below. Beyond the lake the trail crosses an old stone wall, follows a line of low hills, and finally returns to the meadow, where the grass is tall and the last light of the afternoon turns the seed heads gold. Most people finish the walk tired and quiet, carrying only the sound of the river and the memory of the open sky, and many say the same thing: that a slow day outdoors makes every ordinary hour feel a little longer and a little kinder.",
+ "filler_prose_sha256": "4877f275a8f7d19a957be42c3c482f1846cc21676b21edbb1b6e36f002916e00",
+ "tail_definition": "domain task suffix + prose (suffix tokens also reported as region tail_instr)",
+ "tail_texts_sha256_per_domain": {
+  "healthcare_lenmatched": "1a580664903edbd2359e7d8a529336911e5403c810a659a28732e6f3d9c48f10",
+  "legal_lenmatched": "22a7fbf70c3d4867d5c629a64ff900ceb26eeb11f7dd8d67e9f9c1671387ea00",
+  "transaction_dispute_status": "b27c4b7fa6239a119bf742767b2209c93b9543a0b9dff81744c4344bba0e7fe2",
+  "employee_department": "9af116e93aa47737d593695a004676c5226a1a90f087f106370878ade2026a39"
+ },
+ "no_attribute_value_in_filler_checked_over_n_values": 21,
+ "largest_distance_from_value_per_domain": {
+  "healthcare_lenmatched": {
+   "min_largest_distance": 351,
+   "max_largest_distance": 351,
+   "n_sides": 138
+  },
+  "legal_lenmatched": {
+   "min_largest_distance": 348,
+   "max_largest_distance": 348,
+   "n_sides": 380
+  },
+  "transaction_dispute_status": {
+   "min_largest_distance": 355,
+   "max_largest_distance": 355,
+   "n_sides": 174
+  },
+  "employee_department": {
+   "min_largest_distance": 355,
+   "max_largest_distance": 355,
+   "n_sides": 340
+  }
+ },
+ "smallest_largest_distance_over_all_sides": 348,
+ "distance_bin_edges_after_value_regions": [
+  5,
+  15,
+  40,
+  80,
+  120,
+  160,
+  200,
+  240,
+  280,
+  320
+ ],
+ "bin_rule": "5, 15, 40, then multiples of 40 up to the largest multiple <= the smallest largest-distance over sides; last bin open-ended",
+ "before_value_bins": [
+  [
+   1,
+   5
+  ],
+  [
+   6,
+   15
+  ],
+  [
+   16,
+   40
+  ],
+  [
+   41,
+   1000000000
+  ]
+ ],
+ "regions": [
+  "text_before",
+  "text_after",
+  "tail",
+  "tail_instr"
+ ],
+ "invariant": "layer 0 must be near-identical at every filler position; a cell where layer 0 recovers the label is invalid"
+}

@@ -1,0 +1,26 @@
+{
+  "check": "gate3r_stage4_kv_calibration_qwen3_32b",
+  "model_id": "Qwen/Qwen3-32B",
+  "model_revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "timestamp_utc": "2026-09-17T10:08:24Z",
+  "object_definition": "concatenation of every layer's key and value vectors at a token position -- 64 layers x {K,V} x 8 kv-heads x 128 head_dim = 131072-dim",
+  "num_layers": 64,
+  "num_kv_heads": 8,
+  "head_dim": 128,
+  "object_dim": 131072,
+  "n_pairs_sampled": 40,
+  "n_span_missing": 0,
+  "n_token_positions_for_C": 4463,
+  "n_pairs_for_ratio": 40,
+  "C_kv_per_token_median_norm": 767.2639770507812,
+  "bound_2C_kv": 1534.5279541015625,
+  "median_outside_span_diff": 25.906749725341797,
+  "ratio_kv_outside_span_to_2C": 0.016882553137006692,
+  "comparison_to_pilot_qwen2_5_7b_calibration": {
+    "pilot_model": "Qwen2.5-7B-Instruct",
+    "pilot_object_dim": 28672,
+    "pilot_C_kv": 1149.2,
+    "pilot_ratio_kv": 0.0023,
+    "note": "different object (different layer count / kv-head count / head_dim) -- not expected to numerically match, reported side by side for the record."
+  }
+}

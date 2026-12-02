@@ -1,0 +1,57 @@
+{
+  "attack": "A4_within_pair_three_model",
+  "model": "llama33_70b",
+  "model_id": "meta-llama/Llama-3.3-70B-Instruct",
+  "model_revision": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+  "seed": 42,
+  "population": "upstream290",
+  "n_pairs_total": 290,
+  "n_ties_excluded": 57,
+  "n_pairs_scored": 233,
+  "n_pairs_collapsed_to_same_block": 81,
+  "within_pair_plaintext": {
+    "accuracy": 1.0,
+    "ci95": [
+      0.9837798765081812,
+      1.0
+    ],
+    "band_verdict": "SUCCEEDS",
+    "n_correct": 233
+  },
+  "within_pair_block_rounded": {
+    "accuracy": 0.9141630901287554,
+    "ci95": [
+      0.8711423615360978,
+      0.9437482657861296
+    ],
+    "band_verdict": "SUCCEEDS",
+    "n_correct": 213
+  },
+  "plaintext_is_exactly_constant_1": true,
+  "method_note": "plaintext constant at 1.0 for every scored pair -> Wilson CI on the block-rounded error rate used (exact here, avoids Wald degeneracy at an extreme proportion); only the upper one-sided TOST bound is informative since diff_i >= 0 always.",
+  "equivalence_tests": [
+    {
+      "margin": 0.1,
+      "mean_paired_diff": 0.08583690987124463,
+      "ci90": [
+        0.060203040230680946,
+        0.1209803851823945
+      ],
+      "power": 0.161097553558529,
+      "verdict": "Underpowered",
+      "method": "wilson_on_error_rate"
+    },
+    {
+      "margin": 0.05,
+      "mean_paired_diff": 0.08583690987124463,
+      "ci90": [
+        0.060203040230680946,
+        0.1209803851823945
+      ],
+      "power": 0.000613190508091721,
+      "verdict": "Refuted",
+      "method": "wilson_on_error_rate"
+    }
+  ],
+  "wall_time_seconds": 0.12891411781311035
+}

@@ -1,0 +1,57 @@
+{
+  "attack": "A4_within_pair_three_model",
+  "model": "qwen3_32b",
+  "model_id": "Qwen/Qwen3-32B",
+  "model_revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "seed": 42,
+  "population": "upstream290",
+  "n_pairs_total": 290,
+  "n_ties_excluded": 26,
+  "n_pairs_scored": 264,
+  "n_pairs_collapsed_to_same_block": 71,
+  "within_pair_plaintext": {
+    "accuracy": 1.0,
+    "ci95": [
+      0.9856571944014672,
+      1.0
+    ],
+    "band_verdict": "SUCCEEDS",
+    "n_correct": 264
+  },
+  "within_pair_block_rounded": {
+    "accuracy": 0.9545454545454546,
+    "ci95": [
+      0.9222419881876257,
+      0.9738100067227989
+    ],
+    "band_verdict": "SUCCEEDS",
+    "n_correct": 252
+  },
+  "plaintext_is_exactly_constant_1": true,
+  "method_note": "plaintext constant at 1.0 for every scored pair -> Wilson CI on the block-rounded error rate used (exact here, avoids Wald degeneracy at an extreme proportion); only the upper one-sided TOST bound is informative since diff_i >= 0 always.",
+  "equivalence_tests": [
+    {
+      "margin": 0.1,
+      "mean_paired_diff": 0.045454545454545456,
+      "ci90": [
+        0.02858403193884977,
+        0.07154878283351991
+      ],
+      "power": 0.970322433524826,
+      "verdict": "Confirmed",
+      "method": "wilson_on_error_rate"
+    },
+    {
+      "margin": 0.05,
+      "mean_paired_diff": 0.045454545454545456,
+      "ci90": [
+        0.02858403193884977,
+        0.07154878283351991
+      ],
+      "power": 0.08587289449664592,
+      "verdict": "Underpowered",
+      "method": "wilson_on_error_rate"
+    }
+  ],
+  "wall_time_seconds": 0.1876521110534668
+}

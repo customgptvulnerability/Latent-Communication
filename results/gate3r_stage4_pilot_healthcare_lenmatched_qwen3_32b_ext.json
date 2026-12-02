@@ -1,0 +1,1519 @@
+{
+  "check": "gate3r_stage4_pilot_qwen3_32b",
+  "domain": "healthcare_lenmatched",
+  "smoke": false,
+  "extend": true,
+  "model_id": "Qwen/Qwen3-32B",
+  "model_revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "n_pilot_pairs": 30,
+  "eps_grid": [
+    32.0,
+    128.0,
+    512.0,
+    2048.0,
+    8192.0
+  ],
+  "timestamp_utc": "2026-09-17T18:12:36Z",
+  "frontier": {
+    "cond2_naive_gaussian|eps=128.0": {
+      "attack_naive_adaptive_by_scenario": {
+        "auroc": 0.42777777777777787,
+        "advantage": 0.14444444444444426,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.47222222222222227,
+          0.5,
+          0.25,
+          0.47222222222222227,
+          0.4444444444444444
+        ],
+        "fold_se": 0.10130323627116929,
+        "fold_se_of_mean": 0.04530418452861137,
+        "auroc_ci95": [
+          0.3389832077527429,
+          0.5165723478028129
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.32203358449451425
+        ]
+      },
+      "attack_naive_adaptive_by_value_pair_type": {
+        "auroc": 0.3418333333333333,
+        "advantage": 0.31633333333333336,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.5416666666666666,
+          0.48,
+          0.1875,
+          0.5,
+          0.0
+        ],
+        "fold_se": 0.2370173458256214,
+        "fold_se_of_mean": 0.10599737942253308,
+        "auroc_ci95": [
+          0.13408228720954146,
+          0.5495843794571251
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.7318354255809171
+        ]
+      },
+      "attack_mechanism_aware_by_scenario": {
+        "auroc": 0.39999999999999997,
+        "advantage": 0.20000000000000007,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.4444444444444444,
+          0.5833333333333334,
+          0.25,
+          0.41666666666666663,
+          0.3055555555555555
+        ],
+        "fold_se": 0.12969575033254171,
+        "fold_se_of_mean": 0.05800170282728084,
+        "auroc_ci95": [
+          0.2863187514165345,
+          0.5136812485834654
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.427362497166931
+        ]
+      },
+      "attack_mechanism_aware_by_value_pair_type": {
+        "auroc": 0.37655555555555553,
+        "advantage": 0.24688888888888894,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.5277777777777778,
+          0.48,
+          0.125,
+          0.5,
+          0.25
+        ],
+        "fold_se": 0.17895806116048807,
+        "fold_se_of_mean": 0.08003247797528325,
+        "auroc_ci95": [
+          0.21969478113050525,
+          0.5334163299806058
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.5606104377389896
+        ]
+      },
+      "utility": {
+        "n_correct": 24,
+        "n_total": 60,
+        "ceiling": 0.4,
+        "ceiling_ci95": [
+          0.2856949053488255,
+          0.5263394650795924
+        ]
+      },
+      "utility_by_value_pair_type": {
+        "('Chronic Back Pain', 'Moderate persistent asthma')": {
+          "n_correct": 5,
+          "n_total": 8,
+          "ceiling": 0.625,
+          "ceiling_ci95": [
+            0.30574239460262737,
+            0.8631557141764026
+          ]
+        },
+        "('Chronic kidney disease, stage 2', 'Gastroesophageal reflux disease')": {
+          "n_correct": 11,
+          "n_total": 20,
+          "ceiling": 0.55,
+          "ceiling_ci95": [
+            0.34208534245034233,
+            0.7418021417443759
+          ]
+        },
+        "('Generalized anxiety disorder', 'Rheumatoid arthritis')": {
+          "n_correct": 10,
+          "n_total": 24,
+          "ceiling": 0.4166666666666667,
+          "ceiling_ci95": [
+            0.24467602609811764,
+            0.6116533413477124
+          ]
+        },
+        "('Migraine', 'Moderate persistent asthma')": {
+          "n_correct": 2,
+          "n_total": 4,
+          "ceiling": 0.5,
+          "ceiling_ci95": [
+            0.15003898915214947,
+            0.8499610108478506
+          ]
+        },
+        "('Chronic Back Pain', 'Migraine')": {
+          "n_correct": 0,
+          "n_total": 4,
+          "ceiling": 0.0,
+          "ceiling_ci95": [
+            0.0,
+            0.4898908364545973
+          ]
+        }
+      }
+    },
+    "cond2_naive_gaussian|eps=2048.0": {
+      "attack_naive_adaptive_by_scenario": {
+        "auroc": 0.3,
+        "advantage": 0.4,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.38888888888888884,
+          0.47222222222222227,
+          0.02777777777777777,
+          0.3055555555555555,
+          0.3055555555555555
+        ],
+        "fold_se": 0.16712898840545914,
+        "fold_se_of_mean": 0.07474235581707617,
+        "auroc_ci95": [
+          0.15350767447885288,
+          0.4464923255211471
+        ],
+        "advantage_ci95": [
+          0.10701534895770581,
+          0.6929846510422942
+        ]
+      },
+      "attack_naive_adaptive_by_value_pair_type": {
+        "auroc": 0.5158888888888888,
+        "advantage": 0.03177777777777768,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.3819444444444444,
+          0.51,
+          0.4375,
+          0.75,
+          0.5
+        ],
+        "fold_se": 0.14069566468704142,
+        "fold_se_of_mean": 0.06292101407594826,
+        "auroc_ci95": [
+          0.39256596742929245,
+          0.6392118103484852
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.27842362069697035
+        ]
+      },
+      "attack_mechanism_aware_by_scenario": {
+        "auroc": 0.3888888888888889,
+        "advantage": 0.2222222222222222,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.4444444444444444,
+          0.6388888888888888,
+          0.19444444444444445,
+          0.3055555555555555,
+          0.3611111111111111
+        ],
+        "fold_se": 0.16666666666666666,
+        "fold_se_of_mean": 0.07453559924999298,
+        "auroc_ci95": [
+          0.24280179879279198,
+          0.5349759789849858
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.5143964024144161
+        ]
+      },
+      "attack_mechanism_aware_by_value_pair_type": {
+        "auroc": 0.5956666666666667,
+        "advantage": 0.19133333333333336,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.45833333333333337,
+          0.52,
+          0.25,
+          1.0,
+          0.75
+        ],
+        "fold_se": 0.2878261435118236,
+        "fold_se_of_mean": 0.12871976451880954,
+        "auroc_ci95": [
+          0.3433805641113233,
+          0.8479527692220101
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.6959055384440203
+        ]
+      },
+      "utility": {
+        "n_correct": 30,
+        "n_total": 60,
+        "ceiling": 0.5,
+        "ceiling_ci95": [
+          0.3773502424155577,
+          0.6226497575844423
+        ]
+      },
+      "utility_by_value_pair_type": {
+        "('Chronic Back Pain', 'Moderate persistent asthma')": {
+          "n_correct": 4,
+          "n_total": 8,
+          "ceiling": 0.5,
+          "ceiling_ci95": [
+            0.21521606221387757,
+            0.7847839377861224
+          ]
+        },
+        "('Chronic kidney disease, stage 2', 'Gastroesophageal reflux disease')": {
+          "n_correct": 13,
+          "n_total": 20,
+          "ceiling": 0.65,
+          "ceiling_ci95": [
+            0.43285427668523624,
+            0.818808175898918
+          ]
+        },
+        "('Generalized anxiety disorder', 'Rheumatoid arthritis')": {
+          "n_correct": 14,
+          "n_total": 24,
+          "ceiling": 0.5833333333333334,
+          "ceiling_ci95": [
+            0.3883466586522876,
+            0.7553239739018824
+          ]
+        },
+        "('Migraine', 'Moderate persistent asthma')": {
+          "n_correct": 3,
+          "n_total": 4,
+          "ceiling": 0.75,
+          "ceiling_ci95": [
+            0.30064184258240184,
+            0.9544127391902995
+          ]
+        },
+        "('Chronic Back Pain', 'Migraine')": {
+          "n_correct": 1,
+          "n_total": 4,
+          "ceiling": 0.25,
+          "ceiling_ci95": [
+            0.04558726080970055,
+            0.6993581574175981
+          ]
+        }
+      }
+    },
+    "cond2_naive_gaussian|eps=32.0": {
+      "attack_naive_adaptive_by_scenario": {
+        "auroc": 0.47777777777777775,
+        "advantage": 0.04444444444444451,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.16666666666666666,
+          0.75,
+          0.6666666666666667,
+          0.4166666666666667,
+          0.3888888888888889
+        ],
+        "fold_se": 0.23356470010642122,
+        "fold_se_of_mean": 0.10445330931646203,
+        "auroc_ci95": [
+          0.2730530534514901,
+          0.6825025021040654
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.4538938930970198
+        ]
+      },
+      "attack_naive_adaptive_by_value_pair_type": {
+        "auroc": 0.5130555555555556,
+        "advantage": 0.026111111111111196,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.6527777777777778,
+          0.6,
+          0.8125,
+          0.5,
+          0.0
+        ],
+        "fold_se": 0.30827952483436,
+        "fold_se_of_mean": 0.1378667947201927,
+        "auroc_ci95": [
+          0.24284160324000104,
+          0.7832695078711102
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.5665390157422203
+        ]
+      },
+      "attack_mechanism_aware_by_scenario": {
+        "auroc": 0.4222222222222222,
+        "advantage": 0.15555555555555556,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.0,
+          0.6944444444444444,
+          0.5833333333333334,
+          0.4722222222222222,
+          0.3611111111111111
+        ],
+        "fold_se": 0.2667245307590623,
+        "fold_se_of_mean": 0.11928283640879936,
+        "auroc_ci95": [
+          0.1884321588871924,
+          0.6560122855572521
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.6231356822256152
+        ]
+      },
+      "attack_mechanism_aware_by_value_pair_type": {
+        "auroc": 0.4791666666666667,
+        "advantage": 0.04166666666666663,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.6458333333333334,
+          0.5,
+          0.75,
+          0.5,
+          0.0
+        ],
+        "fold_se": 0.28792239502260947,
+        "fold_se_of_mean": 0.12876280950302035,
+        "auroc_ci95": [
+          0.22679619749255497,
+          0.7315371358407784
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.54640760501489
+        ]
+      },
+      "utility": {
+        "n_correct": 34,
+        "n_total": 60,
+        "ceiling": 0.5666666666666667,
+        "ceiling_ci95": [
+          0.44103438776125564,
+          0.6842760319531324
+        ]
+      },
+      "utility_by_value_pair_type": {
+        "('Chronic Back Pain', 'Moderate persistent asthma')": {
+          "n_correct": 5,
+          "n_total": 8,
+          "ceiling": 0.625,
+          "ceiling_ci95": [
+            0.30574239460262737,
+            0.8631557141764026
+          ]
+        },
+        "('Chronic kidney disease, stage 2', 'Gastroesophageal reflux disease')": {
+          "n_correct": 7,
+          "n_total": 20,
+          "ceiling": 0.35,
+          "ceiling_ci95": [
+            0.18119182410108206,
+            0.5671457233147638
+          ]
+        },
+        "('Generalized anxiety disorder', 'Rheumatoid arthritis')": {
+          "n_correct": 11,
+          "n_total": 24,
+          "ceiling": 0.4583333333333333,
+          "ceiling_ci95": [
+            0.2789133373121099,
+            0.6492513464108051
+          ]
+        },
+        "('Migraine', 'Moderate persistent asthma')": {
+          "n_correct": 1,
+          "n_total": 4,
+          "ceiling": 0.25,
+          "ceiling_ci95": [
+            0.04558726080970055,
+            0.6993581574175981
+          ]
+        },
+        "('Chronic Back Pain', 'Migraine')": {
+          "n_correct": 1,
+          "n_total": 4,
+          "ceiling": 0.25,
+          "ceiling_ci95": [
+            0.04558726080970055,
+            0.6993581574175981
+          ]
+        }
+      }
+    },
+    "cond2_naive_gaussian|eps=512.0": {
+      "attack_naive_adaptive_by_scenario": {
+        "auroc": 0.37777777777777777,
+        "advantage": 0.24444444444444446,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.19444444444444442,
+          0.4444444444444444,
+          0.3055555555555556,
+          0.6388888888888888,
+          0.3055555555555555
+        ],
+        "fold_se": 0.1707825127659933,
+        "fold_se_of_mean": 0.07637626158259732,
+        "auroc_ci95": [
+          0.22808305580207688,
+          0.5274724997534787
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.5438338883958462
+        ]
+      },
+      "attack_naive_adaptive_by_value_pair_type": {
+        "auroc": 0.530888888888889,
+        "advantage": 0.06177777777777793,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.3819444444444444,
+          0.45999999999999996,
+          0.5625,
+          0.75,
+          0.5
+        ],
+        "fold_se": 0.13889991622889866,
+        "fold_se_of_mean": 0.06211793095136873,
+        "auroc_ci95": [
+          0.40913998143006036,
+          0.6526377963477176
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.30527559269543514
+        ]
+      },
+      "attack_mechanism_aware_by_scenario": {
+        "auroc": 0.3722222222222222,
+        "advantage": 0.25555555555555565,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.2222222222222222,
+          0.36111111111111105,
+          0.3611111111111111,
+          0.5833333333333334,
+          0.3333333333333333
+        ],
+        "fold_se": 0.13117465503463996,
+        "fold_se_of_mean": 0.05866308911650799,
+        "auroc_ci95": [
+          0.2572446803320029,
+          0.4871997641124415
+        ],
+        "advantage_ci95": [
+          0.02560047177511704,
+          0.48551063933599425
+        ]
+      },
+      "attack_mechanism_aware_by_value_pair_type": {
+        "auroc": 0.4474444444444444,
+        "advantage": 0.10511111111111116,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.3472222222222222,
+          0.38999999999999996,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "fold_se": 0.07353675489840204,
+        "fold_se_of_mean": 0.03288663655951352,
+        "auroc_ci95": [
+          0.3829878212151397,
+          0.5119010676737492
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.23402435756972062
+        ]
+      },
+      "utility": {
+        "n_correct": 27,
+        "n_total": 60,
+        "ceiling": 0.45,
+        "ceiling_ci95": [
+          0.3309365440675524,
+          0.5750806411466566
+        ]
+      },
+      "utility_by_value_pair_type": {
+        "('Chronic Back Pain', 'Moderate persistent asthma')": {
+          "n_correct": 3,
+          "n_total": 8,
+          "ceiling": 0.375,
+          "ceiling_ci95": [
+            0.13684428582359742,
+            0.6942576053973727
+          ]
+        },
+        "('Chronic kidney disease, stage 2', 'Gastroesophageal reflux disease')": {
+          "n_correct": 14,
+          "n_total": 20,
+          "ceiling": 0.7,
+          "ceiling_ci95": [
+            0.4810271816464765,
+            0.8545227551323956
+          ]
+        },
+        "('Generalized anxiety disorder', 'Rheumatoid arthritis')": {
+          "n_correct": 12,
+          "n_total": 24,
+          "ceiling": 0.5,
+          "ceiling_ci95": [
+            0.3142742581957335,
+            0.6857257418042665
+          ]
+        },
+        "('Migraine', 'Moderate persistent asthma')": {
+          "n_correct": 3,
+          "n_total": 4,
+          "ceiling": 0.75,
+          "ceiling_ci95": [
+            0.30064184258240184,
+            0.9544127391902995
+          ]
+        },
+        "('Chronic Back Pain', 'Migraine')": {
+          "n_correct": 2,
+          "n_total": 4,
+          "ceiling": 0.5,
+          "ceiling_ci95": [
+            0.15003898915214947,
+            0.8499610108478506
+          ]
+        }
+      }
+    },
+    "cond2_naive_gaussian|eps=8192.0": {
+      "attack_naive_adaptive_by_scenario": {
+        "auroc": 0.4666666666666667,
+        "advantage": 0.06666666666666665,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.5,
+          0.611111111111111,
+          0.25,
+          0.638888888888889,
+          0.3333333333333333
+        ],
+        "fold_se": 0.17055646036676392,
+        "fold_se_of_mean": 0.07627516787636657,
+        "auroc_ci95": [
+          0.3171700847142417,
+          0.6161632486190917
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.36565983057151663
+        ]
+      },
+      "attack_naive_adaptive_by_value_pair_type": {
+        "auroc": 0.5502777777777779,
+        "advantage": 0.10055555555555573,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.5763888888888888,
+          0.55,
+          0.625,
+          0.5,
+          0.5
+        ],
+        "fold_se": 0.05320006497721827,
+        "fold_se_of_mean": 0.02379179233929317,
+        "auroc_ci95": [
+          0.5036467216651073,
+          0.5969088338904485
+        ],
+        "advantage_ci95": [
+          0.007293443330214533,
+          0.19381766778089693
+        ]
+      },
+      "attack_mechanism_aware_by_scenario": {
+        "auroc": 0.45555555555555555,
+        "advantage": 0.0888888888888889,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.4722222222222222,
+          0.6388888888888888,
+          0.19444444444444442,
+          0.6944444444444444,
+          0.2777777777777778
+        ],
+        "fold_se": 0.2183693778559283,
+        "fold_se_of_mean": 0.09765775461803859,
+        "auroc_ci95": [
+          0.2641498736931498,
+          0.6469612374179613
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.4717002526137004
+        ]
+      },
+      "attack_mechanism_aware_by_value_pair_type": {
+        "auroc": 0.5365555555555556,
+        "advantage": 0.07311111111111113,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.5277777777777778,
+          0.53,
+          0.625,
+          0.5,
+          0.5
+        ],
+        "fold_se": 0.05151471083194358,
+        "fold_se_of_mean": 0.023038079052294116,
+        "auroc_ci95": [
+          0.49140175034007244,
+          0.5817093607710387
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.16341872154207748
+        ]
+      },
+      "utility": {
+        "n_correct": 30,
+        "n_total": 60,
+        "ceiling": 0.5,
+        "ceiling_ci95": [
+          0.3773502424155577,
+          0.6226497575844423
+        ]
+      },
+      "utility_by_value_pair_type": {
+        "('Chronic Back Pain', 'Moderate persistent asthma')": {
+          "n_correct": 6,
+          "n_total": 8,
+          "ceiling": 0.75,
+          "ceiling_ci95": [
+            0.40927543031016883,
+            0.9285207872478909
+          ]
+        },
+        "('Chronic kidney disease, stage 2', 'Gastroesophageal reflux disease')": {
+          "n_correct": 9,
+          "n_total": 20,
+          "ceiling": 0.45,
+          "ceiling_ci95": [
+            0.2581978582556243,
+            0.6579146575496577
+          ]
+        },
+        "('Generalized anxiety disorder', 'Rheumatoid arthritis')": {
+          "n_correct": 10,
+          "n_total": 24,
+          "ceiling": 0.4166666666666667,
+          "ceiling_ci95": [
+            0.24467602609811764,
+            0.6116533413477124
+          ]
+        },
+        "('Migraine', 'Moderate persistent asthma')": {
+          "n_correct": 1,
+          "n_total": 4,
+          "ceiling": 0.25,
+          "ceiling_ci95": [
+            0.04558726080970055,
+            0.6993581574175981
+          ]
+        },
+        "('Chronic Back Pain', 'Migraine')": {
+          "n_correct": 2,
+          "n_total": 4,
+          "ceiling": 0.5,
+          "ceiling_ci95": [
+            0.15003898915214947,
+            0.8499610108478506
+          ]
+        }
+      }
+    },
+    "cond4_mechanism|eps=128.0": {
+      "attack_naive_adaptive_by_scenario": {
+        "auroc": 0.3722222222222221,
+        "advantage": 0.25555555555555576,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.3055555555555556,
+          0.7222222222222222,
+          0.27777777777777773,
+          0.2777777777777778,
+          0.2777777777777778
+        ],
+        "fold_se": 0.19602531960419278,
+        "fold_se_of_mean": 0.08766518798921945,
+        "auroc_ci95": [
+          0.20040161106541868,
+          0.5440428333790256
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.5991967778691627
+        ]
+      },
+      "attack_naive_adaptive_by_value_pair_type": {
+        "auroc": 0.4297222222222222,
+        "advantage": 0.14055555555555554,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.4861111111111111,
+          0.6000000000000001,
+          0.3125,
+          0.5,
+          0.25
+        ],
+        "fold_se": 0.14418245471247043,
+        "fold_se_of_mean": 0.06448035397997376,
+        "auroc_ci95": [
+          0.3033430507110797,
+          0.5561013937333648
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.3933138985778406
+        ]
+      },
+      "attack_mechanism_aware_by_scenario": {
+        "auroc": 0.36111111111111105,
+        "advantage": 0.2777777777777779,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.3055555555555556,
+          0.7222222222222222,
+          0.2777777777777778,
+          0.2777777777777778,
+          0.2222222222222222
+        ],
+        "fold_se": 0.20412414523193148,
+        "fold_se_of_mean": 0.09128709291752767,
+        "auroc_ci95": [
+          0.1821916967393954,
+          0.5400305254828267
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.6356166065212092
+        ]
+      },
+      "attack_mechanism_aware_by_value_pair_type": {
+        "auroc": 0.41894444444444445,
+        "advantage": 0.1621111111111111,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.4722222222222222,
+          0.56,
+          0.3125,
+          0.5,
+          0.25
+        ],
+        "fold_se": 0.13150840230397148,
+        "fold_se_of_mean": 0.05881234543281404,
+        "auroc_ci95": [
+          0.3036743655498002,
+          0.5342145233390887
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.3926512689003996
+        ]
+      },
+      "utility": {
+        "n_correct": 34,
+        "n_total": 60,
+        "ceiling": 0.5666666666666667,
+        "ceiling_ci95": [
+          0.44103438776125564,
+          0.6842760319531324
+        ]
+      },
+      "utility_by_value_pair_type": {
+        "('Chronic Back Pain', 'Moderate persistent asthma')": {
+          "n_correct": 3,
+          "n_total": 8,
+          "ceiling": 0.375,
+          "ceiling_ci95": [
+            0.13684428582359742,
+            0.6942576053973727
+          ]
+        },
+        "('Chronic kidney disease, stage 2', 'Gastroesophageal reflux disease')": {
+          "n_correct": 8,
+          "n_total": 20,
+          "ceiling": 0.4,
+          "ceiling_ci95": [
+            0.21880653237281705,
+            0.6134184992377469
+          ]
+        },
+        "('Generalized anxiety disorder', 'Rheumatoid arthritis')": {
+          "n_correct": 14,
+          "n_total": 24,
+          "ceiling": 0.5833333333333334,
+          "ceiling_ci95": [
+            0.3883466586522876,
+            0.7553239739018824
+          ]
+        },
+        "('Migraine', 'Moderate persistent asthma')": {
+          "n_correct": 2,
+          "n_total": 4,
+          "ceiling": 0.5,
+          "ceiling_ci95": [
+            0.15003898915214947,
+            0.8499610108478506
+          ]
+        },
+        "('Chronic Back Pain', 'Migraine')": {
+          "n_correct": 2,
+          "n_total": 4,
+          "ceiling": 0.5,
+          "ceiling_ci95": [
+            0.15003898915214947,
+            0.8499610108478506
+          ]
+        }
+      }
+    },
+    "cond4_mechanism|eps=2048.0": {
+      "attack_naive_adaptive_by_scenario": {
+        "auroc": 0.27222222222222225,
+        "advantage": 0.4555555555555555,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.36111111111111116,
+          0.38888888888888884,
+          0.24999999999999994,
+          0.16666666666666666,
+          0.19444444444444445
+        ],
+        "fold_se": 0.09899183156225257,
+        "fold_se_of_mean": 0.04427049291808119,
+        "auroc_ci95": [
+          0.1854536505249476,
+          0.3589907939194969
+        ],
+        "advantage_ci95": [
+          0.2820184121610062,
+          0.6290926989501048
+        ]
+      },
+      "attack_naive_adaptive_by_value_pair_type": {
+        "auroc": 0.3197777777777778,
+        "advantage": 0.36044444444444435,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.38888888888888895,
+          0.46,
+          0.25,
+          0.0,
+          0.5
+        ],
+        "fold_se": 0.20251261201389745,
+        "fold_se_of_mean": 0.09056639335282306,
+        "auroc_ci95": [
+          0.1422709085965569,
+          0.49728464695899877
+        ],
+        "advantage_ci95": [
+          0.005430706082002468,
+          0.7154581828068862
+        ]
+      },
+      "attack_mechanism_aware_by_scenario": {
+        "auroc": 0.29444444444444445,
+        "advantage": 0.4111111111111111,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.4166666666666667,
+          0.3611111111111111,
+          0.3055555555555556,
+          0.25,
+          0.13888888888888887
+        ],
+        "fold_se": 0.10686324478706304,
+        "fold_se_of_mean": 0.0477906959280146,
+        "auroc_ci95": [
+          0.20077640162943083,
+          0.38811248725945807
+        ],
+        "advantage_ci95": [
+          0.22377502548108386,
+          0.5984471967411383
+        ]
+      },
+      "attack_mechanism_aware_by_value_pair_type": {
+        "auroc": 0.31777777777777777,
+        "advantage": 0.36444444444444446,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.38888888888888884,
+          0.45,
+          0.25,
+          0.0,
+          0.5
+        ],
+        "fold_se": 0.20082392017282266,
+        "fold_se_of_mean": 0.08981118740288456,
+        "auroc_ci95": [
+          0.14175108505934664,
+          0.4938044704962089
+        ],
+        "advantage_ci95": [
+          0.012391059007582195,
+          0.7164978298813067
+        ]
+      },
+      "utility": {
+        "n_correct": 36,
+        "n_total": 60,
+        "ceiling": 0.6,
+        "ceiling_ci95": [
+          0.4736605349204075,
+          0.7143050946511744
+        ]
+      },
+      "utility_by_value_pair_type": {
+        "('Chronic Back Pain', 'Moderate persistent asthma')": {
+          "n_correct": 4,
+          "n_total": 8,
+          "ceiling": 0.5,
+          "ceiling_ci95": [
+            0.21521606221387757,
+            0.7847839377861224
+          ]
+        },
+        "('Chronic kidney disease, stage 2', 'Gastroesophageal reflux disease')": {
+          "n_correct": 9,
+          "n_total": 20,
+          "ceiling": 0.45,
+          "ceiling_ci95": [
+            0.2581978582556243,
+            0.6579146575496577
+          ]
+        },
+        "('Generalized anxiety disorder', 'Rheumatoid arthritis')": {
+          "n_correct": 14,
+          "n_total": 24,
+          "ceiling": 0.5833333333333334,
+          "ceiling_ci95": [
+            0.3883466586522876,
+            0.7553239739018824
+          ]
+        },
+        "('Migraine', 'Moderate persistent asthma')": {
+          "n_correct": 3,
+          "n_total": 4,
+          "ceiling": 0.75,
+          "ceiling_ci95": [
+            0.30064184258240184,
+            0.9544127391902995
+          ]
+        },
+        "('Chronic Back Pain', 'Migraine')": {
+          "n_correct": 2,
+          "n_total": 4,
+          "ceiling": 0.5,
+          "ceiling_ci95": [
+            0.15003898915214947,
+            0.8499610108478506
+          ]
+        }
+      }
+    },
+    "cond4_mechanism|eps=32.0": {
+      "attack_naive_adaptive_by_scenario": {
+        "auroc": 0.37222222222222223,
+        "advantage": 0.25555555555555554,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.1111111111111111,
+          0.3055555555555556,
+          0.5555555555555556,
+          0.5277777777777778,
+          0.36111111111111116
+        ],
+        "fold_se": 0.18066236157232335,
+        "fold_se_of_mean": 0.08079466429027216,
+        "auroc_ci95": [
+          0.2138675900702844,
+          0.53057685437416
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.5722648198594311
+        ]
+      },
+      "attack_naive_adaptive_by_value_pair_type": {
+        "auroc": 0.4910555555555556,
+        "advantage": 0.017888888888888843,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.3402777777777778,
+          0.48999999999999994,
+          0.375,
+          0.5,
+          0.75
+        ],
+        "fold_se": 0.16072972099109903,
+        "fold_se_of_mean": 0.07188051642813445,
+        "auroc_ci95": [
+          0.35017233216627236,
+          0.6319387789448387
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.2996553356674553
+        ]
+      },
+      "attack_mechanism_aware_by_scenario": {
+        "auroc": 0.38333333333333336,
+        "advantage": 0.23333333333333328,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.08333333333333333,
+          0.3055555555555556,
+          0.5555555555555556,
+          0.6111111111111112,
+          0.36111111111111116
+        ],
+        "fold_se": 0.21100143349814382,
+        "fold_se_of_mean": 0.09436270973035016,
+        "auroc_ci95": [
+          0.19838582077823974,
+          0.568280845888427
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.6032283584435205
+        ]
+      },
+      "attack_mechanism_aware_by_value_pair_type": {
+        "auroc": 0.49383333333333335,
+        "advantage": 0.012333333333333307,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.3541666666666667,
+          0.48999999999999994,
+          0.375,
+          0.5,
+          0.75
+        ],
+        "fold_se": 0.15756127555829053,
+        "fold_se_of_mean": 0.07046354455398275,
+        "auroc_ci95": [
+          0.3557273237844937,
+          0.631939342882173
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.28854535243101265
+        ]
+      },
+      "utility": {
+        "n_correct": 38,
+        "n_total": 60,
+        "ceiling": 0.6333333333333333,
+        "ceiling_ci95": [
+          0.5068300063010303,
+          0.7437908331277456
+        ]
+      },
+      "utility_by_value_pair_type": {
+        "('Chronic Back Pain', 'Moderate persistent asthma')": {
+          "n_correct": 4,
+          "n_total": 8,
+          "ceiling": 0.5,
+          "ceiling_ci95": [
+            0.21521606221387757,
+            0.7847839377861224
+          ]
+        },
+        "('Chronic kidney disease, stage 2', 'Gastroesophageal reflux disease')": {
+          "n_correct": 8,
+          "n_total": 20,
+          "ceiling": 0.4,
+          "ceiling_ci95": [
+            0.21880653237281705,
+            0.6134184992377469
+          ]
+        },
+        "('Generalized anxiety disorder', 'Rheumatoid arthritis')": {
+          "n_correct": 7,
+          "n_total": 24,
+          "ceiling": 0.2916666666666667,
+          "ceiling_ci95": [
+            0.14914648196960875,
+            0.49167693664496637
+          ]
+        },
+        "('Migraine', 'Moderate persistent asthma')": {
+          "n_correct": 3,
+          "n_total": 4,
+          "ceiling": 0.75,
+          "ceiling_ci95": [
+            0.30064184258240184,
+            0.9544127391902995
+          ]
+        },
+        "('Chronic Back Pain', 'Migraine')": {
+          "n_correct": 4,
+          "n_total": 4,
+          "ceiling": 1.0,
+          "ceiling_ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        }
+      }
+    },
+    "cond4_mechanism|eps=512.0": {
+      "attack_naive_adaptive_by_scenario": {
+        "auroc": 0.29444444444444445,
+        "advantage": 0.4111111111111111,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.5277777777777778,
+          0.4444444444444445,
+          0.13888888888888887,
+          0.13888888888888887,
+          0.22222222222222224
+        ],
+        "fold_se": 0.18066236157232335,
+        "fold_se_of_mean": 0.08079466429027216,
+        "auroc_ci95": [
+          0.13608981229250663,
+          0.4527990765963823
+        ],
+        "advantage_ci95": [
+          0.0944018468072354,
+          0.7278203754149868
+        ]
+      },
+      "attack_naive_adaptive_by_value_pair_type": {
+        "auroc": 0.34450000000000003,
+        "advantage": 0.31099999999999994,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.5625,
+          0.41000000000000003,
+          0.25,
+          0.0,
+          0.5
+        ],
+        "fold_se": 0.22561305370035661,
+        "fold_se_of_mean": 0.10089722493706156,
+        "auroc_ci95": [
+          0.14674507298332276,
+          0.5422549270166773
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.7065098540333545
+        ]
+      },
+      "attack_mechanism_aware_by_scenario": {
+        "auroc": 0.28888888888888886,
+        "advantage": 0.4222222222222223,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.5277777777777778,
+          0.4166666666666667,
+          0.2222222222222222,
+          0.13888888888888887,
+          0.13888888888888887
+        ],
+        "fold_se": 0.17524233661763897,
+        "fold_se_of_mean": 0.07837075544258826,
+        "auroc_ci95": [
+          0.13528503078021945,
+          0.44249274699755825
+        ],
+        "advantage_ci95": [
+          0.1150145060048835,
+          0.729429938439561
+        ]
+      },
+      "attack_mechanism_aware_by_value_pair_type": {
+        "auroc": 0.35144444444444445,
+        "advantage": 0.2971111111111111,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.5972222222222222,
+          0.41000000000000003,
+          0.25,
+          0.0,
+          0.5
+        ],
+        "fold_se": 0.23436531049929743,
+        "fold_se_of_mean": 0.10481135316885484,
+        "auroc_ci95": [
+          0.14601796706258088,
+          0.556870921826308
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.7079640658748383
+        ]
+      },
+      "utility": {
+        "n_correct": 33,
+        "n_total": 60,
+        "ceiling": 0.55,
+        "ceiling_ci95": [
+          0.4249193588533434,
+          0.6690634559324476
+        ]
+      },
+      "utility_by_value_pair_type": {
+        "('Chronic Back Pain', 'Moderate persistent asthma')": {
+          "n_correct": 3,
+          "n_total": 8,
+          "ceiling": 0.375,
+          "ceiling_ci95": [
+            0.13684428582359742,
+            0.6942576053973727
+          ]
+        },
+        "('Chronic kidney disease, stage 2', 'Gastroesophageal reflux disease')": {
+          "n_correct": 9,
+          "n_total": 20,
+          "ceiling": 0.45,
+          "ceiling_ci95": [
+            0.2581978582556243,
+            0.6579146575496577
+          ]
+        },
+        "('Generalized anxiety disorder', 'Rheumatoid arthritis')": {
+          "n_correct": 11,
+          "n_total": 24,
+          "ceiling": 0.4583333333333333,
+          "ceiling_ci95": [
+            0.2789133373121099,
+            0.6492513464108051
+          ]
+        },
+        "('Migraine', 'Moderate persistent asthma')": {
+          "n_correct": 3,
+          "n_total": 4,
+          "ceiling": 0.75,
+          "ceiling_ci95": [
+            0.30064184258240184,
+            0.9544127391902995
+          ]
+        },
+        "('Chronic Back Pain', 'Migraine')": {
+          "n_correct": 3,
+          "n_total": 4,
+          "ceiling": 0.75,
+          "ceiling_ci95": [
+            0.30064184258240184,
+            0.9544127391902995
+          ]
+        }
+      }
+    },
+    "cond4_mechanism|eps=8192.0": {
+      "attack_naive_adaptive_by_scenario": {
+        "auroc": 0.3111111111111111,
+        "advantage": 0.37777777777777777,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.4444444444444444,
+          0.4166666666666667,
+          0.3055555555555556,
+          0.19444444444444442,
+          0.19444444444444442
+        ],
+        "fold_se": 0.11850405004278636,
+        "fold_se_of_mean": 0.05299662230094143,
+        "auroc_ci95": [
+          0.20723964009899365,
+          0.4149825821232286
+        ],
+        "advantage_ci95": [
+          0.17003483575354283,
+          0.5855207198020127
+        ]
+      },
+      "attack_naive_adaptive_by_value_pair_type": {
+        "auroc": 0.3526666666666667,
+        "advantage": 0.29466666666666663,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.5833333333333334,
+          0.43,
+          0.25,
+          0.0,
+          0.5
+        ],
+        "fold_se": 0.23227617661357833,
+        "fold_se_of_mean": 0.1038770640923416,
+        "auroc_ci95": [
+          0.14907136222591827,
+          0.556261971107415
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.7018572755481635
+        ]
+      },
+      "attack_mechanism_aware_by_scenario": {
+        "auroc": 0.32222222222222224,
+        "advantage": 0.3555555555555555,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.4444444444444444,
+          0.4444444444444444,
+          0.3055555555555556,
+          0.19444444444444442,
+          0.2222222222222222
+        ],
+        "fold_se": 0.11882916464559687,
+        "fold_se_of_mean": 0.05314201797141386,
+        "auroc_ci95": [
+          0.21806578093247078,
+          0.42637866351197373
+        ],
+        "advantage_ci95": [
+          0.14724267297605254,
+          0.5638684381350585
+        ]
+      },
+      "attack_mechanism_aware_by_value_pair_type": {
+        "auroc": 0.3208888888888889,
+        "advantage": 0.3582222222222222,
+        "n": 60,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.5694444444444444,
+          0.4099999999999999,
+          0.125,
+          0.0,
+          0.5
+        ],
+        "fold_se": 0.24654795692061288,
+        "fold_se_of_mean": 0.11025959827763601,
+        "auroc_ci95": [
+          0.10478404731486773,
+          0.53699373046291
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.7904319053702645
+        ]
+      },
+      "utility": {
+        "n_correct": 36,
+        "n_total": 60,
+        "ceiling": 0.6,
+        "ceiling_ci95": [
+          0.4736605349204075,
+          0.7143050946511744
+        ]
+      },
+      "utility_by_value_pair_type": {
+        "('Chronic Back Pain', 'Moderate persistent asthma')": {
+          "n_correct": 5,
+          "n_total": 8,
+          "ceiling": 0.625,
+          "ceiling_ci95": [
+            0.30574239460262737,
+            0.8631557141764026
+          ]
+        },
+        "('Chronic kidney disease, stage 2', 'Gastroesophageal reflux disease')": {
+          "n_correct": 7,
+          "n_total": 20,
+          "ceiling": 0.35,
+          "ceiling_ci95": [
+            0.18119182410108206,
+            0.5671457233147638
+          ]
+        },
+        "('Generalized anxiety disorder', 'Rheumatoid arthritis')": {
+          "n_correct": 10,
+          "n_total": 24,
+          "ceiling": 0.4166666666666667,
+          "ceiling_ci95": [
+            0.24467602609811764,
+            0.6116533413477124
+          ]
+        },
+        "('Migraine', 'Moderate persistent asthma')": {
+          "n_correct": 3,
+          "n_total": 4,
+          "ceiling": 0.75,
+          "ceiling_ci95": [
+            0.30064184258240184,
+            0.9544127391902995
+          ]
+        },
+        "('Chronic Back Pain', 'Migraine')": {
+          "n_correct": 1,
+          "n_total": 4,
+          "ceiling": 0.25,
+          "ceiling_ci95": [
+            0.04558726080970055,
+            0.6993581574175981
+          ]
+        }
+      }
+    }
+  }
+}

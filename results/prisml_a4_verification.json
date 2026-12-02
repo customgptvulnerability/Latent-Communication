@@ -1,0 +1,300 @@
+{
+  "construction_cited": "Luo et al., 'Shadow in the Cache', NDSS 2026, arXiv:2508.09442v4, Eq. 9: K' = S P^ (K + A) M",
+  "block_size_b": 16,
+  "per_model": {
+    "qwen3_32b": {
+      "head_dim_real": 128,
+      "upstream290": {
+        "matches_saved_file": true,
+        "n_pairs_total": 290,
+        "n_tied": 26,
+        "tied_fraction": 0.0896551724137931,
+        "n_usable": 264,
+        "plaintext_correct": 264,
+        "block_rounded_correct": 252,
+        "sign_rule_equals_cv_prediction_plaintext": true,
+        "n_groups_connected_components": 181,
+        "n_groups_scenario_id_only": 193,
+        "plaintext_all_groups_correct": true,
+        "exact_lower_bound_95_two_sided_all_groups_correct": 0.9798257301870499,
+        "shape_check_distinct_lengths": 62,
+        "shape_check_length_range": [
+          56,
+          118
+        ],
+        "shape_preserved": true,
+        "equivalence_saved": [
+          {
+            "margin": 0.1,
+            "mean_paired_diff": 0.045454545454545456,
+            "ci90": [
+              0.02858403193884977,
+              0.07154878283351991
+            ],
+            "power": 0.970322433524826,
+            "verdict": "Confirmed",
+            "method": "wilson_on_error_rate"
+          },
+          {
+            "margin": 0.05,
+            "mean_paired_diff": 0.045454545454545456,
+            "ci90": [
+              0.02858403193884977,
+              0.07154878283351991
+            ],
+            "power": 0.08587289449664592,
+            "verdict": "Underpowered",
+            "method": "wilson_on_error_rate"
+          }
+        ]
+      },
+      "485": {
+        "matches_saved_file": true,
+        "n_pairs_total": 159,
+        "n_tied": 13,
+        "tied_fraction": 0.08176100628930817,
+        "n_usable": 146,
+        "plaintext_correct": 146,
+        "block_rounded_correct": 142,
+        "sign_rule_equals_cv_prediction_plaintext": true,
+        "n_groups_connected_components": 105,
+        "n_groups_scenario_id_only": 109,
+        "plaintext_all_groups_correct": true,
+        "exact_lower_bound_95_two_sided_all_groups_correct": 0.9654777858734943,
+        "shape_check_distinct_lengths": 60,
+        "shape_check_length_range": [
+          56,
+          118
+        ],
+        "shape_preserved": true,
+        "equivalence_saved": [
+          {
+            "margin": 0.1,
+            "mean_paired_diff": 0.0273972602739726,
+            "ci90": [
+              0.012357202453810404,
+              0.05963735862735628
+            ],
+            "power": 0.9906368896810942,
+            "verdict": "Confirmed",
+            "method": "wilson_on_error_rate"
+          },
+          {
+            "margin": 0.05,
+            "mean_paired_diff": 0.0273972602739726,
+            "ci90": [
+              0.012357202453810404,
+              0.05963735862735628
+            ],
+            "power": 0.3004103709405172,
+            "verdict": "Underpowered",
+            "method": "wilson_on_error_rate"
+          }
+        ]
+      },
+      "power_at_290_gap": {
+        "gap": 0.045454545454545456,
+        "upstream290_n264_margin0.1": 0.970322433524826,
+        "upstream290_n264_margin0.05": 0.08587289449664592,
+        "485_n146_margin0.1": 0.786661988791812,
+        "485_n146_margin0.05": 0.07248863488959173
+      }
+    },
+    "gemma3_27b": {
+      "head_dim_real": 128,
+      "upstream290": {
+        "matches_saved_file": true,
+        "n_pairs_total": 290,
+        "n_tied": 26,
+        "tied_fraction": 0.0896551724137931,
+        "n_usable": 264,
+        "plaintext_correct": 264,
+        "block_rounded_correct": 239,
+        "sign_rule_equals_cv_prediction_plaintext": true,
+        "n_groups_connected_components": 181,
+        "n_groups_scenario_id_only": 193,
+        "plaintext_all_groups_correct": true,
+        "exact_lower_bound_95_two_sided_all_groups_correct": 0.9798257301870499,
+        "shape_check_distinct_lengths": 57,
+        "shape_check_length_range": [
+          60,
+          119
+        ],
+        "shape_preserved": true,
+        "equivalence_saved": [
+          {
+            "margin": 0.1,
+            "mean_paired_diff": 0.0946969696969697,
+            "ci90": [
+              0.06903120400106996,
+              0.128587222504293
+            ],
+            "power": 0.082083291504578,
+            "verdict": "Underpowered",
+            "method": "wilson_on_error_rate"
+          },
+          {
+            "margin": 0.05,
+            "mean_paired_diff": 0.0946969696969697,
+            "ci90": [
+              0.06903120400106996,
+              0.128587222504293
+            ],
+            "power": 0.00010576612215640324,
+            "verdict": "Refuted",
+            "method": "wilson_on_error_rate"
+          }
+        ]
+      },
+      "485": {
+        "matches_saved_file": true,
+        "n_pairs_total": 159,
+        "n_tied": 13,
+        "tied_fraction": 0.08176100628930817,
+        "n_usable": 146,
+        "plaintext_correct": 146,
+        "block_rounded_correct": 134,
+        "sign_rule_equals_cv_prediction_plaintext": true,
+        "n_groups_connected_components": 105,
+        "n_groups_scenario_id_only": 109,
+        "plaintext_all_groups_correct": true,
+        "exact_lower_bound_95_two_sided_all_groups_correct": 0.9654777858734943,
+        "shape_check_distinct_lengths": 52,
+        "shape_check_length_range": [
+          60,
+          119
+        ],
+        "shape_preserved": true,
+        "equivalence_saved": [
+          {
+            "margin": 0.1,
+            "mean_paired_diff": 0.0821917808219178,
+            "ci90": [
+              0.05197235690720182,
+              0.1276170376718006
+            ],
+            "power": 0.15544726956390276,
+            "verdict": "Underpowered",
+            "method": "wilson_on_error_rate"
+          },
+          {
+            "margin": 0.05,
+            "mean_paired_diff": 0.0821917808219178,
+            "ci90": [
+              0.05197235690720182,
+              0.1276170376718006
+            ],
+            "power": 0.00324874479449333,
+            "verdict": "Refuted",
+            "method": "wilson_on_error_rate"
+          }
+        ]
+      },
+      "power_at_290_gap": {
+        "gap": 0.0946969696969697,
+        "upstream290_n264_margin0.1": 0.082083291504578,
+        "upstream290_n264_margin0.05": 0.00010576612215640324,
+        "485_n146_margin0.1": 0.07123838874043703,
+        "485_n146_margin0.05": 0.0010738303590128173
+      }
+    },
+    "llama33_70b": {
+      "head_dim_real": 128,
+      "upstream290": {
+        "matches_saved_file": true,
+        "n_pairs_total": 290,
+        "n_tied": 57,
+        "tied_fraction": 0.19655172413793104,
+        "n_usable": 233,
+        "plaintext_correct": 233,
+        "block_rounded_correct": 213,
+        "sign_rule_equals_cv_prediction_plaintext": true,
+        "n_groups_connected_components": 170,
+        "n_groups_scenario_id_only": 179,
+        "plaintext_all_groups_correct": true,
+        "exact_lower_bound_95_two_sided_all_groups_correct": 0.9785344450190554,
+        "shape_check_distinct_lengths": 55,
+        "shape_check_length_range": [
+          56,
+          111
+        ],
+        "shape_preserved": true,
+        "equivalence_saved": [
+          {
+            "margin": 0.1,
+            "mean_paired_diff": 0.08583690987124463,
+            "ci90": [
+              0.060203040230680946,
+              0.1209803851823945
+            ],
+            "power": 0.161097553558529,
+            "verdict": "Underpowered",
+            "method": "wilson_on_error_rate"
+          },
+          {
+            "margin": 0.05,
+            "mean_paired_diff": 0.08583690987124463,
+            "ci90": [
+              0.060203040230680946,
+              0.1209803851823945
+            ],
+            "power": 0.000613190508091721,
+            "verdict": "Refuted",
+            "method": "wilson_on_error_rate"
+          }
+        ]
+      },
+      "485": {
+        "matches_saved_file": true,
+        "n_pairs_total": 159,
+        "n_tied": 32,
+        "tied_fraction": 0.20125786163522014,
+        "n_usable": 127,
+        "plaintext_correct": 127,
+        "block_rounded_correct": 114,
+        "sign_rule_equals_cv_prediction_plaintext": true,
+        "n_groups_connected_components": 96,
+        "n_groups_scenario_id_only": 100,
+        "plaintext_all_groups_correct": true,
+        "exact_lower_bound_95_two_sided_all_groups_correct": 0.9623030783764125,
+        "shape_check_distinct_lengths": 53,
+        "shape_check_length_range": [
+          56,
+          111
+        ],
+        "shape_preserved": true,
+        "equivalence_saved": [
+          {
+            "margin": 0.1,
+            "mean_paired_diff": 0.10236220472440945,
+            "ci90": [
+              0.06609595744238243,
+              0.1552200916771554
+            ],
+            "power": 0.043093146290707984,
+            "verdict": "Underpowered",
+            "method": "wilson_on_error_rate"
+          },
+          {
+            "margin": 0.05,
+            "mean_paired_diff": 0.10236220472440945,
+            "ci90": [
+              0.06609595744238243,
+              0.1552200916771554
+            ],
+            "power": 0.0008756694823618405,
+            "verdict": "Refuted",
+            "method": "wilson_on_error_rate"
+          }
+        ]
+      },
+      "power_at_290_gap": {
+        "gap": 0.08583690987124463,
+        "upstream290_n233_margin0.1": 0.161097553558529,
+        "upstream290_n233_margin0.05": 0.000613190508091721,
+        "485_n127_margin0.1": 0.1166422551713664,
+        "485_n127_margin0.05": 0.0032484081358197803
+      }
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "check": "gate3r_stage4_pilot_qwen3_32b",
+  "domain": "legal_lenmatched",
+  "smoke": false,
+  "extend": true,
+  "model_id": "Qwen/Qwen3-32B",
+  "model_revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "n_pilot_pairs": 30,
+  "eps_grid": [
+    32.0,
+    128.0,
+    512.0,
+    2048.0,
+    8192.0
+  ],
+  "timestamp_utc": "2026-09-18T04:13:47Z",
+  "frontier": {
+    "cond4_mechanism|eps=8192.0": {
+      "attack_naive_adaptive_by_scenario": {
+        "auroc": 0.48787524518993053,
+        "advantage": 0.024249509620138943,
+        "n": 652,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.48576675849403117,
+          0.43195266272189353,
+          0.5204733727810651,
+          0.48000000000000004,
+          0.5211834319526627
+        ],
+        "fold_se": 0.03662606196655478,
+        "fold_se_of_mean": 0.016379672861067222,
+        "auroc_ci95": [
+          0.45577167630369064,
+          0.5199788140761704
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.08845664739261871
+        ]
+      },
+      "attack_naive_adaptive_by_value_pair_type": {
+        "auroc": 0.47740972550516325,
+        "advantage": 0.0451805489896735,
+        "n": 652,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.4973469387755102,
+          0.44329660238751145,
+          0.4495884773662551,
+          0.5501730103806228,
+          0.44664359861591696
+        ],
+        "fold_se": 0.04630407562911324,
+        "fold_se_of_mean": 0.02070781214839771,
+        "auroc_ci95": [
+          0.43682315949568273,
+          0.5179962915146438
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.12635368100863453
+        ]
+      },
+      "attack_mechanism_aware_by_scenario": {
+        "auroc": 0.4884073440157356,
+        "advantage": 0.0231853119685288,
+        "n": 652,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.48393021120293844,
+          0.42982248520710054,
+          0.5136094674556213,
+          0.47739644970414197,
+          0.5372781065088758
+        ],
+        "fold_se": 0.040610862604518655,
+        "fold_se_of_mean": 0.018161729881721572,
+        "auroc_ci95": [
+          0.45281100755061643,
+          0.5240036804808548
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.09437798489876714
+        ]
+      },
+      "attack_mechanism_aware_by_value_pair_type": {
+        "auroc": 0.47720622720920974,
+        "advantage": 0.04558754558158051,
+        "n": 652,
+        "n_folds": 5,
+        "fold_auroc_values": [
+          0.4971428571428571,
+          0.44329660238751145,
+          0.4451303155006859,
+          0.5513264129181085,
+          0.4491349480968858
+        ],
+        "fold_se": 0.04705845997564144,
+        "fold_se_of_mean": 0.02104518308439747,
+        "auroc_ci95": [
+          0.4359584263157391,
+          0.5184540281026804
+        ],
+        "advantage_ci95": [
+          0.0,
+          0.12808314736852178
+        ]
+      },
+      "utility": {
+        "n_correct": 470,
+        "n_total": 652,
+        "ceiling": 0.7208588957055214,
+        "ceiling_ci95": [
+          0.6852099558069578,
+          0.7539205628977748
+        ]
+      },
+      "utility_by_value_pair_type": {
+        "('Criminal Defense', 'Personal Injury')": {
+          "n_correct": 85,
+          "n_total": 132,
+          "ceiling": 0.6439393939393939,
+          "ceiling_ci95": [
+            0.5592437777880145,
+            0.7204940896487498
+          ]
+        },
+        "('Employment', 'Immigration')": {
+          "n_correct": 68,
+          "n_total": 102,
+          "ceiling": 0.6666666666666666,
+          "ceiling_ci95": [
+            0.5706063272058552,
+            0.7506288520786568
+          ]
+        },
+        "('Divorce', 'Personal Injury')": {
+          "n_correct": 68,
+          "n_total": 90,
+          "ceiling": 0.7555555555555555,
+          "ceiling_ci95": [
+            0.6575162887069911,
+            0.8326721693379086
+          ]
+        },
+        "('Corporate', 'Immigration')": {
+          "n_correct": 112,
+          "n_total": 140,
+          "ceiling": 0.8,
+          "ceiling_ci95": [
+            0.7261308550867984,
+            0.8578454246915539
+          ]
+        },
+        "('Criminal Defense', 'Divorce')": {
+          "n_correct": 68,
+          "n_total": 108,
+          "ceiling": 0.6296296296296297,
+          "ceiling_ci95": [
+            0.5355697359856005,
+            0.7147846522282552
+          ]
+        },
+        "('Corporate', 'Employment')": {
+          "n_correct": 58,
+          "n_total": 80,
+          "ceiling": 0.725,
+          "ceiling_ci95": [
+            0.6185594135898548,
+            0.810822428119158
+          ]
+        }
+      }
+    }
+  }
+}

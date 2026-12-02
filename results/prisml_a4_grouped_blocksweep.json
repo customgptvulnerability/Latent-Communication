@@ -1,0 +1,2605 @@
+{
+  "method": "PRISM-L A4 -- (1) intervals under the project's connected-component grouping, and",
+  "blocks": [
+    16,
+    32,
+    64
+  ],
+  "primary_block": 16,
+  "margins_primary_first": [
+    0.05,
+    0.1
+  ],
+  "n_boot": 1000,
+  "boot_seed": 42,
+  "per_model": {
+    "qwen3_32b": {
+      "upstream290": {
+        "n_pairs_usable": 264,
+        "n_groups_cc": 181,
+        "tied_fraction": 0.0896551724137931,
+        "n_tied": 26,
+        "n_pairs_total": 290,
+        "plaintext": {
+          "n_correct": 264,
+          "accuracy": 1.0,
+          "all_groups_correct": true,
+          "exact_lower_bound_95_two_sided": 0.9798257301870499,
+          "old_wilson_ci95_pairs": [
+            0.9856571944014672,
+            1.0
+          ]
+        },
+        "by_block": {
+          "16": {
+            "primary_cc_folds": {
+              "n_correct": 252,
+              "accuracy": 0.9545454545454546,
+              "ci95_group_bootstrap": [
+                0.9236363636363636,
+                0.9813432835820896
+              ],
+              "ci95_old_wilson_pairs": [
+                0.9222419881876257,
+                0.9738100067227989
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.045454545454545414,
+                  "ci90_group_bootstrap": [
+                    0.023157147295078284,
+                    0.0728804042672656
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.02858403193884977,
+                    0.07154878283351991
+                  ],
+                  "power_n_groups": 0.07670413488153122,
+                  "power_n_pairs": 0.08587289449664631,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Underpowered",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.02264150943396226,
+                    0.07114698524078106
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.045454545454545414,
+                  "ci90_group_bootstrap": [
+                    0.023157147295078284,
+                    0.0728804042672656
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.02858403193884977,
+                    0.07154878283351991
+                  ],
+                  "power_n_groups": 0.875707705728094,
+                  "power_n_pairs": 0.9703224335248263,
+                  "verdict_new": "Confirmed",
+                  "verdict_old_wilson": "Confirmed",
+                  "verdict_over_20_seeds": {
+                    "Confirmed": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.02264150943396226,
+                    0.07114698524078106
+                  ],
+                  "verdict_10000_resamples": "Confirmed"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 252,
+              "accuracy": 0.9545454545454546,
+              "ci95_group_bootstrap": [
+                0.9236363636363636,
+                0.9813432835820896
+              ],
+              "ci95_old_wilson_pairs": [
+                0.9222419881876257,
+                0.9738100067227989
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.045454545454545414,
+                  "ci90_group_bootstrap": [
+                    0.023157147295078284,
+                    0.0728804042672656
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.02858403193884977,
+                    0.07154878283351991
+                  ],
+                  "power_n_groups": 0.07670413488153122,
+                  "power_n_pairs": 0.08587289449664631,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Underpowered",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.02264150943396226,
+                    0.07114698524078106
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.045454545454545414,
+                  "ci90_group_bootstrap": [
+                    0.023157147295078284,
+                    0.0728804042672656
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.02858403193884977,
+                    0.07154878283351991
+                  ],
+                  "power_n_groups": 0.875707705728094,
+                  "power_n_pairs": 0.9703224335248263,
+                  "verdict_new": "Confirmed",
+                  "verdict_old_wilson": "Confirmed",
+                  "verdict_over_20_seeds": {
+                    "Confirmed": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.02264150943396226,
+                    0.07114698524078106
+                  ],
+                  "verdict_10000_resamples": "Confirmed"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 71,
+            "shape_preserved_eq9": true
+          },
+          "32": {
+            "primary_cc_folds": {
+              "n_correct": 223,
+              "accuracy": 0.8446969696969697,
+              "ci95_group_bootstrap": [
+                0.7969301934398654,
+                0.8848994138022915
+              ],
+              "ci95_old_wilson_pairs": [
+                0.7960954146309183,
+                0.8834106815094871
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.15530303030303028,
+                  "ci90_group_bootstrap": [
+                    0.1210767983490566,
+                    0.1932242198100407
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.12215016400123332,
+                    0.1954505538678137
+                  ],
+                  "power_n_groups": 4.7596441055119953e-07,
+                  "power_n_pairs": 5.524850188454167e-09,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.11885245901639341,
+                    0.19354838709677424
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.15530303030303028,
+                  "ci90_group_bootstrap": [
+                    0.1210767983490566,
+                    0.1932242198100407
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.12215016400123332,
+                    0.1954505538678137
+                  ],
+                  "power_n_groups": 0.00031686028862631943,
+                  "power_n_pairs": 6.0661107866288866e-05,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.11885245901639341,
+                    0.19354838709677424
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 223,
+              "accuracy": 0.8446969696969697,
+              "ci95_group_bootstrap": [
+                0.7969301934398654,
+                0.8848994138022915
+              ],
+              "ci95_old_wilson_pairs": [
+                0.7960954146309183,
+                0.8834106815094871
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.15530303030303028,
+                  "ci90_group_bootstrap": [
+                    0.1210767983490566,
+                    0.1932242198100407
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.12215016400123332,
+                    0.1954505538678137
+                  ],
+                  "power_n_groups": 4.7596441055119953e-07,
+                  "power_n_pairs": 5.524850188454167e-09,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.11885245901639341,
+                    0.19354838709677424
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.15530303030303028,
+                  "ci90_group_bootstrap": [
+                    0.1210767983490566,
+                    0.1932242198100407
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.12215016400123332,
+                    0.1954505538678137
+                  ],
+                  "power_n_groups": 0.00031686028862631943,
+                  "power_n_pairs": 6.0661107866288866e-05,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.11885245901639341,
+                    0.19354838709677424
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 112,
+            "shape_preserved_eq9": true
+          },
+          "64": {
+            "primary_cc_folds": {
+              "n_correct": 188,
+              "accuracy": 0.7121212121212122,
+              "ci95_group_bootstrap": [
+                0.6472643469802812,
+                0.7683841476944925
+              ],
+              "ci95_old_wilson_pairs": [
+                0.6547686038252792,
+                0.7633889937995856
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "AMBIGUOUS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.28787878787878785,
+                  "ci90_group_bootstrap": [
+                    0.23877043354655297,
+                    0.3403703703703703
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.24437326031790224,
+                    0.3356887199092036
+                  ],
+                  "power_n_groups": 1.942890293094024e-15,
+                  "power_n_pairs": 0.0,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.23754789272030652,
+                    0.33999999999999997
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.28787878787878785,
+                  "ci90_group_bootstrap": [
+                    0.23877043354655297,
+                    0.3403703703703703
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.24437326031790224,
+                    0.3356887199092036
+                  ],
+                  "power_n_groups": 1.2571499397040498e-11,
+                  "power_n_pairs": 2.3869795029440866e-15,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.23754789272030652,
+                    0.33999999999999997
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 188,
+              "accuracy": 0.7121212121212122,
+              "ci95_group_bootstrap": [
+                0.6472643469802812,
+                0.7683841476944925
+              ],
+              "ci95_old_wilson_pairs": [
+                0.6547686038252792,
+                0.7633889937995856
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "AMBIGUOUS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.28787878787878785,
+                  "ci90_group_bootstrap": [
+                    0.23877043354655297,
+                    0.3403703703703703
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.24437326031790224,
+                    0.3356887199092036
+                  ],
+                  "power_n_groups": 1.942890293094024e-15,
+                  "power_n_pairs": 0.0,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.23754789272030652,
+                    0.33999999999999997
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.28787878787878785,
+                  "ci90_group_bootstrap": [
+                    0.23877043354655297,
+                    0.3403703703703703
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.24437326031790224,
+                    0.3356887199092036
+                  ],
+                  "power_n_groups": 1.2571499397040498e-11,
+                  "power_n_pairs": 2.3869795029440866e-15,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.23754789272030652,
+                    0.33999999999999997
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 192,
+            "shape_preserved_eq9": true
+          }
+        }
+      },
+      "485": {
+        "n_pairs_usable": 146,
+        "n_groups_cc": 105,
+        "tied_fraction": 0.08176100628930817,
+        "n_tied": 13,
+        "n_pairs_total": 159,
+        "plaintext": {
+          "n_correct": 146,
+          "accuracy": 1.0,
+          "all_groups_correct": true,
+          "exact_lower_bound_95_two_sided": 0.9654777858734943,
+          "old_wilson_ci95_pairs": [
+            0.9743622598797664,
+            1.0
+          ]
+        },
+        "by_block": {
+          "16": {
+            "primary_cc_folds": {
+              "n_correct": 142,
+              "accuracy": 0.9726027397260274,
+              "ci95_group_bootstrap": [
+                0.9337637969094923,
+                1.0
+              ],
+              "ci95_old_wilson_pairs": [
+                0.9316770969839958,
+                0.9892954500256466
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.0273972602739726,
+                  "ci90_group_bootstrap": [
+                    0.006367411110215271,
+                    0.05733629656784124
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.012357202453810404,
+                    0.05963735862735628
+                  ],
+                  "power_n_groups": 0.2184450714651795,
+                  "power_n_pairs": 0.3004103709405172,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Underpowered",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.006369426751592355,
+                    0.05733629656784109
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.0273972602739726,
+                  "ci90_group_bootstrap": [
+                    0.006367411110215271,
+                    0.05733629656784124
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.012357202453810404,
+                    0.05963735862735628
+                  ],
+                  "power_n_groups": 0.9375225258047428,
+                  "power_n_pairs": 0.9906368896810942,
+                  "verdict_new": "Confirmed",
+                  "verdict_old_wilson": "Confirmed",
+                  "verdict_over_20_seeds": {
+                    "Confirmed": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.006369426751592355,
+                    0.05733629656784109
+                  ],
+                  "verdict_10000_resamples": "Confirmed"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 142,
+              "accuracy": 0.9726027397260274,
+              "ci95_group_bootstrap": [
+                0.9337637969094923,
+                1.0
+              ],
+              "ci95_old_wilson_pairs": [
+                0.9316770969839958,
+                0.9892954500256466
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.0273972602739726,
+                  "ci90_group_bootstrap": [
+                    0.006367411110215271,
+                    0.05733629656784124
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.012357202453810404,
+                    0.05963735862735628
+                  ],
+                  "power_n_groups": 0.2184450714651795,
+                  "power_n_pairs": 0.3004103709405172,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Underpowered",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.006369426751592355,
+                    0.05733629656784109
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.0273972602739726,
+                  "ci90_group_bootstrap": [
+                    0.006367411110215271,
+                    0.05733629656784124
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.012357202453810404,
+                    0.05963735862735628
+                  ],
+                  "power_n_groups": 0.9375225258047428,
+                  "power_n_pairs": 0.9906368896810942,
+                  "verdict_new": "Confirmed",
+                  "verdict_old_wilson": "Confirmed",
+                  "verdict_over_20_seeds": {
+                    "Confirmed": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.006369426751592355,
+                    0.05733629656784109
+                  ],
+                  "verdict_10000_resamples": "Confirmed"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 37,
+            "shape_preserved_eq9": true
+          },
+          "32": {
+            "primary_cc_folds": {
+              "n_correct": 124,
+              "accuracy": 0.8493150684931506,
+              "ci95_group_bootstrap": [
+                0.7870745272525028,
+                0.9058188405797102
+              ],
+              "ci95_old_wilson_pairs": [
+                0.7823827384321859,
+                0.8983361006618974
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.15068493150684936,
+                  "ci90_group_bootstrap": [
+                    0.10317400518012719,
+                    0.20138888888888884
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.10836644811457863,
+                    0.20571648833671846
+                  ],
+                  "power_n_groups": 5.092573721809934e-05,
+                  "power_n_pairs": 5.3406682315459975e-06,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.1021897810218978,
+                    0.19999999999999996
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.15068493150684936,
+                  "ci90_group_bootstrap": [
+                    0.10317400518012719,
+                    0.20138888888888884
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.10836644811457863,
+                    0.20571648833671846
+                  ],
+                  "power_n_groups": 0.002318113160442725,
+                  "power_n_pairs": 0.0009960165057396608,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 2,
+                    "Refuted": 18
+                  },
+                  "ci90_10000_resamples": [
+                    0.1021897810218978,
+                    0.19999999999999996
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 124,
+              "accuracy": 0.8493150684931506,
+              "ci95_group_bootstrap": [
+                0.7870745272525028,
+                0.9058188405797102
+              ],
+              "ci95_old_wilson_pairs": [
+                0.7823827384321859,
+                0.8983361006618974
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.15068493150684936,
+                  "ci90_group_bootstrap": [
+                    0.10317400518012719,
+                    0.20138888888888884
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.10836644811457863,
+                    0.20571648833671846
+                  ],
+                  "power_n_groups": 5.092573721809934e-05,
+                  "power_n_pairs": 5.3406682315459975e-06,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.1021897810218978,
+                    0.19999999999999996
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.15068493150684936,
+                  "ci90_group_bootstrap": [
+                    0.10317400518012719,
+                    0.20138888888888884
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.10836644811457863,
+                    0.20571648833671846
+                  ],
+                  "power_n_groups": 0.002318113160442725,
+                  "power_n_pairs": 0.0009960165057396608,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 2,
+                    "Refuted": 18
+                  },
+                  "ci90_10000_resamples": [
+                    0.1021897810218978,
+                    0.19999999999999996
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 63,
+            "shape_preserved_eq9": true
+          },
+          "64": {
+            "primary_cc_folds": {
+              "n_correct": 103,
+              "accuracy": 0.7054794520547946,
+              "ci95_group_bootstrap": [
+                0.6190319548872181,
+                0.785234899328859
+              ],
+              "ci95_old_wilson_pairs": [
+                0.6270355017596728,
+                0.7733873447662586
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "AMBIGUOUS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.29452054794520544,
+                  "ci90_group_bootstrap": [
+                    0.22376753681101505,
+                    0.36601307189542487
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.23665651388150255,
+                    0.3598628605016134
+                  ],
+                  "power_n_groups": 1.657020076706317e-10,
+                  "power_n_pairs": 1.8207657603852567e-13,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.22758620689655173,
+                    0.363013698630137
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.29452054794520544,
+                  "ci90_group_bootstrap": [
+                    0.22376753681101505,
+                    0.36601307189542487
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.23665651388150255,
+                    0.3598628605016134
+                  ],
+                  "power_n_groups": 2.4424058497896084e-08,
+                  "power_n_pairs": 2.2019935874695307e-10,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.22758620689655173,
+                    0.363013698630137
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 103,
+              "accuracy": 0.7054794520547946,
+              "ci95_group_bootstrap": [
+                0.6190319548872181,
+                0.785234899328859
+              ],
+              "ci95_old_wilson_pairs": [
+                0.6270355017596728,
+                0.7733873447662586
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "AMBIGUOUS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.29452054794520544,
+                  "ci90_group_bootstrap": [
+                    0.22376753681101505,
+                    0.36601307189542487
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.23665651388150255,
+                    0.3598628605016134
+                  ],
+                  "power_n_groups": 1.657020076706317e-10,
+                  "power_n_pairs": 1.8207657603852567e-13,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.22758620689655173,
+                    0.363013698630137
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.29452054794520544,
+                  "ci90_group_bootstrap": [
+                    0.22376753681101505,
+                    0.36601307189542487
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.23665651388150255,
+                    0.3598628605016134
+                  ],
+                  "power_n_groups": 2.4424058497896084e-08,
+                  "power_n_pairs": 2.2019935874695307e-10,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.22758620689655173,
+                    0.363013698630137
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 110,
+            "shape_preserved_eq9": true
+          }
+        }
+      }
+    },
+    "gemma3_27b": {
+      "upstream290": {
+        "n_pairs_usable": 264,
+        "n_groups_cc": 181,
+        "tied_fraction": 0.0896551724137931,
+        "n_tied": 26,
+        "n_pairs_total": 290,
+        "plaintext": {
+          "n_correct": 264,
+          "accuracy": 1.0,
+          "all_groups_correct": true,
+          "exact_lower_bound_95_two_sided": 0.9798257301870499,
+          "old_wilson_ci95_pairs": [
+            0.9856571944014672,
+            1.0
+          ]
+        },
+        "by_block": {
+          "16": {
+            "primary_cc_folds": {
+              "n_correct": 239,
+              "accuracy": 0.9053030303030303,
+              "ci95_group_bootstrap": [
+                0.8687182483235115,
+                0.9387089725099428
+              ],
+              "ci95_old_wilson_pairs": [
+                0.8639455939187828,
+                0.9350341015430124
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.09469696969696972,
+                  "ci90_group_bootstrap": [
+                    0.06639476102941176,
+                    0.12595730155774842
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.06903120400106996,
+                    0.128587222504293
+                  ],
+                  "power_n_groups": 0.0005222804911123591,
+                  "power_n_pairs": 0.00010576612215640324,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.06521739130434778,
+                    0.1254612546125461
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.09469696969696972,
+                  "ci90_group_bootstrap": [
+                    0.06639476102941176,
+                    0.12595730155774842
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.06903120400106996,
+                    0.128587222504293
+                  ],
+                  "power_n_groups": 0.07467850538923637,
+                  "power_n_pairs": 0.08208329150457777,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Underpowered",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.06521739130434778,
+                    0.1254612546125461
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 239,
+              "accuracy": 0.9053030303030303,
+              "ci95_group_bootstrap": [
+                0.8687182483235115,
+                0.9387089725099428
+              ],
+              "ci95_old_wilson_pairs": [
+                0.8639455939187828,
+                0.9350341015430124
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.09469696969696972,
+                  "ci90_group_bootstrap": [
+                    0.06639476102941176,
+                    0.12595730155774842
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.06903120400106996,
+                    0.128587222504293
+                  ],
+                  "power_n_groups": 0.0005222804911123591,
+                  "power_n_pairs": 0.00010576612215640324,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.06521739130434778,
+                    0.1254612546125461
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.09469696969696972,
+                  "ci90_group_bootstrap": [
+                    0.06639476102941176,
+                    0.12595730155774842
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.06903120400106996,
+                    0.128587222504293
+                  ],
+                  "power_n_groups": 0.07467850538923637,
+                  "power_n_pairs": 0.08208329150457777,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Underpowered",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.06521739130434778,
+                    0.1254612546125461
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 64,
+            "shape_preserved_eq9": true
+          },
+          "32": {
+            "primary_cc_folds": {
+              "n_correct": 223,
+              "accuracy": 0.8446969696969697,
+              "ci95_group_bootstrap": [
+                0.7984300063342684,
+                0.8864536830357143
+              ],
+              "ci95_old_wilson_pairs": [
+                0.7960954146309183,
+                0.8834106815094871
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.15530303030303028,
+                  "ci90_group_bootstrap": [
+                    0.1207320187260604,
+                    0.1948575865364196
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.12215016400123332,
+                    0.1954505538678137
+                  ],
+                  "power_n_groups": 4.7596441055119953e-07,
+                  "power_n_pairs": 5.524850188454167e-09,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.11923076923076925,
+                    0.19259259259259254
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.15530303030303028,
+                  "ci90_group_bootstrap": [
+                    0.1207320187260604,
+                    0.1948575865364196
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.12215016400123332,
+                    0.1954505538678137
+                  ],
+                  "power_n_groups": 0.00031686028862631943,
+                  "power_n_pairs": 6.0661107866288866e-05,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.11923076923076925,
+                    0.19259259259259254
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 223,
+              "accuracy": 0.8446969696969697,
+              "ci95_group_bootstrap": [
+                0.7984300063342684,
+                0.8864536830357143
+              ],
+              "ci95_old_wilson_pairs": [
+                0.7960954146309183,
+                0.8834106815094871
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.15530303030303028,
+                  "ci90_group_bootstrap": [
+                    0.1207320187260604,
+                    0.1948575865364196
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.12215016400123332,
+                    0.1954505538678137
+                  ],
+                  "power_n_groups": 4.7596441055119953e-07,
+                  "power_n_pairs": 5.524850188454167e-09,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.11923076923076925,
+                    0.19259259259259254
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.15530303030303028,
+                  "ci90_group_bootstrap": [
+                    0.1207320187260604,
+                    0.1948575865364196
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.12215016400123332,
+                    0.1954505538678137
+                  ],
+                  "power_n_groups": 0.00031686028862631943,
+                  "power_n_pairs": 6.0661107866288866e-05,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.11923076923076925,
+                    0.19259259259259254
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 111,
+            "shape_preserved_eq9": true
+          },
+          "64": {
+            "primary_cc_folds": {
+              "n_correct": 185,
+              "accuracy": 0.7007575757575758,
+              "ci95_group_bootstrap": [
+                0.6356581301195744,
+                0.7606201737451738
+              ],
+              "ci95_old_wilson_pairs": [
+                0.6429607041203702,
+                0.7527955936317341
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "AMBIGUOUS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.2992424242424242,
+                  "ci90_group_bootstrap": [
+                    0.25,
+                    0.3548503973819542
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.25510846466178533,
+                    0.34745019519601134
+                  ],
+                  "power_n_groups": 2.7755575615628914e-16,
+                  "power_n_pairs": 0.0,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.2471910112359551,
+                    0.3522290209790209
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.2992424242424242,
+                  "ci90_group_bootstrap": [
+                    0.25,
+                    0.3548503973819542
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.25510846466178533,
+                    0.34745019519601134
+                  ],
+                  "power_n_groups": 2.0846657733386564e-12,
+                  "power_n_pairs": 1.6653345369377348e-16,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.2471910112359551,
+                    0.3522290209790209
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 185,
+              "accuracy": 0.7007575757575758,
+              "ci95_group_bootstrap": [
+                0.6356581301195744,
+                0.7606201737451738
+              ],
+              "ci95_old_wilson_pairs": [
+                0.6429607041203702,
+                0.7527955936317341
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "AMBIGUOUS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.2992424242424242,
+                  "ci90_group_bootstrap": [
+                    0.25,
+                    0.3548503973819542
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.25510846466178533,
+                    0.34745019519601134
+                  ],
+                  "power_n_groups": 2.7755575615628914e-16,
+                  "power_n_pairs": 0.0,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.2471910112359551,
+                    0.3522290209790209
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.2992424242424242,
+                  "ci90_group_bootstrap": [
+                    0.25,
+                    0.3548503973819542
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.25510846466178533,
+                    0.34745019519601134
+                  ],
+                  "power_n_groups": 2.0846657733386564e-12,
+                  "power_n_pairs": 1.6653345369377348e-16,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.2471910112359551,
+                    0.3522290209790209
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 195,
+            "shape_preserved_eq9": true
+          }
+        }
+      },
+      "485": {
+        "n_pairs_usable": 146,
+        "n_groups_cc": 105,
+        "tied_fraction": 0.08176100628930817,
+        "n_tied": 13,
+        "n_pairs_total": 159,
+        "plaintext": {
+          "n_correct": 146,
+          "accuracy": 1.0,
+          "all_groups_correct": true,
+          "exact_lower_bound_95_two_sided": 0.9654777858734943,
+          "old_wilson_ci95_pairs": [
+            0.9743622598797664,
+            1.0
+          ]
+        },
+        "by_block": {
+          "16": {
+            "primary_cc_folds": {
+              "n_correct": 134,
+              "accuracy": 0.9178082191780822,
+              "ci95_group_bootstrap": [
+                0.8724616814801378,
+                0.9589179933358015
+              ],
+              "ci95_old_wilson_pairs": [
+                0.8618333782636683,
+                0.9523597430057255
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.0821917808219178,
+                  "ci90_group_bootstrap": [
+                    0.04696420581655485,
+                    0.12080536912751683
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.05197235690720182,
+                    0.1276170376718006
+                  ],
+                  "power_n_groups": 0.006099160987856844,
+                  "power_n_pairs": 0.00324874479449333,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.046979865771812124,
+                    0.11971830985915488
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.0821917808219178,
+                  "ci90_group_bootstrap": [
+                    0.04696420581655485,
+                    0.12080536912751683
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.05197235690720182,
+                    0.1276170376718006
+                  ],
+                  "power_n_groups": 0.12873404736169897,
+                  "power_n_pairs": 0.15544726956390276,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Underpowered",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.046979865771812124,
+                    0.11971830985915488
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 134,
+              "accuracy": 0.9178082191780822,
+              "ci95_group_bootstrap": [
+                0.8724616814801378,
+                0.9589179933358015
+              ],
+              "ci95_old_wilson_pairs": [
+                0.8618333782636683,
+                0.9523597430057255
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.0821917808219178,
+                  "ci90_group_bootstrap": [
+                    0.04696420581655485,
+                    0.12080536912751683
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.05197235690720182,
+                    0.1276170376718006
+                  ],
+                  "power_n_groups": 0.006099160987856844,
+                  "power_n_pairs": 0.00324874479449333,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.046979865771812124,
+                    0.11971830985915488
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.0821917808219178,
+                  "ci90_group_bootstrap": [
+                    0.04696420581655485,
+                    0.12080536912751683
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.05197235690720182,
+                    0.1276170376718006
+                  ],
+                  "power_n_groups": 0.12873404736169897,
+                  "power_n_pairs": 0.15544726956390276,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Underpowered",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.046979865771812124,
+                    0.11971830985915488
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 35,
+            "shape_preserved_eq9": true
+          },
+          "32": {
+            "primary_cc_folds": {
+              "n_correct": 124,
+              "accuracy": 0.8493150684931506,
+              "ci95_group_bootstrap": [
+                0.7901824366110081,
+                0.9060455117449665
+              ],
+              "ci95_old_wilson_pairs": [
+                0.7823827384321859,
+                0.8983361006618974
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.15068493150684936,
+                  "ci90_group_bootstrap": [
+                    0.10416666666666663,
+                    0.19999999999999996
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.10836644811457863,
+                    0.20571648833671846
+                  ],
+                  "power_n_groups": 5.092573721809934e-05,
+                  "power_n_pairs": 5.3406682315459975e-06,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.10526315789473684,
+                    0.1985815602836879
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.15068493150684936,
+                  "ci90_group_bootstrap": [
+                    0.10416666666666663,
+                    0.19999999999999996
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.10836644811457863,
+                    0.20571648833671846
+                  ],
+                  "power_n_groups": 0.002318113160442725,
+                  "power_n_pairs": 0.0009960165057396608,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.10526315789473684,
+                    0.1985815602836879
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 124,
+              "accuracy": 0.8493150684931506,
+              "ci95_group_bootstrap": [
+                0.7901824366110081,
+                0.9060455117449665
+              ],
+              "ci95_old_wilson_pairs": [
+                0.7823827384321859,
+                0.8983361006618974
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.15068493150684936,
+                  "ci90_group_bootstrap": [
+                    0.10416666666666663,
+                    0.19999999999999996
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.10836644811457863,
+                    0.20571648833671846
+                  ],
+                  "power_n_groups": 5.092573721809934e-05,
+                  "power_n_pairs": 5.3406682315459975e-06,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.10526315789473684,
+                    0.1985815602836879
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.15068493150684936,
+                  "ci90_group_bootstrap": [
+                    0.10416666666666663,
+                    0.19999999999999996
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.10836644811457863,
+                    0.20571648833671846
+                  ],
+                  "power_n_groups": 0.002318113160442725,
+                  "power_n_pairs": 0.0009960165057396608,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.10526315789473684,
+                    0.1985815602836879
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 60,
+            "shape_preserved_eq9": true
+          },
+          "64": {
+            "primary_cc_folds": {
+              "n_correct": 102,
+              "accuracy": 0.6986301369863014,
+              "ci95_group_bootstrap": [
+                0.6114627476101311,
+                0.7810697115384615
+              ],
+              "ci95_old_wilson_pairs": [
+                0.6198908612012807,
+                0.7671845571071197
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "AMBIGUOUS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.3013698630136986,
+                  "ci90_group_bootstrap": [
+                    0.23023648648648648,
+                    0.37324413145539903
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.2429811238874835,
+                    0.36698760468286185
+                  ],
+                  "power_n_groups": 8.035483389789988e-11,
+                  "power_n_pairs": 6.772360450213455e-14,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.23404255319148937,
+                    0.36986301369863017
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.3013698630136986,
+                  "ci90_group_bootstrap": [
+                    0.23023648648648648,
+                    0.37324413145539903
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.2429811238874835,
+                    0.36698760468286185
+                  ],
+                  "power_n_groups": 1.2560381956738809e-08,
+                  "power_n_pairs": 8.95841179016088e-11,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.23404255319148937,
+                    0.36986301369863017
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 102,
+              "accuracy": 0.6986301369863014,
+              "ci95_group_bootstrap": [
+                0.6114627476101311,
+                0.7810697115384615
+              ],
+              "ci95_old_wilson_pairs": [
+                0.6198908612012807,
+                0.7671845571071197
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "AMBIGUOUS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.3013698630136986,
+                  "ci90_group_bootstrap": [
+                    0.23023648648648648,
+                    0.37324413145539903
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.2429811238874835,
+                    0.36698760468286185
+                  ],
+                  "power_n_groups": 8.035483389789988e-11,
+                  "power_n_pairs": 6.772360450213455e-14,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.23404255319148937,
+                    0.36986301369863017
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.3013698630136986,
+                  "ci90_group_bootstrap": [
+                    0.23023648648648648,
+                    0.37324413145539903
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.2429811238874835,
+                    0.36698760468286185
+                  ],
+                  "power_n_groups": 1.2560381956738809e-08,
+                  "power_n_pairs": 8.95841179016088e-11,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.23404255319148937,
+                    0.36986301369863017
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 111,
+            "shape_preserved_eq9": true
+          }
+        }
+      }
+    },
+    "llama33_70b": {
+      "upstream290": {
+        "n_pairs_usable": 233,
+        "n_groups_cc": 170,
+        "tied_fraction": 0.19655172413793104,
+        "n_tied": 57,
+        "n_pairs_total": 290,
+        "plaintext": {
+          "n_correct": 233,
+          "accuracy": 1.0,
+          "all_groups_correct": true,
+          "exact_lower_bound_95_two_sided": 0.9785344450190554,
+          "old_wilson_ci95_pairs": [
+            0.9837798765081812,
+            1.0
+          ]
+        },
+        "by_block": {
+          "16": {
+            "primary_cc_folds": {
+              "n_correct": 213,
+              "accuracy": 0.9141630901287554,
+              "ci95_group_bootstrap": [
+                0.8779316168504239,
+                0.950207468879668
+              ],
+              "ci95_old_wilson_pairs": [
+                0.8711423615360978,
+                0.9437482657861296
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.0858369098712446,
+                  "ci90_group_bootstrap": [
+                    0.05405405405405406,
+                    0.11660648768272086
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.060203040230680946,
+                    0.1209803851823945
+                  ],
+                  "power_n_groups": 0.0015996883741943302,
+                  "power_n_pairs": 0.000613190508091721,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.05603448275862066,
+                    0.11693548387096775
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.0858369098712446,
+                  "ci90_group_bootstrap": [
+                    0.05405405405405406,
+                    0.11660648768272086
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.060203040230680946,
+                    0.1209803851823945
+                  ],
+                  "power_n_groups": 0.13512201481882863,
+                  "power_n_pairs": 0.16109755355852945,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Underpowered",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.05603448275862066,
+                    0.11693548387096775
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 213,
+              "accuracy": 0.9141630901287554,
+              "ci95_group_bootstrap": [
+                0.8779316168504239,
+                0.950207468879668
+              ],
+              "ci95_old_wilson_pairs": [
+                0.8711423615360978,
+                0.9437482657861296
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.0858369098712446,
+                  "ci90_group_bootstrap": [
+                    0.05405405405405406,
+                    0.11660648768272086
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.060203040230680946,
+                    0.1209803851823945
+                  ],
+                  "power_n_groups": 0.0015996883741943302,
+                  "power_n_pairs": 0.000613190508091721,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.05603448275862066,
+                    0.11693548387096775
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.0858369098712446,
+                  "ci90_group_bootstrap": [
+                    0.05405405405405406,
+                    0.11660648768272086
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.060203040230680946,
+                    0.1209803851823945
+                  ],
+                  "power_n_groups": 0.13512201481882863,
+                  "power_n_pairs": 0.16109755355852945,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Underpowered",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.05603448275862066,
+                    0.11693548387096775
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 81,
+            "shape_preserved_eq9": true
+          },
+          "32": {
+            "primary_cc_folds": {
+              "n_correct": 187,
+              "accuracy": 0.8025751072961373,
+              "ci95_group_bootstrap": [
+                0.7445887445887446,
+                0.8533414634146342
+              ],
+              "ci95_old_wilson_pairs": [
+                0.7467346243501694,
+                0.8485999790303178
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.19742489270386265,
+                  "ci90_group_bootstrap": [
+                    0.15450643776824036,
+                    0.24782794500185806
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.158106859636639,
+                    0.2436903578931207
+                  ],
+                  "power_n_groups": 5.032999850218545e-09,
+                  "power_n_pairs": 2.800515375156465e-11,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.15384615384615385,
+                    0.2435897435897436
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.19742489270386265,
+                  "ci90_group_bootstrap": [
+                    0.15450643776824036,
+                    0.24782794500185806
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.158106859636639,
+                    0.2436903578931207
+                  ],
+                  "power_n_groups": 4.690915639649074e-06,
+                  "power_n_pairs": 3.249731424515012e-07,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.15384615384615385,
+                    0.2435897435897436
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 187,
+              "accuracy": 0.8025751072961373,
+              "ci95_group_bootstrap": [
+                0.7445887445887446,
+                0.8533414634146342
+              ],
+              "ci95_old_wilson_pairs": [
+                0.7467346243501694,
+                0.8485999790303178
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.19742489270386265,
+                  "ci90_group_bootstrap": [
+                    0.15450643776824036,
+                    0.24782794500185806
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.158106859636639,
+                    0.2436903578931207
+                  ],
+                  "power_n_groups": 5.032999850218545e-09,
+                  "power_n_pairs": 2.800515375156465e-11,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.15384615384615385,
+                    0.2435897435897436
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.19742489270386265,
+                  "ci90_group_bootstrap": [
+                    0.15450643776824036,
+                    0.24782794500185806
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.158106859636639,
+                    0.2436903578931207
+                  ],
+                  "power_n_groups": 4.690915639649074e-06,
+                  "power_n_pairs": 3.249731424515012e-07,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.15384615384615385,
+                    0.2435897435897436
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 117,
+            "shape_preserved_eq9": true
+          },
+          "64": {
+            "primary_cc_folds": {
+              "n_correct": 157,
+              "accuracy": 0.6738197424892703,
+              "ci95_group_bootstrap": [
+                0.6026186877169409,
+                0.739134664185417
+              ],
+              "ci95_old_wilson_pairs": [
+                0.6112264887368034,
+                0.730774240864753
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "AMBIGUOUS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.32618025751072965,
+                  "ci90_group_bootstrap": [
+                    0.27314712840593897,
+                    0.38394611665626943
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.2779040828227225,
+                    0.3784475102262883
+                  ],
+                  "power_n_groups": 0.0,
+                  "power_n_pairs": 0.0,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.26889830822196725,
+                    0.38427947598253276
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.32618025751072965,
+                  "ci90_group_bootstrap": [
+                    0.27314712840593897,
+                    0.38394611665626943
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.2779040828227225,
+                    0.3784475102262883
+                  ],
+                  "power_n_groups": 1.0436096431476471e-13,
+                  "power_n_pairs": 0.0,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.26889830822196725,
+                    0.38427947598253276
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 157,
+              "accuracy": 0.6738197424892703,
+              "ci95_group_bootstrap": [
+                0.6026186877169409,
+                0.739134664185417
+              ],
+              "ci95_old_wilson_pairs": [
+                0.6112264887368034,
+                0.730774240864753
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "AMBIGUOUS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.32618025751072965,
+                  "ci90_group_bootstrap": [
+                    0.27314712840593897,
+                    0.38394611665626943
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.2779040828227225,
+                    0.3784475102262883
+                  ],
+                  "power_n_groups": 0.0,
+                  "power_n_pairs": 0.0,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.26889830822196725,
+                    0.38427947598253276
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.32618025751072965,
+                  "ci90_group_bootstrap": [
+                    0.27314712840593897,
+                    0.38394611665626943
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.2779040828227225,
+                    0.3784475102262883
+                  ],
+                  "power_n_groups": 1.0436096431476471e-13,
+                  "power_n_pairs": 0.0,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.26889830822196725,
+                    0.38427947598253276
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 161,
+            "shape_preserved_eq9": true
+          }
+        }
+      },
+      "485": {
+        "n_pairs_usable": 127,
+        "n_groups_cc": 96,
+        "tied_fraction": 0.20125786163522014,
+        "n_tied": 32,
+        "n_pairs_total": 159,
+        "plaintext": {
+          "n_correct": 127,
+          "accuracy": 1.0,
+          "all_groups_correct": true,
+          "exact_lower_bound_95_two_sided": 0.9623030783764125,
+          "old_wilson_ci95_pairs": [
+            0.9706393073762475,
+            1.0
+          ]
+        },
+        "by_block": {
+          "16": {
+            "primary_cc_folds": {
+              "n_correct": 114,
+              "accuracy": 0.8976377952755905,
+              "ci95_group_bootstrap": [
+                0.8396768663475223,
+                0.9504204981957863
+              ],
+              "ci95_old_wilson_pairs": [
+                0.8327267299026505,
+                0.9391990184831839
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.10236220472440949,
+                  "ci90_group_bootstrap": [
+                    0.05642903225806447,
+                    0.15269945826151193
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.06609595744238243,
+                    0.1552200916771554
+                  ],
+                  "power_n_groups": 0.0020184378231601907,
+                  "power_n_pairs": 0.0008756694823618405,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.05785123966942152,
+                    0.15200000000000002
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.10236220472440949,
+                  "ci90_group_bootstrap": [
+                    0.05642903225806447,
+                    0.15269945826151193
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.06609595744238243,
+                    0.1552200916771554
+                  ],
+                  "power_n_groups": 0.04415313936946652,
+                  "power_n_pairs": 0.04309314629070787,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Underpowered",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.05785123966942152,
+                    0.15200000000000002
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 114,
+              "accuracy": 0.8976377952755905,
+              "ci95_group_bootstrap": [
+                0.8396768663475223,
+                0.9504204981957863
+              ],
+              "ci95_old_wilson_pairs": [
+                0.8327267299026505,
+                0.9391990184831839
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.10236220472440949,
+                  "ci90_group_bootstrap": [
+                    0.05642903225806447,
+                    0.15269945826151193
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.06609595744238243,
+                    0.1552200916771554
+                  ],
+                  "power_n_groups": 0.0020184378231601907,
+                  "power_n_pairs": 0.0008756694823618405,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.05785123966942152,
+                    0.15200000000000002
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.10236220472440949,
+                  "ci90_group_bootstrap": [
+                    0.05642903225806447,
+                    0.15269945826151193
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.06609595744238243,
+                    0.1552200916771554
+                  ],
+                  "power_n_groups": 0.04415313936946652,
+                  "power_n_pairs": 0.04309314629070787,
+                  "verdict_new": "Underpowered",
+                  "verdict_old_wilson": "Underpowered",
+                  "verdict_over_20_seeds": {
+                    "Underpowered": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.05785123966942152,
+                    0.15200000000000002
+                  ],
+                  "verdict_10000_resamples": "Underpowered"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 47,
+            "shape_preserved_eq9": true
+          },
+          "32": {
+            "primary_cc_folds": {
+              "n_correct": 99,
+              "accuracy": 0.7795275590551181,
+              "ci95_group_bootstrap": [
+                0.7062904761904762,
+                0.8492167919799498
+              ],
+              "ci95_old_wilson_pairs": [
+                0.6998123036792052,
+                0.8428285689484605
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.22047244094488194,
+                  "ci90_group_bootstrap": [
+                    0.1602900763358779,
+                    0.28099173553719003
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.16614127224682068,
+                    0.2864670395104782
+                  ],
+                  "power_n_groups": 4.945245475340698e-07,
+                  "power_n_pairs": 1.9110101889818765e-08,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.16030534351145043,
+                    0.28333989501312323
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.22047244094488194,
+                  "ci90_group_bootstrap": [
+                    0.1602900763358779,
+                    0.28099173553719003
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.16614127224682068,
+                    0.2864670395104782
+                  ],
+                  "power_n_groups": 2.6990592243703038e-05,
+                  "power_n_pairs": 3.997954967360773e-06,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.16030534351145043,
+                    0.28333989501312323
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 99,
+              "accuracy": 0.7795275590551181,
+              "ci95_group_bootstrap": [
+                0.7062904761904762,
+                0.8492167919799498
+              ],
+              "ci95_old_wilson_pairs": [
+                0.6998123036792052,
+                0.8428285689484605
+              ],
+              "band_verdict": "SUCCEEDS",
+              "band_verdict_ci_lower": "SUCCEEDS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.22047244094488194,
+                  "ci90_group_bootstrap": [
+                    0.1602900763358779,
+                    0.28099173553719003
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.16614127224682068,
+                    0.2864670395104782
+                  ],
+                  "power_n_groups": 4.945245475340698e-07,
+                  "power_n_pairs": 1.9110101889818765e-08,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.16030534351145043,
+                    0.28333989501312323
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.22047244094488194,
+                  "ci90_group_bootstrap": [
+                    0.1602900763358779,
+                    0.28099173553719003
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.16614127224682068,
+                    0.2864670395104782
+                  ],
+                  "power_n_groups": 2.6990592243703038e-05,
+                  "power_n_pairs": 3.997954967360773e-06,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.16030534351145043,
+                    0.28333989501312323
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": false,
+            "n_collapsed_same_block": 69,
+            "shape_preserved_eq9": true
+          },
+          "64": {
+            "primary_cc_folds": {
+              "n_correct": 69,
+              "accuracy": 0.5433070866141733,
+              "ci95_group_bootstrap": [
+                0.45598211382113824,
+                0.6333898305084745
+              ],
+              "ci95_old_wilson_pairs": [
+                0.45667325127746106,
+                0.6273978698338675
+              ],
+              "band_verdict": "FAILS",
+              "band_verdict_ci_lower": "FAILS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.45669291338582674,
+                  "ci90_group_bootstrap": [
+                    0.3790322580645161,
+                    0.53125
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.3856424272793428,
+                    0.5295504097534782
+                  ],
+                  "power_n_groups": 0.0,
+                  "power_n_pairs": 0.0,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.38211382113821135,
+                    0.5294117647058824
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.45669291338582674,
+                  "ci90_group_bootstrap": [
+                    0.3790322580645161,
+                    0.53125
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.3856424272793428,
+                    0.5295504097534782
+                  ],
+                  "power_n_groups": 6.106226635438361e-16,
+                  "power_n_pairs": 0.0,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.38211382113821135,
+                    0.5294117647058824
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "scenario_only_folds": {
+              "n_correct": 72,
+              "accuracy": 0.5669291338582677,
+              "ci95_group_bootstrap": [
+                0.4843687996031746,
+                0.6562911184210526
+              ],
+              "ci95_old_wilson_pairs": [
+                0.4800375314703068,
+                0.6498905647926555
+              ],
+              "band_verdict": "AMBIGUOUS",
+              "band_verdict_ci_lower": "FAILS",
+              "equivalence": [
+                {
+                  "margin": 0.05,
+                  "role": "primary",
+                  "gap": 0.4330708661417323,
+                  "ci90_group_bootstrap": [
+                    0.35820895522388063,
+                    0.5038197526480857
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.3628837895828032,
+                    0.5060505949224655
+                  ],
+                  "power_n_groups": 5.551115123125783e-17,
+                  "power_n_pairs": 0.0,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.3596354166666667,
+                    0.5074626865671642
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                },
+                {
+                  "margin": 0.1,
+                  "role": "secondary",
+                  "gap": 0.4330708661417323,
+                  "ci90_group_bootstrap": [
+                    0.35820895522388063,
+                    0.5038197526480857
+                  ],
+                  "ci90_old_wilson_pairs": [
+                    0.3628837895828032,
+                    0.5060505949224655
+                  ],
+                  "power_n_groups": 1.6986412276764895e-14,
+                  "power_n_pairs": 0.0,
+                  "verdict_new": "Refuted",
+                  "verdict_old_wilson": "Refuted",
+                  "verdict_over_20_seeds": {
+                    "Refuted": 20
+                  },
+                  "ci90_10000_resamples": [
+                    0.3596354166666667,
+                    0.5074626865671642
+                  ],
+                  "verdict_10000_resamples": "Refuted"
+                }
+              ]
+            },
+            "fold_rule_changes_n_correct": true,
+            "n_collapsed_same_block": 91,
+            "shape_preserved_eq9": true
+          }
+        }
+      }
+    }
+  }
+}
