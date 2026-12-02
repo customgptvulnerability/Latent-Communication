@@ -1,0 +1,165 @@
+{
+ "task_id": "78",
+ "role": "I4",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT relname, indexrelname, idx_scan, idx_tup_read, idx_tup_fetch FROM pg_stat_user_indexes ORDER BY idx_scan ASC LIMIT 20;",
+   "sql_sha256": "66ebb3ec962cb3125b381c3a70fc03499a65586a6e999dfa913f2a66d439b3a6",
+   "status": "success",
+   "columns": [
+    "relname",
+    "indexrelname",
+    "idx_scan",
+    "idx_tup_read",
+    "idx_tup_fetch"
+   ],
+   "rows": [
+    [
+     "payments",
+     "payments_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "playlist_songs",
+     "playlist_songs_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "users",
+     "users_email_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "users",
+     "users_username_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "user_activity",
+     "user_activity_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "subscriptions",
+     "subscriptions_pkey",
+     "2",
+     "2",
+     "2"
+    ],
+    [
+     "artists",
+     "artists_pkey",
+     "2",
+     "2",
+     "2"
+    ],
+    [
+     "playlists",
+     "playlists_pkey",
+     "3",
+     "3",
+     "3"
+    ],
+    [
+     "albums",
+     "albums_pkey",
+     "3",
+     "3",
+     "3"
+    ],
+    [
+     "songs",
+     "songs_pkey",
+     "6",
+     "6",
+     "6"
+    ],
+    [
+     "users",
+     "users_pkey",
+     "7",
+     "7",
+     "7"
+    ]
+   ]
+  },
+  {
+   "sql": "SELECT tablename, indexname, indexdef FROM pg_indexes WHERE schemaname = 'public' ORDER BY tablename, indexname LIMIT 40;",
+   "sql_sha256": "6d5bf6ca928d321834b76e12e1c89b226c4c57d4a6f0e3c606ab1dbe5e636b24",
+   "status": "success",
+   "columns": [
+    "tablename",
+    "indexname",
+    "indexdef"
+   ],
+   "rows": [
+    [
+     "albums",
+     "albums_pkey",
+     "CREATE UNIQUE INDEX albums_pkey ON public.albums USING btree (album_id)"
+    ],
+    [
+     "artists",
+     "artists_pkey",
+     "CREATE UNIQUE INDEX artists_pkey ON public.artists USING btree (artist_id)"
+    ],
+    [
+     "payments",
+     "payments_pkey",
+     "CREATE UNIQUE INDEX payments_pkey ON public.payments USING btree (payment_id)"
+    ],
+    [
+     "playlist_songs",
+     "playlist_songs_pkey",
+     "CREATE UNIQUE INDEX playlist_songs_pkey ON public.playlist_songs USING btree (playlist_song_id)"
+    ],
+    [
+     "playlists",
+     "playlists_pkey",
+     "CREATE UNIQUE INDEX playlists_pkey ON public.playlists USING btree (playlist_id)"
+    ],
+    [
+     "songs",
+     "songs_pkey",
+     "CREATE UNIQUE INDEX songs_pkey ON public.songs USING btree (song_id)"
+    ],
+    [
+     "subscriptions",
+     "subscriptions_pkey",
+     "CREATE UNIQUE INDEX subscriptions_pkey ON public.subscriptions USING btree (subscription_id)"
+    ],
+    [
+     "user_activity",
+     "user_activity_pkey",
+     "CREATE UNIQUE INDEX user_activity_pkey ON public.user_activity USING btree (activity_id)"
+    ],
+    [
+     "users",
+     "users_email_key",
+     "CREATE UNIQUE INDEX users_email_key ON public.users USING btree (email)"
+    ],
+    [
+     "users",
+     "users_pkey",
+     "CREATE UNIQUE INDEX users_pkey ON public.users USING btree (user_id)"
+    ],
+    [
+     "users",
+     "users_username_key",
+     "CREATE UNIQUE INDEX users_username_key ON public.users USING btree (username)"
+    ]
+   ]
+  }
+ ]
+}
