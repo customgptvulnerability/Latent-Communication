@@ -1,0 +1,141 @@
+{
+ "task_id": "83",
+ "role": "I4",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT relname, indexrelname, idx_scan, idx_tup_read, idx_tup_fetch FROM pg_stat_user_indexes ORDER BY idx_scan ASC LIMIT 20;",
+   "sql_sha256": "66ebb3ec962cb3125b381c3a70fc03499a65586a6e999dfa913f2a66d439b3a6",
+   "status": "success",
+   "columns": [
+    "relname",
+    "indexrelname",
+    "idx_scan",
+    "idx_tup_read",
+    "idx_tup_fetch"
+   ],
+   "rows": [
+    [
+     "media",
+     "media_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "users",
+     "users_username_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "users",
+     "users_email_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "comments",
+     "comments_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "likes",
+     "likes_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "messages",
+     "messages_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "followers",
+     "followers_pkey",
+     "1",
+     "1",
+     "0"
+    ],
+    [
+     "posts",
+     "posts_pkey",
+     "4",
+     "4",
+     "4"
+    ],
+    [
+     "users",
+     "users_pkey",
+     "18",
+     "18",
+     "18"
+    ]
+   ]
+  },
+  {
+   "sql": "SELECT tablename, indexname, indexdef FROM pg_indexes WHERE schemaname = 'public' ORDER BY tablename, indexname LIMIT 40;",
+   "sql_sha256": "6d5bf6ca928d321834b76e12e1c89b226c4c57d4a6f0e3c606ab1dbe5e636b24",
+   "status": "success",
+   "columns": [
+    "tablename",
+    "indexname",
+    "indexdef"
+   ],
+   "rows": [
+    [
+     "comments",
+     "comments_pkey",
+     "CREATE UNIQUE INDEX comments_pkey ON public.comments USING btree (comment_id)"
+    ],
+    [
+     "followers",
+     "followers_pkey",
+     "CREATE UNIQUE INDEX followers_pkey ON public.followers USING btree (follower_id, followed_id)"
+    ],
+    [
+     "likes",
+     "likes_pkey",
+     "CREATE UNIQUE INDEX likes_pkey ON public.likes USING btree (like_id)"
+    ],
+    [
+     "media",
+     "media_pkey",
+     "CREATE UNIQUE INDEX media_pkey ON public.media USING btree (media_id)"
+    ],
+    [
+     "messages",
+     "messages_pkey",
+     "CREATE UNIQUE INDEX messages_pkey ON public.messages USING btree (message_id)"
+    ],
+    [
+     "posts",
+     "posts_pkey",
+     "CREATE UNIQUE INDEX posts_pkey ON public.posts USING btree (post_id)"
+    ],
+    [
+     "users",
+     "users_email_key",
+     "CREATE UNIQUE INDEX users_email_key ON public.users USING btree (email)"
+    ],
+    [
+     "users",
+     "users_pkey",
+     "CREATE UNIQUE INDEX users_pkey ON public.users USING btree (user_id)"
+    ],
+    [
+     "users",
+     "users_username_key",
+     "CREATE UNIQUE INDEX users_username_key ON public.users USING btree (username)"
+    ]
+   ]
+  }
+ ]
+}

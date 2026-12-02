@@ -1,0 +1,81 @@
+{
+ "task_id": "100",
+ "role": "I2",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT locktype, mode, granted, count(*) AS n FROM pg_locks GROUP BY locktype, mode, granted ORDER BY n DESC LIMIT 20;",
+   "sql_sha256": "d2f9565d63630d292e18c08e4357adf42cba72fa8fbdf6194ec04d931e55e9a0",
+   "status": "success",
+   "columns": [
+    "locktype",
+    "mode",
+    "granted",
+    "n"
+   ],
+   "rows": [
+    [
+     "virtualxid",
+     "ExclusiveLock",
+     "True",
+     "1"
+    ],
+    [
+     "relation",
+     "AccessShareLock",
+     "True",
+     "1"
+    ]
+   ]
+  },
+  {
+   "sql": "SELECT wait_event_type, wait_event, state, count(*) AS n FROM pg_stat_activity WHERE wait_event_type IS NOT NULL GROUP BY wait_event_type, wait_event, state ORDER BY n DESC LIMIT 20;",
+   "sql_sha256": "72f5dffe297760336a503afccbc9d1920026b34ad94dfa18cb842db6a9372947",
+   "status": "success",
+   "columns": [
+    "wait_event_type",
+    "wait_event",
+    "state",
+    "n"
+   ],
+   "rows": [
+    [
+     "Activity",
+     "LogicalLauncherMain",
+     "None",
+     "1"
+    ],
+    [
+     "Activity",
+     "CheckpointerMain",
+     "None",
+     "1"
+    ],
+    [
+     "Client",
+     "ClientRead",
+     "idle",
+     "1"
+    ],
+    [
+     "Activity",
+     "BgwriterMain",
+     "None",
+     "1"
+    ],
+    [
+     "Activity",
+     "AutovacuumMain",
+     "None",
+     "1"
+    ],
+    [
+     "Activity",
+     "WalWriterMain",
+     "None",
+     "1"
+    ]
+   ]
+  }
+ ]
+}

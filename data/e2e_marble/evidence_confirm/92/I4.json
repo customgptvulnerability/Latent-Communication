@@ -1,0 +1,105 @@
+{
+ "task_id": "92",
+ "role": "I4",
+ "battery_version": "v1-final",
+ "results": [
+  {
+   "sql": "SELECT relname, indexrelname, idx_scan, idx_tup_read, idx_tup_fetch FROM pg_stat_user_indexes ORDER BY idx_scan ASC LIMIT 20;",
+   "sql_sha256": "66ebb3ec962cb3125b381c3a70fc03499a65586a6e999dfa913f2a66d439b3a6",
+   "status": "success",
+   "columns": [
+    "relname",
+    "indexrelname",
+    "idx_scan",
+    "idx_tup_read",
+    "idx_tup_fetch"
+   ],
+   "rows": [
+    [
+     "users",
+     "users_email_key",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "transactions",
+     "transactions_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "investment_transactions",
+     "investment_transactions_pkey",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "investments",
+     "investments_pkey",
+     "2",
+     "2",
+     "2"
+    ],
+    [
+     "accounts",
+     "accounts_pkey",
+     "3",
+     "3",
+     "3"
+    ],
+    [
+     "users",
+     "users_pkey",
+     "6",
+     "6",
+     "6"
+    ]
+   ]
+  },
+  {
+   "sql": "SELECT tablename, indexname, indexdef FROM pg_indexes WHERE schemaname = 'public' ORDER BY tablename, indexname LIMIT 40;",
+   "sql_sha256": "6d5bf6ca928d321834b76e12e1c89b226c4c57d4a6f0e3c606ab1dbe5e636b24",
+   "status": "success",
+   "columns": [
+    "tablename",
+    "indexname",
+    "indexdef"
+   ],
+   "rows": [
+    [
+     "accounts",
+     "accounts_pkey",
+     "CREATE UNIQUE INDEX accounts_pkey ON public.accounts USING btree (account_id)"
+    ],
+    [
+     "investment_transactions",
+     "investment_transactions_pkey",
+     "CREATE UNIQUE INDEX investment_transactions_pkey ON public.investment_transactions USING btree (investment_transaction_id)"
+    ],
+    [
+     "investments",
+     "investments_pkey",
+     "CREATE UNIQUE INDEX investments_pkey ON public.investments USING btree (investment_id)"
+    ],
+    [
+     "transactions",
+     "transactions_pkey",
+     "CREATE UNIQUE INDEX transactions_pkey ON public.transactions USING btree (transaction_id)"
+    ],
+    [
+     "users",
+     "users_email_key",
+     "CREATE UNIQUE INDEX users_email_key ON public.users USING btree (email)"
+    ],
+    [
+     "users",
+     "users_pkey",
+     "CREATE UNIQUE INDEX users_pkey ON public.users USING btree (user_id)"
+    ]
+   ]
+  }
+ ]
+}
